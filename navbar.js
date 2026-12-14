@@ -173,6 +173,7 @@
             // the Services page. The dedicated pages are the ones that can rank.
             const services = [
                 ['Neuro Rehab', '/neuro-rehabilitation'],
+                ['Speech Therapy', '/speech-therapy'],
                 ['Orthopaedic', '/orthopaedic-rehabilitation'],
                 ['Aquatherapy', '/aquatherapy'],
                 ['Sports Rehab', '/sports-rehabilitation'],

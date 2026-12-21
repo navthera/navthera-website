@@ -222,7 +222,8 @@
                     const hash = item.hash;
                     // On services.html, use the site's existing tab/panel system
                     // so the original boxes, diagrams, text and sizing remain intact.
-                    if ((window.location.pathname.split('/').pop() || 'index.html') === 'services.html') {
+                    const page = window.location.pathname.replace(/\/$/, '').split('/').pop();
+                    if (page === 'services' || page === 'services.html') {
                         const dept = hash.replace('#panel-', '');
                         const tab = document.querySelector(`.dept-tab[data-dept="${dept}"]`);
                         if (tab) {

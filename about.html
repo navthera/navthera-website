@@ -24,9 +24,13 @@
     <link rel="icon" href="/assets/icon-512.png" type="image/png" sizes="512x512">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"></noscript></noscript>
     <link rel="stylesheet" href="navbar.css">
     <style>
+        img{height:auto}
         *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
         :root{--navy:#0D2844;--navy-deep:#081B30;--navy-light:#15385C;--teal:#1A8A7D;--teal-dark:#14706A;--cyan:#3EC6C0;--cyan-light:#6EDCD8;--gold:#C9A96E;--gold-light:#E0C99A;--cream:#F8F6F2;--white:#FFFFFF;--text-dark:#1A1A2E;--text-muted:#5A6B7D;--gradient-brand:linear-gradient(135deg,#0D2844 0%,#1A8A7D 50%,#3EC6C0 100%);--shadow-soft:0 4px 30px rgba(13,40,68,0.08);--shadow-medium:0 8px 40px rgba(13,40,68,0.12);}
         html{scroll-behavior:smooth;overflow-x:hidden;}
@@ -189,8 +193,8 @@
   "url": "https://www.navthera.in/",
   "logo": "https://www.navthera.in/assets/Navthera_logo_symbol.png",
   "image": [
-    "https://www.navthera.in/assets/Navthera_building.png",
-    "https://www.navthera.in/assets/Aqua-equipment-pool-clean.png"
+    "https://www.navthera.in/assets/og/navthera-reception.jpg",
+    "https://www.navthera.in/assets/og/aquatherapy-pool.jpg"
   ],
   "description": "Advanced physiotherapy and rehabilitation centre in Jaipur with 10 specialist departments, Rajasthan's first purpose-built aquatherapy pool, robotic gait training, VR therapy, cryotherapy, shockwave and TECAR.",
   "telephone": "+91-97845-32400",
@@ -359,7 +363,7 @@
 <!-- NAVBAR -->
 <nav class="navbar" data-theme="light">
     <a href="/" class="navbar-logo">
-        <img src="assets/Navthera_logo_symbol_jpg.png" alt="Navthera Logo">
+        <img width="128" height="128" src="assets/navthera-logo.webp" alt="Navthera Logo">
         <div class="navbar-brand">Navthera<small>Advanced Physio & Rehab Centre</small></div>
     </a>
     <ul class="nav-links" id="navLinks">
@@ -391,19 +395,19 @@
     </div>
     <div class="team-grid">
         <div class="team-card">
-            <img class="team-photo" src="assets/Website%20Photo%201%20(2).JPG" alt="Dr. Radhika Sharma (PT), Orthopaedic and Sports Physiotherapist at Navthera, Jaipur">
+            <img loading="lazy" decoding="async" width="480" height="720" class="team-photo" src="assets/dr-radhika-sharma.webp" alt="Dr. Radhika Sharma (PT), Orthopaedic and Sports Physiotherapist at Navthera, Jaipur">
             <h3>Dr. Radhika Sharma (PT)</h3>
             <span class="role">Director of Physiotherapy</span>
             <p>Orthopaedic and sports physiotherapist with over seven years of clinical experience. She holds a BPT from Mahatma Gandhi College and a postgraduate degree in Orthopaedic and Sports Physiotherapy, with deep expertise in musculoskeletal rehabilitation, sports injury management, pain management, and aquatic rehabilitation. She also serves as Vice President of the Rajasthan Chartered Association of Physiotherapy (RCAP).</p>
         </div>
         <div class="team-card">
-            <img class="team-photo" src="assets/Website%20photo%202.png" alt="Dr. Keshav Choudhary (PT), Sports Physiotherapist at Navthera, Jaipur">
+            <img loading="lazy" decoding="async" width="480" height="640" class="team-photo" src="assets/dr-keshav-choudhary.webp" alt="Dr. Keshav Choudhary (PT), Sports Physiotherapist at Navthera, Jaipur">
             <h3>Dr. Keshav Choudhary (PT)</h3>
             <span class="role">Director of Physiotherapy</span>
             <p>Sports physiotherapist with BPT, MPT, and a PhD in Sports Rehabilitation, backed by over seven years of clinical experience. He specialises in sports injury management, functional rehabilitation, strength and conditioning, and return-to-sport programmes, with a focus on personalised, evidence-based recovery. He also serves as Secretary of the Rajasthan Chartered Association of Physiotherapy (RCAP).</p>
         </div>
         <div class="team-card">
-            <img class="team-photo" src="assets/Website%20photo%203.png" alt="Dr. Priyanka Sharma (PT), physiotherapist at Navthera, Jaipur">
+            <img loading="lazy" decoding="async" width="480" height="536" class="team-photo" src="assets/dr-priyanka-sharma.webp" alt="Dr. Priyanka Sharma (PT), physiotherapist at Navthera, Jaipur">
             <h3>Dr. Priyanka Sharma (PT)</h3>
             <span class="role">Head of Neuro Rehab</span>
             <p>A BPT and MPT graduate with over ten years of clinical experience in neurological physiotherapy and rehabilitation. Her specialised training includes neurodevelopmental treatment (NDT), sensory integration, myofascial and trigger point release, wheelchair training, and pre- and post-natal physiotherapy.</p>
@@ -419,7 +423,7 @@
     </div>
     <div style="max-width:620px;margin:0 auto;">
         <div class="team-card director-card-wrapper">
-            <div class="director-photo-frame"><img class="director-photo" src="assets/Website%20Photo%204.jpeg" alt="Yashvardhan Somani, Founder and Executive Director of Navthera"></div>
+            <div class="director-photo-frame"><img loading="lazy" decoding="async" width="480" height="480" class="director-photo" src="assets/yashvardhan-somani.webp" alt="Yashvardhan Somani, Founder and Executive Director of Navthera"></div>
             <div>
                 <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--navy);margin-bottom:6px;">Yashvardhan Somani</h3>
                 <span class="role">Founder and Executive Director</span>

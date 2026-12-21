@@ -2,7 +2,17 @@
   "redirects": [
     { "source": "/index.php", "destination": "/", "permanent": true },
     { "source": "/home.php", "destination": "/", "permanent": true },
-    { "source": "/home.html", "destination": "/", "permanent": true }
+    { "source": "/home.html", "destination": "/", "permanent": true },
+    { "source": "/neuro-rehab", "destination": "/neuro-rehabilitation", "permanent": true },
+    { "source": "/orthopaedic", "destination": "/orthopaedic-rehabilitation", "permanent": true },
+    { "source": "/sports-rehab", "destination": "/sports-rehabilitation", "permanent": true },
+    { "source": "/pelvic-health", "destination": "/pelvic-health-physiotherapy", "permanent": true },
+    { "source": "/geriatric", "destination": "/geriatric-physiotherapy", "permanent": true },
+    { "source": "/oncology", "destination": "/oncology-rehabilitation", "permanent": true },
+    { "source": "/balance-vestibular", "destination": "/balance-and-vestibular-rehabilitation", "permanent": true },
+    { "source": "/cardio-respiratory", "destination": "/cardio-respiratory-rehabilitation", "permanent": true },
+    { "source": "/cardiopulmonary-rehabilitation", "destination": "/cardio-respiratory-rehabilitation", "permanent": true },
+    { "source": "/womens-health", "destination": "/womens-health-physiotherapy", "permanent": true }
   ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/$1" }

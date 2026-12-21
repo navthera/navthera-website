@@ -90,6 +90,7 @@
     "addressCountry": "IN"
   },
   "hasMap": "https://maps.app.goo.gl/icwewDzpBcDJYhY98",
+  "geo": { "@type": "GeoCoordinates", "latitude": 26.8787202, "longitude": 75.7737721 },
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "20:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:00", "closes": "14:00" }
@@ -101,6 +102,7 @@
   "sameAs": [
     "https://www.instagram.com/navthera",
     "https://www.facebook.com/navthera",
+    "https://www.youtube.com/@navthera",
     "https://maps.app.goo.gl/icwewDzpBcDJYhY98"
   ],
   "availableService": [
@@ -119,6 +121,103 @@
   "priceRange": "₹₹",
   "currenciesAccepted": "INR",
   "paymentAccepted": "Cash, UPI, Card"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.navthera.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.navthera.in/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Speech Therapy",
+          "item": "https://www.navthera.in/speech-therapy"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://www.navthera.in/speech-therapy#page",
+      "url": "https://www.navthera.in/speech-therapy",
+      "name": "Speech Therapy in Jaipur",
+      "description": "Speech therapist in Jaipur for stroke, brain injury, Parkinson's, child speech delay, swallowing and voice problems. Book at Navthera, Gopalpura Bypass.",
+      "inLanguage": "en-IN",
+      "about": {
+        "@type": "MedicalTherapy",
+        "name": "Speech Therapy"
+      },
+      "provider": {
+        "@id": "https://www.navthera.in/#clinic"
+      },
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "SpeechPathology",
+      "dateModified": "2026-12-14"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.navthera.in/speech-therapy#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When should someone start speech therapy after a stroke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As early as the medical team considers it safe — usually within the first few days to weeks. Early intervention takes advantage of the brain's highest period of neuroplasticity. But it is never \"too late\" to start. Patients who begin speech therapy months or even years after a stroke can still make meaningful gains, especially with consistent, structured practice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My parent had a stroke and can understand us but cannot speak. Can therapy help?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. This pattern — understanding language but struggling to produce it — is called expressive aphasia (or Broca's aphasia). It is one of the most common speech disorders after stroke, and it responds well to therapy. The work focuses on rebuilding word retrieval, training alternative communication strategies, and progressively increasing the complexity of what the patient can express."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is swallowing difficulty treated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First, we assess which part of the swallowing process is impaired. Then treatment involves strengthening exercises for the relevant muscles (tongue, soft palate, pharynx), training compensatory techniques (chin tuck, head turn, modified food textures), and gradually progressing toward normal eating as safety improves. The goal is safe, independent eating — and for many patients, that is achievable with structured rehabilitation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My child is 2.5 years old and not speaking yet. Should I wait?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. If a child is not using words by 18 months or not combining two words by age 2, an assessment is worth doing. Early intervention — even if the child is \"just a late talker\" — either confirms that development is on track or catches a genuine delay at the age when therapy is most effective. Waiting until age 3 or 4 \"to see if they catch up\" can mean missing the most responsive window for language development."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is speech therapy only for children?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at all. The majority of speech therapy referrals are for adults — stroke survivors, people with Parkinson's disease, patients recovering from brain surgery or head injuries, and adults with voice disorders. The term \"speech therapy\" is misleading because it also covers swallowing, voice, language, cognition, and hearing — all of which affect adults at least as much as children."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -143,6 +242,7 @@
 <header class="hero">
     <div class="hero-inner">
         <div>
+            <nav class="crumbs" aria-label="Breadcrumb" style="font-size:.78rem;letter-spacing:.02em;opacity:.75;margin-bottom:12px;"><a href="/" style="color:inherit;text-decoration:none;">Home</a> <span aria-hidden="true">/</span> <a href="/services" style="color:inherit;text-decoration:none;">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Speech Therapy</span></nav>
             <div class="eyebrow">Speech &amp; Swallowing Rehabilitation</div>
             <h1>Speech therapy at Navthera: because communication is not optional.</h1>
             <p>Speaking, swallowing, and being understood are things most people never think about &mdash; until they can't do them. After a stroke, a head injury, or as a neurological condition progresses, these abilities can break down in ways that isolate a person more than any physical disability. We have a dedicated speech and swallowing therapist to address exactly this.</p>

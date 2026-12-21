@@ -1,0 +1,18 @@
+# Files kept in the repo but never published on navthera.in.
+# Internal documents (decks, forms, letters, strategy, job descriptions, notes)
+*.docx
+*.pptx
+*.pdf
+/*.md
+# Print and marketing artwork that no page uses
+/aquafit_poster.png
+/navthera_brochure_inside.png
+/navthera_brochure_outside.png
+/navthera_card_back.png
+/navthera_card_front.png
+/navthera_hiring_flier.png
+# Local tools and settings
+/server.ps1
+/package.json
+/.env.example
+/.gitignore

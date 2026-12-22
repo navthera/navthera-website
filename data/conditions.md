@@ -1,0 +1,64 @@
+Source: https://www.navthera.in/conditions (copied 2026-12-22)
+Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
+
+# Conditions We Treat in Jaipur
+
+Jaipur's most advanced physiotherapy and rehab centre, on Gopalpura Bypass. Find your condition to see how we assess it and what treatment can include.
+
+Neuro Rehabilitation
+
+## Stroke Physiotherapy in Jaipur
+
+Stroke physiotherapy in Jaipur to work on walking, balance, arm use and daily tasks, with robotic gait training, VR, FES and aquatherapy at Navthera.
+
+## Spinal Cord Injury Physiotherapy in Jaipur
+
+Spinal cord injury physiotherapy in Jaipur: sitting balance, transfers, standing and walking practice with robotic support and pool therapy at Navthera.
+
+## Paralysis Physiotherapy in Jaipur
+
+Paralysis physiotherapy in Jaipur after stroke, spinal injury or nerve damage: movement, standing and walking practice with FES and robotics at Navthera.
+
+Geriatric Physiotherapy
+
+## Falls and Balance Physiotherapy in Jaipur
+
+Fall risk assessment and balance physiotherapy in Jaipur for older adults: strength, walking and confidence training at Navthera, Gopalpura Bypass.
+
+Pelvic Health Physiotherapy
+
+## Pelvic Pain Physiotherapy in Jaipur
+
+Private pelvic pain physiotherapy in Jaipur for women and men: assessment, muscle relaxation, breathing and gentle exercise at Navthera.
+
+## Urinary Incontinence Physiotherapy in Jaipur
+
+Urinary incontinence physiotherapy in Jaipur: pelvic floor training, bladder habits and magnetic stimulation chair, private care at Navthera.
+
+## Men's Pelvic Health Physiotherapy in Jaipur
+
+Men's pelvic health physiotherapy in Jaipur: leaks after prostate surgery, pelvic pain and erection concerns, discreet care at Navthera.
+
+## Pelvic Organ Prolapse Physiotherapy in Jaipur
+
+Physiotherapy for mild to moderate pelvic organ prolapse in Jaipur: pelvic floor training, lifting and bowel advice, private care at Navthera.
+
+Orthopaedic Rehabilitation
+
+## Physiotherapy After Joint Surgery in Jaipur
+
+Physiotherapy after joint surgery in Jaipur for knee, hip or shoulder: safe movement, strength and walking, as per your surgeon's advice, at Navthera.
+
+## Knee Pain and Arthritis Physiotherapy in Jaipur
+
+Knee pain and arthritis physiotherapy in Jaipur: strengthening, walking and stair training, shockwave, TECAR and aquatherapy at Navthera.
+
+## Back Pain Physiotherapy in Jaipur
+
+Back pain physiotherapy in Jaipur, including sciatica: assessment, exercise, posture advice, spinal decompression and aquatherapy at Navthera.
+
+Sports Rehabilitation
+
+## Sports Injury Physiotherapy in Jaipur
+
+Sports injury physiotherapy in Jaipur for ligament, muscle, ankle and shoulder injuries, with staged return to play at Navthera.

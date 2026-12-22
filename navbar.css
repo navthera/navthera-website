@@ -715,3 +715,18 @@
         font-size: 0.82rem;
     }
 }
+
+/* Conditions tab added: keep the menu fitting on every screen */
+@media (min-width: 1101px) { .nav-links a, .nav-cta, .navbar-brand { white-space: nowrap; } }
+@media (min-width: 1101px) and (max-width: 1360px) {
+    .nav-links { gap: 16px; }
+    .nav-links a { font-size: .84rem; }
+    .navbar-brand small { letter-spacing: 1px; }
+}
+@media (min-width: 769px) and (max-width: 1100px) {
+    .navbar, .navbar.scrolled { padding-left: 16px; padding-right: 16px; }
+    .navbar-brand small { display: none; }
+    .nav-links { gap: 6px 12px; flex-wrap: wrap; justify-content: center; min-width: 0; }
+    .nav-links a { font-size: .72rem; letter-spacing: 0; white-space: nowrap; }
+    .nav-cta { padding: 8px 12px; font-size: .72rem; white-space: nowrap; }
+}

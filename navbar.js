@@ -250,4 +250,58 @@
         }
     }
 
+    // ---- Conditions dropdown (same look as Services) ----
+    if (navLinks) {
+        const item = Array.from(navLinks.children).find(li => {
+            const link = li.querySelector(':scope > a');
+            return link && link.textContent.trim().toLowerCase() === 'conditions';
+        });
+        if (item) {
+            const trigger = item.querySelector(':scope > a');
+            const conditions = [
+                ['All Conditions', '/conditions'],
+                ['Stroke', '/conditions/stroke-physiotherapy-in-jaipur'],
+                ['Falls & Balance', '/conditions/falls-and-balance-physiotherapy-in-jaipur'],
+                ['Pelvic Pain', '/conditions/pelvic-pain-physiotherapy-in-jaipur'],
+                ['Spinal Cord Injury', '/conditions/spinal-cord-injury-physiotherapy-in-jaipur'],
+                ['After Joint Surgery', '/recovery/physiotherapy-after-joint-surgery-in-jaipur'],
+                ['Urinary Incontinence', '/conditions/urinary-incontinence-physiotherapy-in-jaipur'],
+                ["Men's Pelvic Health", '/conditions/mens-pelvic-health-physiotherapy-in-jaipur'],
+                ['Paralysis', '/conditions/paralysis-physiotherapy-in-jaipur'],
+                ['Knee Pain', '/conditions/knee-pain-physiotherapy-in-jaipur'],
+                ['Sports Injury', '/conditions/sports-injury-physiotherapy-in-jaipur'],
+                ['Pelvic Organ Prolapse', '/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur'],
+                ['Back Pain', '/conditions/back-pain-physiotherapy-in-jaipur']
+            ];
+            item.classList.add('nav-services-dropdown');
+            trigger.classList.add('nav-services-trigger');
+            trigger.setAttribute('aria-haspopup', 'true');
+            trigger.setAttribute('aria-expanded', 'false');
+            const menu = document.createElement('div');
+            menu.className = 'services-dropdown-menu';
+            menu.setAttribute('role', 'menu');
+            menu.setAttribute('aria-label', 'Conditions');
+            conditions.forEach(([name, path]) => {
+                const a = document.createElement('a');
+                a.className = 'services-dropdown-item';
+                a.href = path;
+                a.setAttribute('role', 'menuitem');
+                a.textContent = name;
+                menu.appendChild(a);
+            });
+            item.appendChild(menu);
+            const setOpen = (open) => {
+                item.classList.toggle('dropdown-open', open);
+                trigger.setAttribute('aria-expanded', String(open));
+            };
+            trigger.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                setOpen(!item.classList.contains('dropdown-open'));
+            });
+            document.addEventListener('click', (e) => { if (!item.contains(e.target)) setOpen(false); });
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+        }
+    }
+
 })();

@@ -1,0 +1,46 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Men's pelvic health physiotherapy",
+  "department": "https://www.navthera.in/pelvic-health-physiotherapy",
+  "warning_signs": "See a doctor at once for testicular swelling or sudden severe pain, inability to pass urine, blood in urine or semen, or fever.",
+  "signs": [
+    "Leaking urine after prostate surgery",
+    "A few drops escaping after you have finished passing urine",
+    "An ache in the pelvis, testicles or the area between the legs, once a doctor has ruled out other causes",
+    "Needing to go urgently or very often",
+    "Erection problems that a doctor has already looked into"
+  ],
+  "treatments": [
+    "Muscle training",
+    "Relaxation",
+    "Biofeedback",
+    "Magnetic stimulation chair",
+    "Bladder habits",
+    "Return to exercise"
+  ],
+  "faqs": [
+    {
+      "q": "Will anyone else come to know why I am visiting?",
+      "a": "Your appointment is private. You also decide what is examined."
+    },
+    {
+      "q": "Can I choose a male physiotherapist?",
+      "a": "Ask when you book and we will tell you who is available."
+    },
+    {
+      "q": "Can exercises fix erectile dysfunction?",
+      "a": "They help some men as one part of treatment. A doctor should look for the cause first."
+    },
+    {
+      "q": "How soon after prostate surgery can I begin?",
+      "a": "When your surgeon allows it, which is usually after the catheter has been removed."
+    },
+    {
+      "q": "I leak when I get up from a chair. Will that improve?",
+      "a": "Training often helps with control during movements like this, but how much and how fast varies from man to man. We will check your technique, since many people squeeze the wrong muscles at first."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

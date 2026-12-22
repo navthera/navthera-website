@@ -44,3 +44,18 @@
 - [About the team](https://www.navthera.in/about)
 - [Journal](https://www.navthera.in/blog)
 - [Contact and booking](https://www.navthera.in/contact)
+
+## Conditions
+
+- [Stroke Physiotherapy in Jaipur](https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/stroke-physiotherapy-in-jaipur.json
+- [Falls and Balance Physiotherapy in Jaipur](https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/falls-and-balance-physiotherapy-in-jaipur.json
+- [Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pelvic-pain-physiotherapy-in-jaipur.json
+- [Spinal Cord Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/spinal-cord-injury-physiotherapy-in-jaipur.json
+- [Physiotherapy After Joint Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-joint-surgery-in-jaipur.json
+- [Urinary Incontinence Physiotherapy in Jaipur](https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/urinary-incontinence-physiotherapy-in-jaipur.json
+- [Men's Pelvic Health Physiotherapy in Jaipur](https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/mens-pelvic-health-physiotherapy-in-jaipur.json
+- [Paralysis Physiotherapy in Jaipur](https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/paralysis-physiotherapy-in-jaipur.json
+- [Knee Pain and Arthritis Physiotherapy in Jaipur](https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/knee-pain-physiotherapy-in-jaipur.json
+- [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.json
+- [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.json
+- [Back Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/back-pain-physiotherapy-in-jaipur.json

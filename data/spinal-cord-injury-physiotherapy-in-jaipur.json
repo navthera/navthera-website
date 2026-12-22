@@ -1,0 +1,46 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Spinal cord injury physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "warning_signs": "Sudden new weakness, numbness, loss of bladder or bowel control, or a pounding headache with flushing in someone with a high spinal injury needs emergency care now.",
+  "signs": [
+    "Weakness or paralysis in the legs or arms",
+    "Trouble sitting up without support",
+    "Needing a lot of help to get from bed to chair",
+    "Muscle spasms or stiffness",
+    "A change in how you walk after a spine injury or operation"
+  ],
+  "treatments": [
+    "Active and passive cycling",
+    "Strength and transfer training",
+    "Standing and walking",
+    "Aquatherapy",
+    "Pelvic floor",
+    "Family training"
+  ],
+  "faqs": [
+    {
+      "q": "Will I be able to walk again?",
+      "a": "It depends on the level of the injury and whether it is complete. We cannot promise it. We will set honest goals with you and look at them again as things change."
+    },
+    {
+      "q": "When can rehab begin after the accident?",
+      "a": "As early as your spine surgeon or doctor permits."
+    },
+    {
+      "q": "I had spine surgery. Can I still use the pool?",
+      "a": "Yes, once the wound has healed and your surgeon agrees."
+    },
+    {
+      "q": "Can physiotherapy help with bladder control?",
+      "a": "Pelvic floor work, including the magnetic stimulation chair, can be part of your plan if your doctor agrees."
+    },
+    {
+      "q": "We live on the second floor. Will therapy help with that?",
+      "a": "Tell us about your stairs and your bathroom at the start. We plan practice around them and show your family safe ways to help, though how much you can manage will depend on your injury."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

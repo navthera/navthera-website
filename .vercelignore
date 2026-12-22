@@ -3,7 +3,13 @@
 *.docx
 *.pptx
 *.pdf
-/*.md
+/Email_Dr_Monica_Sultan.md
+/Navthera_Head_Neuro_Rehab_JD.md
+/Navthera_Marketing_Manager_JD.md
+/Navthera_Project_Summary.md
+/README.md
+/aquafit_philosophy.md
+/navthera_brochure_philosophy.md
 # Print and marketing artwork that no page uses
 /aquafit_poster.png
 /navthera_brochure_inside.png

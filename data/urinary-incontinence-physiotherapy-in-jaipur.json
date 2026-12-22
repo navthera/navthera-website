@@ -1,0 +1,46 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Urinary incontinence physiotherapy",
+  "department": "https://www.navthera.in/pelvic-health-physiotherapy",
+  "warning_signs": "See a doctor quickly for blood in urine, burning with fever, being unable to pass urine, or new leakage with leg weakness or numbness around the groin.",
+  "signs": [
+    "Leaking when you cough, laugh or lift",
+    "A sudden urge that you cannot hold",
+    "Passing urine very often, or getting up several times at night",
+    "Wearing a pad or extra cloth just to feel safe",
+    "Leaks that began after a delivery or prostate surgery"
+  ],
+  "treatments": [
+    "Pelvic floor muscle training",
+    "Bladder training",
+    "The knack",
+    "Magnetic stimulation chair",
+    "Biofeedback",
+    "Habit advice"
+  ],
+  "faqs": [
+    {
+      "q": "How long before the exercises make a difference?",
+      "a": "Usually it takes weeks of regular practice done the right way. We check your technique and progress along the way."
+    },
+    {
+      "q": "Does the magnetic chair hurt?",
+      "a": "You feel your muscles tightening while you sit fully dressed. Tell the physiotherapist if anything is uncomfortable. Some people cannot use it, for example those with a pacemaker."
+    },
+    {
+      "q": "Should I drink less water so that I leak less?",
+      "a": "Please do not cut down sharply on your own. Fill in the bladder diary and we will go through your drinks with you, and follow any fluid advice your doctor has given."
+    },
+    {
+      "q": "I leak after my prostate operation. Can you help?",
+      "a": "Yes, we treat men after prostate surgery. Start when your surgeon says you may."
+    },
+    {
+      "q": "Will I have to discuss this in front of other people?",
+      "a": "No. The conversation is private."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

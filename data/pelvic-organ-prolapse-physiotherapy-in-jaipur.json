@@ -1,0 +1,46 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Pelvic organ prolapse physiotherapy",
+  "department": "https://www.navthera.in/pelvic-health-physiotherapy",
+  "warning_signs": "See your gynaecologist promptly if a bulge is stuck outside, bleeds, or you cannot pass urine.",
+  "signs": [
+    "A heavy or dragging feeling",
+    "A bulge in the vagina or at its opening",
+    "Feeling worse in the evening or after standing for long, say after cooking for guests",
+    "Difficulty emptying your bladder or bowel",
+    "Leaking urine"
+  ],
+  "treatments": [
+    "Pelvic floor training",
+    "Lifting technique",
+    "Bowel care",
+    "Cough management",
+    "Biofeedback",
+    "Exercise choices"
+  ],
+  "faqs": [
+    {
+      "q": "Will exercises push everything back up?",
+      "a": "They give the organs better support and often ease the symptoms, but they may not reverse the prolapse."
+    },
+    {
+      "q": "I have a toddler. Can I still pick her up?",
+      "a": "Usually you can, with good technique and some limits. We will show you how."
+    },
+    {
+      "q": "Am I going to need surgery?",
+      "a": "Your gynaecologist decides that, based on the grade and how much it troubles you."
+    },
+    {
+      "q": "Can I tell you about this without feeling awkward?",
+      "a": "You can. Appointments are private, and any check of the muscles is done only if you agree."
+    },
+    {
+      "q": "Why is it worse by night?",
+      "a": "Many women notice this after being on their feet all day. Note down what you did before it got heavier and bring that to us and to your gynaecologist."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

@@ -1,0 +1,45 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Physiotherapy after joint surgery",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "warning_signs": "Contact your surgeon or go to hospital for fever, a hot or red swollen wound, discharge from the wound, calf pain or swelling, sudden breathlessness or chest pain.",
+  "signs": [
+    "You have just come home after joint surgery",
+    "The joint is stiff and will not fully bend or straighten",
+    "Walking or climbing stairs is still a struggle",
+    "You are not sure how much weight you can put on that leg or arm"
+  ],
+  "treatments": [
+    "Range of movement",
+    "Muscle re-activation",
+    "Walking practice",
+    "Swelling and pain care",
+    "Aquatherapy",
+    "Home plan"
+  ],
+  "faqs": [
+    {
+      "q": "How soon after my operation should I start?",
+      "a": "Often within a few days, but go by what your surgeon advises."
+    },
+    {
+      "q": "My stitches are still in. Can I go in the pool?",
+      "a": "No. The wound has to heal first, and your surgeon has to agree."
+    },
+    {
+      "q": "When can I sit on the floor or use an Indian toilet again?",
+      "a": "That depends on which joint was operated on and what your surgeon allows. Some operations put limits on deep bending, so please ask before you try."
+    },
+    {
+      "q": "It hurts when I exercise. Should I stop?",
+      "a": "Some discomfort can be normal while a joint is loosening, but tell your physiotherapist what you feel. Sharp or rising pain, or new swelling or redness, needs checking, and calf pain or breathlessness means going to hospital."
+    },
+    {
+      "q": "How many sessions will it take, and what will it cost?",
+      "a": "Both depend on your operation and how you progress, so we suggest a plan after seeing you. For fees, WhatsApp or call +91 97845 32400."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

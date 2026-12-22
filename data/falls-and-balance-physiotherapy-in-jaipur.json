@@ -1,0 +1,47 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Falls and balance physiotherapy",
+  "department": "https://www.navthera.in/geriatric-physiotherapy",
+  "warning_signs": "Go to a hospital straight away after a fall with a head knock, blackout, severe pain, inability to stand or walk, or new weakness or speech trouble.",
+  "signs": [
+    "A fall or a near fall in the past year",
+    "Holding on to furniture or walls while walking",
+    "Skipping the temple visit or evening walk for fear of falling",
+    "Needing a push from both hands to get out of a chair",
+    "Feeling unsteady while turning around",
+    "Steps that have become slow, short or shuffling"
+  ],
+  "treatments": [
+    "Strength training",
+    "Balance practice",
+    "Walking practice",
+    "Aquatherapy",
+    "Walking aid check",
+    "Home advice"
+  ],
+  "faqs": [
+    {
+      "q": "What will you actually do in a fall risk check?",
+      "a": "We ask about past falls and your health, then watch you get up from a chair, walk a little and stand in a few positions. We also check leg strength, and after that we talk through a plan with you."
+    },
+    {
+      "q": "My grandmother is very old. Is balance training safe for her?",
+      "a": "We start at a level she can manage, stay close to support her and increase slowly. Please tell us about any heart, bone or blood pressure problems."
+    },
+    {
+      "q": "Do we need a doctor's referral?",
+      "a": "Not to book an assessment. Do bring her reports and the list of medicines she takes."
+    },
+    {
+      "q": "I feel giddy when I get up. Could that be why I fell?",
+      "a": "It could. Please see a doctor about it. If dizziness or vertigo is part of the picture, our balance and vestibular rehabilitation may also be involved."
+    },
+    {
+      "q": "Papa says it was only a slip. Should we still get him checked?",
+      "a": "It is a good idea, especially if he has slipped before or now walks more carefully than he used to. It is easier to work on balance before a bad fall than after one."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

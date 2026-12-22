@@ -1,0 +1,46 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Pelvic pain physiotherapy",
+  "department": "https://www.navthera.in/pelvic-health-physiotherapy",
+  "warning_signs": "See a doctor promptly for fever, sudden severe pain, unusual bleeding, pain in pregnancy, blood in urine or stool, or unexplained weight loss.",
+  "signs": [
+    "An ache or pressure low in your tummy or pelvis",
+    "Pain that builds up the longer you sit, at a desk or on a long bus journey",
+    "Pain during or after sex",
+    "Pain when your bladder is full or during a bowel movement",
+    "Soreness around the tailbone, hips or lower back"
+  ],
+  "treatments": [
+    "Relaxation training",
+    "Breathing",
+    "Gentle mobility",
+    "Biofeedback",
+    "Sitting and activity advice",
+    "Magnetic stimulation chair"
+  ],
+  "faqs": [
+    {
+      "q": "Can I ask for a lady physiotherapist?",
+      "a": "Do tell us your preference, woman or man, when you book. The team will let you know who is available."
+    },
+    {
+      "q": "Will there be an internal examination?",
+      "a": "Not necessarily. Nothing happens without it being explained to you and without your consent, and you can say no or stop at any point."
+    },
+    {
+      "q": "I am a man with pelvic pain. Do you see men too?",
+      "a": "Yes, we do."
+    },
+    {
+      "q": "Should I see a doctor before coming to you?",
+      "a": "Yes, if the pain is new or nobody has found a reason for it yet. Bring whatever they found with you."
+    },
+    {
+      "q": "My tests are all normal but it still hurts. What now?",
+      "a": "Normal reports can leave the muscles as one thing still to check. We look at how they tense and relax, though we cannot say before assessing you that they are the cause."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

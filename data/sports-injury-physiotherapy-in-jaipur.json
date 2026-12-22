@@ -1,0 +1,46 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Sports injury physiotherapy",
+  "department": "https://www.navthera.in/sports-rehabilitation",
+  "warning_signs": "See a doctor urgently for a suspected fracture or dislocation, a pop with rapid swelling, numbness, or a head knock with confusion or vomiting.",
+  "signs": [
+    "Pain or swelling after a twist, pull or fall",
+    "A joint that feels loose or gives way",
+    "Pain that comes back every time you play",
+    "You have lost strength or pace",
+    "You are recovering from a ligament or meniscus operation"
+  ],
+  "treatments": [
+    "Early care",
+    "Strength and control",
+    "Sport drills",
+    "Pool work",
+    "Modalities",
+    "Stopping a repeat"
+  ],
+  "faqs": [
+    {
+      "q": "When can I play again?",
+      "a": "When you can pass the strength and sport tests. A date on the calendar cannot tell us that. If you had surgery, your surgeon's advice comes first."
+    },
+    {
+      "q": "Ice or heat for my injury?",
+      "a": "It depends on the injury and how old it is, so ask us when we have seen it."
+    },
+    {
+      "q": "Do I have to stop training completely?",
+      "a": "Often not. Parts of your training can usually carry on, and we will tell you which to leave out for now."
+    },
+    {
+      "q": "I only play on weekends. Is this meant for me?",
+      "a": "Yes. We treat weekend players and gym-goers as well as serious athletes."
+    },
+    {
+      "q": "I heard a pop in my knee while playing. Can I wait and see?",
+      "a": "No, see a doctor urgently, particularly if it swelled up fast. Rehab can follow once you know what is injured."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

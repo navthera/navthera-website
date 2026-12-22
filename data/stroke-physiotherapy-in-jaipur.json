@@ -1,0 +1,47 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Stroke physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "warning_signs": "A new stroke is an emergency. If a face droops, an arm or leg suddenly weakens, speech becomes unclear or balance or sight is suddenly lost, call 108 or go to the nearest hospital at once. Do not wait for a physiotherapy appointment.",
+  "signs": [
+    "An arm or leg that feels weak or heavy",
+    "Difficulty standing, walking or keeping your balance",
+    "Muscles that have gone stiff or tight and resist when you move them",
+    "A hand that just stays in your lap while the other does all the work",
+    "A fall since the stroke, or being scared of one",
+    "Changes in speech or swallowing (our speech therapist sees these)"
+  ],
+  "treatments": [
+    "Task practice",
+    "Walking training",
+    "FES",
+    "Virtual reality",
+    "Aquatherapy",
+    "Speech and swallowing"
+  ],
+  "faqs": [
+    {
+      "q": "My father is still in hospital. Can therapy start now?",
+      "a": "Often it can, as soon as his treating doctor says it is safe. Keep the discharge summary handy so that therapy follows the doctor's advice."
+    },
+    {
+      "q": "The stroke was over a year ago. Is it too late?",
+      "a": "No. Practice can still improve movement and daily tasks long after a stroke. How far and how fast differs from person to person, and we will be straight with you about the goals."
+    },
+    {
+      "q": "Should someone from the family come along?",
+      "a": "Yes, if you can manage it. They learn how to help with standing and walking without straining you or their own back, and they can carry on the practice at home."
+    },
+    {
+      "q": "The affected hand hardly moves. Is it still worth working on?",
+      "a": "It is worth getting it assessed. Electrical stimulation and guided practice can be used even when movement is very small, though we cannot promise how much will return."
+    },
+    {
+      "q": "How do we get started?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us when the stroke happened and whether your family member can sit and stand."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

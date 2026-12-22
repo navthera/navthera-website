@@ -1,0 +1,46 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur",
+  "checked": "2026-12-22",
+  "name": "Back pain physiotherapy",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "warning_signs": "Go to emergency care for loss of bladder or bowel control, numbness around the groin or buttocks, weakness in both legs, fever with back pain, or pain after a serious fall.",
+  "signs": [
+    "Pain when you bend, sit or stand",
+    "Pain spreading to the buttock or down the leg",
+    "A stiff back in the morning",
+    "Pain that disturbs your sleep or work",
+    "It keeps coming back"
+  ],
+  "treatments": [
+    "Graded exercise",
+    "Staying active",
+    "Manual therapy",
+    "Spinal decompression",
+    "Aquatherapy",
+    "Posture and lifting"
+  ],
+  "faqs": [
+    {
+      "q": "Should I stay in bed till the pain goes?",
+      "a": "Long bed rest usually slows recovery. Keep moving gently."
+    },
+    {
+      "q": "Do I need an MRI before coming?",
+      "a": "Usually not, unless there are warning signs or your doctor has asked for one."
+    },
+    {
+      "q": "Can sciatica get better without an operation?",
+      "a": "Many cases settle without surgery. If your leg is getting weaker, see a doctor."
+    },
+    {
+      "q": "Can I keep riding my two-wheeler?",
+      "a": "It depends on how your back reacts to sitting and bumps. Tell us how far you ride, and we will work out what to change while it settles."
+    },
+    {
+      "q": "Is the decompression machine for everyone with back pain?",
+      "a": "No. We examine you first and use it only where it makes sense, along with exercise."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

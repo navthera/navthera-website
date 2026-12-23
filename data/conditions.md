@@ -86,3 +86,9 @@ Sports injury physiotherapy in Jaipur for ligament, muscle, ankle and shoulder i
 ## Physiotherapy After ACL Surgery in Jaipur
 
 Physiotherapy after ACL surgery in Jaipur: knee movement, walking, strength and a step by step return to sport, following your surgeon's plan.
+
+Women's Health Physiotherapy
+
+## Diastasis Recti Physiotherapy in Jaipur
+
+Diastasis recti physiotherapy in Jaipur for a tummy gap after pregnancy: how it is checked, safe early exercise and when to see a doctor.

@@ -301,6 +301,8 @@ Book Free Assessment Call Us
 
 - Back Pain Physiotherapy in Jaipur
 
+- Diastasis Recti Physiotherapy in Jaipur
+
 - Posture Problems Physiotherapy in Jaipur
 
 - Sciatica Physiotherapy in Jaipur

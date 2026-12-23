@@ -83,6 +83,10 @@ Targeted diastasis recti repair, posture correction, and pain relief restore the
 
 Addressing muscle weakness, pain, bladder control, and posture together - helping women recover fully and return to daily activities with confidence
 
+## Conditions we treat in this department
+
+Diastasis Recti Physiotherapy in Jaipur
+
 ## Related guides and departments
 
 Guides written by our team, and other Navthera departments that often work alongside this one.

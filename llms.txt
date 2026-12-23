@@ -59,6 +59,7 @@
 - [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.json
 - [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.json
 - [Back Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/back-pain-physiotherapy-in-jaipur.json
+- [Diastasis Recti Physiotherapy in Jaipur](https://www.navthera.in/conditions/diastasis-recti-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/diastasis-recti-physiotherapy-in-jaipur.json
 - [Posture Problems Physiotherapy in Jaipur](https://www.navthera.in/conditions/posture-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/posture-physiotherapy-in-jaipur.json
 - [Sciatica Physiotherapy in Jaipur](https://www.navthera.in/conditions/sciatica-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/sciatica-physiotherapy-in-jaipur.json
 - [Shoulder Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/shoulder-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/shoulder-pain-physiotherapy-in-jaipur.json
@@ -83,6 +84,7 @@
 - [Cardiac & Pulmonary Rehab in Jaipur](https://www.navthera.in/data/cardio-respiratory-rehabilitation.md): https://www.navthera.in/cardio-respiratory-rehabilitation
 - [Conditions We Treat in Jaipur](https://www.navthera.in/data/conditions.md): https://www.navthera.in/conditions
 - [Back Pain Physiotherapy in Jaipur](https://www.navthera.in/data/back-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur
+- [Diastasis Recti Physiotherapy in Jaipur](https://www.navthera.in/data/diastasis-recti-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/diastasis-recti-physiotherapy-in-jaipur
 - [Falls and Balance Physiotherapy in Jaipur](https://www.navthera.in/data/falls-and-balance-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur
 - [Knee Pain and Arthritis Physiotherapy in Jaipur](https://www.navthera.in/data/knee-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur
 - [Men's Pelvic Health Physiotherapy in Jaipur](https://www.navthera.in/data/mens-pelvic-health-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur

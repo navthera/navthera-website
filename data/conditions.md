@@ -57,6 +57,10 @@ Knee pain and arthritis physiotherapy in Jaipur: strengthening, walking and stai
 
 Back pain physiotherapy in Jaipur, including sciatica: assessment, exercise, posture advice, spinal decompression and aquatherapy at Navthera.
 
+## Sciatica Physiotherapy in Jaipur
+
+Sciatica physiotherapy in Jaipur for pain running from the back down the leg: assessment, movement, exercise and clear advice on when to see a doctor.
+
 ## Shoulder Pain Physiotherapy in Jaipur
 
 Shoulder pain physiotherapy in Jaipur for frozen shoulder and rotator cuff trouble: assessment, graded exercise and hands-on care at Navthera.

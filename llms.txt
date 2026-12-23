@@ -59,6 +59,7 @@
 - [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.json
 - [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.json
 - [Back Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/back-pain-physiotherapy-in-jaipur.json
+- [Sciatica Physiotherapy in Jaipur](https://www.navthera.in/conditions/sciatica-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/sciatica-physiotherapy-in-jaipur.json
 - [Shoulder Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/shoulder-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/shoulder-pain-physiotherapy-in-jaipur.json
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.json
 
@@ -85,6 +86,7 @@
 - [Paralysis Physiotherapy in Jaipur](https://www.navthera.in/data/paralysis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur
 - [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur
 - [Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur
+- [Sciatica Physiotherapy in Jaipur](https://www.navthera.in/data/sciatica-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sciatica-physiotherapy-in-jaipur
 - [Shoulder Pain Physiotherapy in Jaipur](https://www.navthera.in/data/shoulder-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/shoulder-pain-physiotherapy-in-jaipur
 - [Spinal Cord Injury Physiotherapy in Jaipur](https://www.navthera.in/data/spinal-cord-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur
 - [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur

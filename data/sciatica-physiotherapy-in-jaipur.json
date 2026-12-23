@@ -1,0 +1,72 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/sciatica-physiotherapy-in-jaipur",
+  "checked": "2026-12-23",
+  "name": "Sciatica physiotherapy",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What is sciatica?",
+    "answer": "Sciatica is pain that runs from the lower back or buttock down the leg. It is a symptom, not a single disease. A nerve root in the lower back may be irritated, often near a disc, and the pain, tingling or numbness then travels along the leg. Other problems around the hip can feel similar, which is why an assessment matters. Many people improve over weeks while staying gently active. Some need a doctor's opinion, scans or other treatment. A physiotherapist checks your leg strength, feeling and reflexes first, and will send you to a doctor before exercising if something does not fit."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for sciatica?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, has over seven years of experience in orthopaedic and sports physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, the team checks your nerve signs before choosing exercise, and equipment such as robotic spinal decompression is only one possible addition. You will know what each step is for and when we would ask a doctor to look."
+  },
+  "warning_signs": "Call 108 after a serious fall or accident with back pain: keep still.\nGo to a hospital emergency department now for loss of bladder or bowel control or trouble passing urine, numbness around the groin or buttocks, weakness or pain in both legs, or a foot that suddenly drags.\nSee a doctor before booking, and the same day, for new tingling, numbness or weakness, fever, unexplained weight loss, a history of cancer, or severe pain that is quickly getting worse.",
+  "signs": [
+    "Pain travelling from the lower back or buttock into one leg",
+    "Burning or electric feeling down the back or side of the leg, already checked by a doctor",
+    "Worse after sitting on a two-wheeler or at a desk",
+    "Pain when bending forward to wash or tie laces",
+    "Relief when you change position or walk a little",
+    "Stiff lower back in the morning"
+  ],
+  "treatments": [
+    "Finding easing positions",
+    "Graded movement",
+    "Trunk and hip strength",
+    "Decompression or other aids",
+    "Riding and sitting",
+    "Home plan"
+  ],
+  "recovery": {
+    "question": "How does sciatica usually improve?",
+    "stages": [
+      {
+        "name": "Calming down",
+        "what": "Less leg pain, better sleep, moving in short bouts."
+      },
+      {
+        "name": "Rebuilding",
+        "what": "Longer sitting and walking, and strength work."
+      },
+      {
+        "name": "Staying active",
+        "what": "Return to riding, work and chores with a plan for flare-ups."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is bed rest a good idea?",
+      "a": "Long bed rest usually does not help. Keep moving in small amounts unless a doctor has said otherwise."
+    },
+    {
+      "q": "Do I need an MRI first?",
+      "a": "Not always. A doctor decides, especially if there are warning signs."
+    },
+    {
+      "q": "Should I do stretches from a video?",
+      "a": "Some stretches aggravate an irritated nerve. Have yours checked first."
+    },
+    {
+      "q": "Is sciatica the same as a slip disc?",
+      "a": "No. Sciatica is the pain down the leg. A slip disc is one possible cause of it. An assessment, and a doctor where needed, helps find out what is behind yours."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Say which leg hurts and how long it has been."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

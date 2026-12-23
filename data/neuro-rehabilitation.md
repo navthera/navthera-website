@@ -3,7 +3,7 @@ Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepas
 
 Department
 
-# Neuro Rehabilitation Centre in Jaipur — Stroke, Spinal Cord & Parkinson's
+# Neuro Rehabilitation Centre in Jaipur for Stroke, Spinal Cord & Parkinson's
 
 Advanced neurological rehabilitation combining robotics, virtual reality, and aquatherapy to accelerate recovery.
 
@@ -14,6 +14,14 @@ Neuro Rehabilitation
 Neuro rehabilitation is physiotherapy for people whose difficulty with movement comes from the nervous system — the brain, the spinal cord, or the nerves that carry instructions to the muscles — rather than from a joint or a muscle alone. A stroke, a spinal injury, Parkinson's disease or a nerve condition can take away things that were once automatic: standing up, crossing a room, holding a cup steadily.
 
 This is the department at Navthera in Jaipur that works on exactly that. The nervous system is able to relearn, and rehabilitation is the structured, repeated practice that helps it do so — safer movement, fuller use of the arms and legs, and as much daily independence as your condition allows.
+
+Start Here
+
+## Neuro physiotherapy clinic in Jaipur for stroke, paralysis and spinal cord injury
+
+Navthera is a neuro physiotherapy clinic in Jaipur. Neurorehabilitation, also called neurological physical therapy, is practice that helps people move again after the brain, spinal cord or nerves are affected.
+
+Read about stroke physiotherapy, paralysis physiotherapy or spinal cord injury physiotherapy.
 
 Conditions We Treat
 
@@ -100,6 +108,24 @@ Cognitive & Other
 - Neurogenic bladder and bowel dysfunction
 
 - Loss of independence in daily activities
+
+Neurorehabilitation
+
+## What a week of neuro rehab looks like
+
+There is no single timetable. The number of visits and the length of each one are decided after your assessment, and they change as you do. A week in neurological physical therapy often includes:
+
+- Practising real tasks, such as standing up, walking and using the affected hand
+
+- Walking or balance training, with robotic-assisted gait training if it suits you
+
+- Sessions with virtual reality, electrical stimulation or EMG biofeedback where they help a goal
+
+- Water-based practice if your doctor and physiotherapist agree it is safe
+
+- Speech or swallowing therapy if needed
+
+- A short home plan for the days in between, and a check on what became easier
 
 What We Offer
 
@@ -192,6 +218,10 @@ General physio addresses muscle and joint issues. Neuro rehabilitation specifica
 ### Can elderly patients with Parkinson's or MS benefit?
 
 Yes. VR therapy and robotic support are specifically designed to work with progressive conditions like Parkinson's and MS. The goal is slowing decline, improving walking and balance, and maintaining independence as long as possible - which makes an enormous difference in quality of life.
+
+### How can family members help with neuro rehabilitation?
+
+At home, help with sitting, standing and walking only in the way the physiotherapist has advised, practise the home plan together and give the person time to try. Tell the therapist about falls or changes in mood. For sudden new weakness or trouble speaking, call 108.
 
 Where To Find Us
 

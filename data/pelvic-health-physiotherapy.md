@@ -49,6 +49,30 @@ Neurological & Functional
 
 - Chronic pelvic muscle tightness
 
+Start Here
+
+## Pelvic floor therapy for your concern
+
+Pelvic floor therapy is physical therapy for the muscles that support the bladder, bowel and pelvis. Read about urinary incontinence physiotherapy, pelvic organ prolapse physiotherapy or pelvic pain physiotherapy.
+
+Bladder Leaks
+
+## Stress incontinence and pelvic floor (Kegel) exercises
+
+Stress incontinence means urine leaks when you cough, sneeze, laugh, lift or climb stairs. Pelvic floor exercises, often called Kegel exercises, train the muscles that help hold the bladder closed.
+
+The squeeze is like stopping yourself from passing wind, drawing up and in, while you keep breathing and leave your stomach, thighs and buttocks relaxed. Do not practise by stopping your urine midway. Many people are unsure whether they are using the right muscles, so a physiotherapist can check and set how long to hold and how often.
+
+Kegels do not suit everyone. If squeezing brings on pain, or your muscles already feel tight, stop and ask for an assessment first.
+
+For Men
+
+## Pelvic floor therapy for men
+
+Men have a pelvic floor too. Physical therapy may help with leaking after prostate surgery, some kinds of pelvic pain and erection difficulties. Follow your surgeon's advice on when to start after an operation. See men's pelvic health physiotherapy in Jaipur.
+
+Go to a hospital emergency department now if you cannot pass urine or have numbness around the groin. See a doctor the same day for blood in your urine or fever with pelvic pain.
+
 What We Offer
 
 How It Helps You
@@ -114,5 +138,9 @@ This varies by condition and severity. Most patients benefit from 1-2 sessions p
 ### Can I combine pelvic rehab with women's health rehab?
 
 Yes, absolutely. In fact, integrating pelvic therapy with postpartum core rehabilitation and mobility work often produces better overall recovery. Our women's health program at Navthera includes both specialities to address complete postpartum rehabilitation.
+
+### What does pelvic floor physical therapy cost in Jaipur?
+
+Fees depend on your assessment and the plan your physiotherapist recommends. Ask us on WhatsApp or call +91 97845 32400.
 
 Book Pelvic Health Consultation

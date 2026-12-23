@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Pelvic Health Physiotherapy
@@ -9,7 +9,7 @@ Do you cross your legs before a sneeze, or check where the toilet is before goin
 
 Overview
 
-## What it is
+## What are the types of urinary incontinence?
 
 There are two main patterns. In one, a little urine escapes when you cough, sneeze, laugh or lift a full bucket. In the other, the urge comes on suddenly and you cannot reach the toilet in time. You can also have a mix of the two.
 
@@ -19,13 +19,13 @@ You may also want to read: men's pelvic health and pelvic organ prolapse.
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for urine leaks?
 
 Plenty of people do pelvic exercises for months and never learn they were squeezing the wrong muscles. EMG biofeedback settles that on the first tries, showing on screen exactly what you are using. Our functional magnetic stimulation chair then gives deep, repeated contractions while you sit, fully clothed, with no probe and no undressing, if it is safe for you. Add a bladder diary, a plan you can follow at home and a quiet, private visit, and leaks stop running your day.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When can physiotherapy help urinary incontinence?
 
 - Leaking when you cough, laugh or lift
 
@@ -41,7 +41,7 @@ Get urgent medical care: See a doctor quickly for blood in urine, burning with f
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - A private talk about when you leak, what you drink and how often you go
 
@@ -55,7 +55,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## How does physiotherapy treat urinary incontinence?
 
 ### Pelvic floor muscle training
 
@@ -85,23 +85,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## How does bladder control improve?
 
 1
 
-#### Find the muscles
+### Find the muscles
 
 Getting the technique right comes first.
 
 2
 
-#### Make them stronger
+### Make them stronger
 
 Regular practice over several weeks.
 
 3
 
-#### Use them in daily life
+### Use them in daily life
 
 Staying dry while coughing, lifting and exercising.
 

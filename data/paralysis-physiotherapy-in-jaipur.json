@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Paralysis physiotherapy",
   "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What causes paralysis?",
+    "answer": "Stroke is one cause. Others include injury to the spinal cord or brain, Guillain-Barré syndrome and nerve problems such as Bell's palsy, which affects the face. What you can expect depends heavily on which of these it is. Some nerve problems improve a great deal with time. With other conditions, the work is more about keeping the body healthy and finding new ways to manage on your own."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for paralysis?",
+    "answer": "When a limb will not move, the hardest part is not giving up on it. Functional electrical stimulation can make a weak muscle contract so your brain or nerve gets the signal again, and EMG biofeedback picks up tiny efforts that nobody can see, so you know they count. For standing and walking there is robotic-assisted training, and in the warm pool water takes your weight. Dr. Priyanka Sharma and the neuro team at Navthera plan each step around the cause of your paralysis."
+  },
   "warning_signs": "Any sudden weakness or facial droop is an emergency. Call 108 or go to hospital immediately, even if it improves.",
   "signs": [
     "One side of the body is weak or not moving",
@@ -20,6 +28,23 @@
     "Aquatherapy",
     "Family training"
   ],
+  "recovery": {
+    "question": "What are the stages of paralysis rehabilitation?",
+    "stages": [
+      {
+        "name": "Prevent problems",
+        "what": "Guard against stiff joints, bed sores and strain on the shoulder."
+      },
+      {
+        "name": "Wake up movement",
+        "what": "Look for every movement that returns and strengthen it."
+      },
+      {
+        "name": "Put it to use",
+        "what": "Eating, washing, dressing and getting around."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "Can lakwa be cured with physiotherapy?",

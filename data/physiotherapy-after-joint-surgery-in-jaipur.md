@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Orthopaedic Rehabilitation
@@ -9,7 +9,7 @@ Your operation is done and you are home, and now even bending the knee or liftin
 
 Overview
 
-## What it is
+## Which joint surgeries do we help with?
 
 We see people after knee and hip replacement, shoulder operations, ligament reconstruction and surgery to fix a fracture.
 
@@ -19,13 +19,13 @@ You may also want to read: knee pain physiotherapy and aquatherapy in Jaipur.
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera after joint surgery?
 
 After an operation, the muscles often switch off and the joint stiffens while you wait for pain to ease. We work both ends of that problem: functional electrical stimulation to switch a quiet thigh or shoulder back on, cryotherapy for swelling, and TECAR or Class IV laser where suitable for soreness. Once your wound has healed, the underwater treadmill lets you walk with much less load on the new joint. Dr. Radhika Sharma, an orthopaedic physiotherapist, follows your surgeon's rules throughout.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When do you need physiotherapy after joint surgery?
 
 - You have just come home after joint surgery
 
@@ -39,7 +39,7 @@ Get urgent medical care: Contact your surgeon or go to hospital for fever, a hot
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - Your operation notes, implant details and what the surgeon has restricted
 
@@ -53,7 +53,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## What does physiotherapy after joint surgery include?
 
 ### Range of movement
 
@@ -83,23 +83,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## What are the stages of recovery after joint surgery?
 
 1
 
-#### Early days
+### Early days
 
 Keep the repair safe, bring the swelling down and move carefully.
 
 2
 
-#### In the middle
+### In the middle
 
 Win back bending and strength, and walk better.
 
 3
 
-#### Later on
+### Later on
 
 Stairs, longer walks, work and sport, as your surgeon clears them.
 

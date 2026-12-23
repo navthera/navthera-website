@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Falls and balance physiotherapy",
   "department": "https://www.navthera.in/geriatric-physiotherapy",
+  "overview": {
+    "question": "Why do older people fall?",
+    "answer": "Older people rarely fall for just one reason. Weak legs may be part of it, along with painful joints, poor eyesight, dizziness, numb feet or a medicine that makes them drowsy. The house plays a part too: a wet bathroom floor, a loose mat, a dark passage at night. Exercise can do a lot for strength and balance. It cannot fix everything, so if we notice something like giddiness on standing up, or a medicine list that needs a second look, we will ask you to take it to your doctor."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for falls and balance?",
+    "answer": "You cannot practise balance safely if every wobble frightens you. In our temperature-controlled pool, Rajasthan's first purpose-built aquatherapy pool, water catches you slowly, so you can try steps and turns you would avoid on land. The underwater treadmill builds walking confidence with less weight on sore knees and hips, and virtual reality balance tasks train quick reactions. A patient lift helps you in and out if stairs into water are not possible. All of it sits on Gopalpura Bypass, at Jaipur's most advanced rehab centre."
+  },
   "warning_signs": "Go to a hospital straight away after a fall with a head knock, blackout, severe pain, inability to stand or walk, or new weakness or speech trouble.",
   "signs": [
     "A fall or a near fall in the past year",
@@ -21,6 +29,23 @@
     "Walking aid check",
     "Home advice"
   ],
+  "recovery": {
+    "question": "What are the stages of balance training?",
+    "stages": [
+      {
+        "name": "Find the reasons",
+        "what": "We work out why the falls are happening and where to begin."
+      },
+      {
+        "name": "Get stronger",
+        "what": "Strength and balance work that steps up as you improve."
+      },
+      {
+        "name": "Stay steady",
+        "what": "A short routine at home. Balance slips again if you stop practising."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "What will you actually do in a fall risk check?",

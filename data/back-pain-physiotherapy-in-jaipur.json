@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Back pain physiotherapy",
   "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What kind of back pain do you have?",
+    "answer": "Some people mainly feel stiff. Others have been told they have spondylosis or a disc problem, or have sciatica, where the pain runs down the leg. A scan report can sound scary. Many of the changes it lists come with age and may not be why you hurt, which is why we listen to your story and examine you as well as reading it."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for back pain?",
+    "answer": "Back pain responds to the right exercise, but first it has to be calm enough to let you move. Our robotic spinal decompression may ease pressure on irritated discs, and shockwave, Class IV laser and TECAR are options for stubborn soft tissue pain, only after assessment. The warm pool lets you bend and walk without your full weight pressing down, which many find kinder than a gym floor. From there you build strength with a plan that fits your desk, your scooter and your sleep."
+  },
   "warning_signs": "Go to emergency care for loss of bladder or bowel control, numbness around the groin or buttocks, weakness in both legs, fever with back pain, or pain after a serious fall.",
   "signs": [
     "Pain when you bend, sit or stand",
@@ -20,6 +28,23 @@
     "Aquatherapy",
     "Posture and lifting"
   ],
+  "recovery": {
+    "question": "How does back pain usually improve?",
+    "stages": [
+      {
+        "name": "Ease the pain",
+        "what": "Comfortable positions and gentle movement."
+      },
+      {
+        "name": "Build up",
+        "what": "More strength, and sitting or walking for longer."
+      },
+      {
+        "name": "Keep it away",
+        "what": "A routine that makes flare-ups less frequent."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "Should I stay in bed till the pain goes?",

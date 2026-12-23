@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Orthopaedic Rehabilitation
@@ -9,7 +9,7 @@ If you take the stairs one step at a time, or think twice before sitting on the 
 
 Overview
 
-## What it is
+## What causes knee pain?
 
 Arthritis is one reason knees hurt, but not the only one. The trouble may be around the kneecap, in a ligament or cartilage, or may start at the hip or foot.
 
@@ -19,13 +19,13 @@ You may also want to read: physiotherapy after joint surgery and aquatherapy in 
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for knee pain?
 
 A painful knee needs stronger muscles, but loading it on land can hurt too much to start. In Rajasthan's first purpose-built aquatherapy pool you can walk, squat and climb a step while water carries much of your weight. On land, focused and radial shockwave, Class IV laser and TECAR are there when your knee needs settling enough to exercise, and Dr. Radhika Sharma's orthopaedic team decides which fits. You get the machines and the exercise plan in one place, not one or the other.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When can physiotherapy help knee pain?
 
 - Pain going up or down stairs
 
@@ -41,7 +41,7 @@ Get urgent medical care: Get urgent care for a knee you cannot bear weight on af
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - Where it hurts and what brings the pain on
 
@@ -55,7 +55,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## How does physiotherapy treat knee pain?
 
 ### Strength exercise
 
@@ -85,23 +85,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## How does knee pain usually improve?
 
 1
 
-#### Settle it down
+### Settle it down
 
 Calm the sore phase and begin gently.
 
 2
 
-#### Get strong
+### Get strong
 
 Exercises that gradually get harder. This is the biggest part.
 
 3
 
-#### Keep it going
+### Keep it going
 
 A routine you can do at home.
 

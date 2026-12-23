@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Physiotherapy after joint surgery",
   "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "Which joint surgeries do we help with?",
+    "answer": "We see people after knee and hip replacement, shoulder operations, ligament reconstruction and surgery to fix a fracture. Your neighbour may have been walking freely by a certain week, but their operation was not yours. Each surgery has its own rules about how much weight you may put on it and how far you may bend it. We follow your surgeon's instructions and go by how your joint is doing."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after joint surgery?",
+    "answer": "After an operation, the muscles often switch off and the joint stiffens while you wait for pain to ease. We work both ends of that problem: functional electrical stimulation to switch a quiet thigh or shoulder back on, cryotherapy for swelling, and TECAR or Class IV laser where suitable for soreness. Once your wound has healed, the underwater treadmill lets you walk with much less load on the new joint. Dr. Radhika Sharma, an orthopaedic physiotherapist, follows your surgeon's rules throughout."
+  },
   "warning_signs": "Contact your surgeon or go to hospital for fever, a hot or red swollen wound, discharge from the wound, calf pain or swelling, sudden breathlessness or chest pain.",
   "signs": [
     "You have just come home after joint surgery",
@@ -19,6 +27,23 @@
     "Aquatherapy",
     "Home plan"
   ],
+  "recovery": {
+    "question": "What are the stages of recovery after joint surgery?",
+    "stages": [
+      {
+        "name": "Early days",
+        "what": "Keep the repair safe, bring the swelling down and move carefully."
+      },
+      {
+        "name": "In the middle",
+        "what": "Win back bending and strength, and walk better."
+      },
+      {
+        "name": "Later on",
+        "what": "Stairs, longer walks, work and sport, as your surgeon clears them."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "How soon after my operation should I start?",

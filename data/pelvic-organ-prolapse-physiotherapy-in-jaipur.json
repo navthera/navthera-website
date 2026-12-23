@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Pelvic organ prolapse physiotherapy",
   "department": "https://www.navthera.in/pelvic-health-physiotherapy",
+  "overview": {
+    "question": "What causes pelvic organ prolapse?",
+    "answer": "Prolapse is seen more after childbirth and menopause. A long-standing cough, constipation or regularly lifting heavy things can add to it. Please see a gynaecologist first to confirm what has moved and how far. Exercise can ease the symptoms. A bigger prolapse may need a pessary (a support placed in the vagina) or surgery, and your doctor will decide that."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for prolapse?",
+    "answer": "Holding a pelvic floor contraction correctly is a skill, and a mirror-and-guess approach often fails. With EMG biofeedback you see how strong and how long you can hold, then watch it improve week by week. Where your physiotherapist finds it appropriate, the functional magnetic stimulation chair adds deep contractions while you stay clothed. You also learn lifting and bowel habits that fit real life, such as carrying water or children. Everything happens privately at Navthera on Gopalpura Bypass, Jaipur."
+  },
   "warning_signs": "See your gynaecologist promptly if a bulge is stuck outside, bleeds, or you cannot pass urine.",
   "signs": [
     "A heavy or dragging feeling",
@@ -20,6 +28,23 @@
     "Biofeedback",
     "Exercise choices"
   ],
+  "recovery": {
+    "question": "How do prolapse symptoms usually ease?",
+    "stages": [
+      {
+        "name": "Learn",
+        "what": "Getting the squeeze right."
+      },
+      {
+        "name": "Strengthen",
+        "what": "Several weeks of regular practice."
+      },
+      {
+        "name": "Feel confident",
+        "what": "Lifting and exercising with less of that heaviness."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "Will exercises push everything back up?",

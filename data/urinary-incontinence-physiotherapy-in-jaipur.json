@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Urinary incontinence physiotherapy",
   "department": "https://www.navthera.in/pelvic-health-physiotherapy",
+  "overview": {
+    "question": "What are the types of urinary incontinence?",
+    "answer": "There are two main patterns. In one, a little urine escapes when you cough, sneeze, laugh or lift a full bucket. In the other, the urge comes on suddenly and you cannot reach the toilet in time. You can also have a mix of the two. It may start after childbirth, around menopause, after prostate surgery, after a stroke or spinal injury, or just with age. Ask a doctor to check for infection and other causes too."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for urine leaks?",
+    "answer": "Plenty of people do pelvic exercises for months and never learn they were squeezing the wrong muscles. EMG biofeedback settles that on the first tries, showing on screen exactly what you are using. Our functional magnetic stimulation chair then gives deep, repeated contractions while you sit, fully clothed, with no probe and no undressing, if it is safe for you. Add a bladder diary, a plan you can follow at home and a quiet, private visit, and leaks stop running your day."
+  },
   "warning_signs": "See a doctor quickly for blood in urine, burning with fever, being unable to pass urine, or new leakage with leg weakness or numbness around the groin.",
   "signs": [
     "Leaking when you cough, laugh or lift",
@@ -20,6 +28,23 @@
     "Biofeedback",
     "Habit advice"
   ],
+  "recovery": {
+    "question": "How does bladder control improve?",
+    "stages": [
+      {
+        "name": "Find the muscles",
+        "what": "Getting the technique right comes first."
+      },
+      {
+        "name": "Make them stronger",
+        "what": "Regular practice over several weeks."
+      },
+      {
+        "name": "Use them in daily life",
+        "what": "Staying dry while coughing, lifting and exercising."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "How long before the exercises make a difference?",

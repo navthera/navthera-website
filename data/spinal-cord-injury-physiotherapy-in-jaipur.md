@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Neuro Rehabilitation
@@ -9,7 +9,7 @@ After a spinal cord injury, the question in every family is how much the person 
 
 Overview
 
-## What it is
+## What matters most after a spinal cord injury?
 
 Two things matter a lot here: how high up the cord is injured, and whether the injury is complete or incomplete. We read your doctor's findings and then check for ourselves what each muscle can do right now.
 
@@ -19,13 +19,13 @@ You may also want to read: spinal injury recovery guide and pelvic health physio
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera after a spinal cord injury?
 
 A spinal injury calls for more than a set of bed exercises. Our active passive trainer keeps legs moving before you can move them yourself and hands the work back as strength returns. Robotic-assisted gait training and the underwater treadmill make supported, upright practice possible, and a patient lift lowers you into Rajasthan's first purpose-built therapy pool without struggle. Where bladder control is affected and your doctor agrees, the magnetic stimulation chair can help. Few places in Jaipur can offer all of this under one roof.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When can physiotherapy help after a spinal cord injury?
 
 - Weakness or paralysis in the legs or arms
 
@@ -41,7 +41,7 @@ Get urgent medical care: Sudden new weakness, numbness, loss of bladder or bowel
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - The level and type of injury, from your reports
 
@@ -55,7 +55,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## What does spinal cord injury physiotherapy include?
 
 ### Active and passive cycling
 
@@ -85,23 +85,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## What are the stages of spinal cord injury rehabilitation?
 
 1
 
-#### Look after the body
+### Look after the body
 
 Breathing, positions in bed, skin and joints.
 
 2
 
-#### Get control back
+### Get control back
 
 Sitting, rolling and moving from one seat to another.
 
 3
 
-#### Do more yourself
+### Do more yourself
 
 Wheelchair or walking skills, plus a routine for home.
 

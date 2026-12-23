@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Knee pain physiotherapy",
   "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What causes knee pain?",
+    "answer": "Arthritis is one reason knees hurt, but not the only one. The trouble may be around the kneecap, in a ligament or cartilage, or may start at the hip or foot. If it is arthritis, the usual first steps are exercise, keeping your weight in check and adjusting how much you do, along with any medicines your doctor gives."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for knee pain?",
+    "answer": "A painful knee needs stronger muscles, but loading it on land can hurt too much to start. In Rajasthan's first purpose-built aquatherapy pool you can walk, squat and climb a step while water carries much of your weight. On land, focused and radial shockwave, Class IV laser and TECAR are there when your knee needs settling enough to exercise, and Dr. Radhika Sharma's orthopaedic team decides which fits. You get the machines and the exercise plan in one place, not one or the other."
+  },
   "warning_signs": "Get urgent care for a knee you cannot bear weight on after a twist or fall, sudden large swelling, or a hot red knee with fever.",
   "signs": [
     "Pain going up or down stairs",
@@ -20,6 +28,23 @@
     "Pacing",
     "Footwear and aids"
   ],
+  "recovery": {
+    "question": "How does knee pain usually improve?",
+    "stages": [
+      {
+        "name": "Settle it down",
+        "what": "Calm the sore phase and begin gently."
+      },
+      {
+        "name": "Get strong",
+        "what": "Exercises that gradually get harder. This is the biggest part."
+      },
+      {
+        "name": "Keep it going",
+        "what": "A routine you can do at home."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "My knee hurts. Should I just rest it?",

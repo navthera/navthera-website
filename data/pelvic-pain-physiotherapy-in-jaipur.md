@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Pelvic Health Physiotherapy
@@ -9,7 +9,7 @@ Pelvic pain is hard to talk about, so many people put up with it for months. If 
 
 Overview
 
-## What it is
+## What causes pelvic pain?
 
 Your pelvic floor is a group of muscles stretched like a hammock below the bladder and bowel. It can stay clenched, the way your shoulders do when you are stressed, and start to ache. This sometimes follows childbirth, an operation, an injury, long hours of sitting or simply being in pain for a long time.
 
@@ -19,13 +19,13 @@ You may also want to read: urinary incontinence physiotherapy and men's pelvic h
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for pelvic pain?
 
 Pelvic pain often stays hidden because people are embarrassed to describe it, and many clinics have nothing beyond a sheet of exercises. Here, EMG biofeedback lets you watch your muscles on a screen and see them finally let go, which words alone rarely manage. Our functional magnetic stimulation chair can strengthen weak pelvic muscles while you stay fully clothed, when your physiotherapist finds it suitable. You have a private room, time to talk, and the backing of Jaipur's most advanced physiotherapy and rehab centre.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When can physiotherapy help pelvic pain?
 
 - An ache or pressure low in your tummy or pelvis
 
@@ -41,7 +41,7 @@ Get urgent medical care: See a doctor promptly for fever, sudden severe pain, un
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - A private talk about your pain, your bladder and bowel habits and your health so far
 
@@ -53,7 +53,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## How does physiotherapy treat pelvic pain?
 
 ### Relaxation training
 
@@ -83,23 +83,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## How does pelvic pain usually settle?
 
 1
 
-#### Make sense of it
+### Make sense of it
 
 You notice what sets the pain off and learn a few ways to calm it at home.
 
 2
 
-#### Let go
+### Let go
 
 Work on relaxing, breathing and moving freely.
 
 3
 
-#### Get back to normal
+### Get back to normal
 
 Sitting, exercise and daily life with fewer bad days.
 

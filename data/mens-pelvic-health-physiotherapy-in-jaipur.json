@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Men's pelvic health physiotherapy",
   "department": "https://www.navthera.in/pelvic-health-physiotherapy",
+  "overview": {
+    "question": "When do men need pelvic physiotherapy?",
+    "answer": "Often a man first hears of pelvic physiotherapy when he is already home from prostate surgery and changing pads. If your operation is still ahead, it helps to learn the muscles now and pick up the practice again afterwards. If erections are the worry, please see a doctor first, because the problem can be a sign of diabetes, heart disease or blood pressure trouble. Exercises for the pelvic floor are one part of the care and will not cure it by themselves."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for men's pelvic health?",
+    "answer": "Most men are handed a leaflet after prostate surgery and left to guess. We would rather you see it working. EMG biofeedback shows whether the right muscle is firing, and the magnetic stimulation chair can give strong contractions without you removing a single item of clothing, once your surgeon allows it. Your physiotherapist builds the programme around your operation date, your work and your riding. It is a discreet, practical service from Jaipur's most advanced physiotherapy and rehab centre, not a lecture."
+  },
   "warning_signs": "See a doctor at once for testicular swelling or sudden severe pain, inability to pass urine, blood in urine or semen, or fever.",
   "signs": [
     "Leaking urine after prostate surgery",
@@ -20,6 +28,23 @@
     "Bladder habits",
     "Return to exercise"
   ],
+  "recovery": {
+    "question": "How does recovery go before and after prostate surgery?",
+    "stages": [
+      {
+        "name": "Before surgery",
+        "what": "If an operation is planned, learn the muscles ahead of it."
+      },
+      {
+        "name": "Once the catheter is out",
+        "what": "Start again as your surgeon allows."
+      },
+      {
+        "name": "Back to routine",
+        "what": "Staying in control while walking, lifting and working."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "Will anyone else come to know why I am visiting?",

@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Neuro Rehabilitation
@@ -9,7 +9,7 @@ When someone at home has had a stroke, small things suddenly become big ones, li
 
 Overview
 
-## What it is
+## How does a stroke affect movement?
 
 A stroke can leave one side of the body weak or tight. Some people find their balance has gone, and some have trouble speaking or swallowing. No two people are affected in quite the same way, so we begin with what you can do today.
 
@@ -19,13 +19,13 @@ You may also want to read: stroke recovery guide and speech therapy in Jaipur.
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera after a stroke?
 
 Relearning after a stroke takes a huge number of repetitions, more than tired arms and a single therapist can easily give. Our robotic-assisted gait trainer supports your legs while you practise walking, functional electrical stimulation wakes muscles that will not switch on, and virtual reality turns arm practice into tasks you can see. EMG biofeedback shows the effort on screen. Dr. Priyanka Sharma, with over ten years in neurological physiotherapy, leads this work at Jaipur's most advanced physio and rehab centre.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When can physiotherapy help after a stroke?
 
 - An arm or leg that feels weak or heavy
 
@@ -43,7 +43,7 @@ Get urgent medical care: A new stroke is an emergency. If a face droops, an arm 
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - Your discharge papers, scans and medicines, and anything your doctor has told you not to do
 
@@ -57,7 +57,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## What does stroke physiotherapy include?
 
 ### Task practice
 
@@ -87,23 +87,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## What are the stages of stroke recovery?
 
 1
 
-#### First weeks
+### First weeks
 
 How to lie and sit comfortably, standing up, and moving safely from bed to chair. Your family learns this with you.
 
 2
 
-#### Building up
+### Building up
 
 Walking, using the arm and hand, balance and stamina.
 
 3
 
-#### Getting back to your life
+### Getting back to your life
 
 Stairs, going outdoors, work or hobbies, and exercises to carry on at home.
 

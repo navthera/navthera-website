@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Geriatric Physiotherapy
@@ -9,7 +9,7 @@ Has your mother started holding the wall on her way to the bathroom? A fall, or 
 
 Overview
 
-## What it is
+## Why do older people fall?
 
 Older people rarely fall for just one reason. Weak legs may be part of it, along with painful joints, poor eyesight, dizziness, numb feet or a medicine that makes them drowsy. The house plays a part too: a wet bathroom floor, a loose mat, a dark passage at night.
 
@@ -19,13 +19,13 @@ You may also want to read: vertigo and balance rehabilitation and knee pain phys
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for falls and balance?
 
 You cannot practise balance safely if every wobble frightens you. In our temperature-controlled pool, Rajasthan's first purpose-built aquatherapy pool, water catches you slowly, so you can try steps and turns you would avoid on land. The underwater treadmill builds walking confidence with less weight on sore knees and hips, and virtual reality balance tasks train quick reactions. A patient lift helps you in and out if stairs into water are not possible. All of it sits on Gopalpura Bypass, at Jaipur's most advanced rehab centre.
 
 Is this you?
 
-## Signs physiotherapy may help
+## Who needs balance physiotherapy?
 
 - A fall or a near fall in the past year
 
@@ -43,7 +43,7 @@ Get urgent medical care: Go to a hospital straight away after a fall with a head
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - Your falls: when and where they happened, and what you were doing
 
@@ -57,7 +57,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## What does balance physiotherapy include?
 
 ### Strength training
 
@@ -87,23 +87,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## What are the stages of balance training?
 
 1
 
-#### Find the reasons
+### Find the reasons
 
 We work out why the falls are happening and where to begin.
 
 2
 
-#### Get stronger
+### Get stronger
 
 Strength and balance work that steps up as you improve.
 
 3
 
-#### Stay steady
+### Stay steady
 
 A short routine at home. Balance slips again if you stop practising.
 

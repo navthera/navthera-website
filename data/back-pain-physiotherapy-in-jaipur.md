@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Orthopaedic Rehabilitation
@@ -9,7 +9,7 @@ Maybe it catches when you bend to tie your shoes, or nags after an hour on the s
 
 Overview
 
-## What it is
+## What kind of back pain do you have?
 
 Some people mainly feel stiff. Others have been told they have spondylosis or a disc problem, or have sciatica, where the pain runs down the leg.
 
@@ -19,13 +19,13 @@ You may also want to read: sciatica and slip disc guide and aquatherapy in Jaipu
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for back pain?
 
 Back pain responds to the right exercise, but first it has to be calm enough to let you move. Our robotic spinal decompression may ease pressure on irritated discs, and shockwave, Class IV laser and TECAR are options for stubborn soft tissue pain, only after assessment. The warm pool lets you bend and walk without your full weight pressing down, which many find kinder than a gym floor. From there you build strength with a plan that fits your desk, your scooter and your sleep.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When can physiotherapy help back pain?
 
 - Pain when you bend, sit or stand
 
@@ -41,7 +41,7 @@ Get urgent medical care: Go to emergency care for loss of bladder or bowel contr
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - Where the pain travels and what makes it better or worse
 
@@ -53,7 +53,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## How does physiotherapy treat back pain?
 
 ### Graded exercise
 
@@ -83,23 +83,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## How does back pain usually improve?
 
 1
 
-#### Ease the pain
+### Ease the pain
 
 Comfortable positions and gentle movement.
 
 2
 
-#### Build up
+### Build up
 
 More strength, and sitting or walking for longer.
 
 3
 
-#### Keep it away
+### Keep it away
 
 A routine that makes flare-ups less frequent.
 

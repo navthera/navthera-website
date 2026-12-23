@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Spinal cord injury physiotherapy",
   "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What matters most after a spinal cord injury?",
+    "answer": "Two things matter a lot here: how high up the cord is injured, and whether the injury is complete or incomplete. We read your doctor's findings and then check for ourselves what each muscle can do right now. There is more to look after than movement. Skin can break down from sitting or lying in one position, and breathing, joints, bladder and bowel may need care as well. We work with your medical team on these."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after a spinal cord injury?",
+    "answer": "A spinal injury calls for more than a set of bed exercises. Our active passive trainer keeps legs moving before you can move them yourself and hands the work back as strength returns. Robotic-assisted gait training and the underwater treadmill make supported, upright practice possible, and a patient lift lowers you into Rajasthan's first purpose-built therapy pool without struggle. Where bladder control is affected and your doctor agrees, the magnetic stimulation chair can help. Few places in Jaipur can offer all of this under one roof."
+  },
   "warning_signs": "Sudden new weakness, numbness, loss of bladder or bowel control, or a pounding headache with flushing in someone with a high spinal injury needs emergency care now.",
   "signs": [
     "Weakness or paralysis in the legs or arms",
@@ -20,6 +28,23 @@
     "Pelvic floor",
     "Family training"
   ],
+  "recovery": {
+    "question": "What are the stages of spinal cord injury rehabilitation?",
+    "stages": [
+      {
+        "name": "Look after the body",
+        "what": "Breathing, positions in bed, skin and joints."
+      },
+      {
+        "name": "Get control back",
+        "what": "Sitting, rolling and moving from one seat to another."
+      },
+      {
+        "name": "Do more yourself",
+        "what": "Wheelchair or walking skills, plus a routine for home."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "Will I be able to walk again?",

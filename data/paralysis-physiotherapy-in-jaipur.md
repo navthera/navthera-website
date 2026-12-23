@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Neuro Rehabilitation
@@ -9,7 +9,7 @@ Families often use the word lakwa for any part of the body that has stopped movi
 
 Overview
 
-## What it is
+## What causes paralysis?
 
 Stroke is one cause. Others include injury to the spinal cord or brain, Guillain-Barré syndrome and nerve problems such as Bell's palsy, which affects the face.
 
@@ -19,13 +19,13 @@ You may also want to read: stroke physiotherapy and spinal cord injury physiothe
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for paralysis?
 
 When a limb will not move, the hardest part is not giving up on it. Functional electrical stimulation can make a weak muscle contract so your brain or nerve gets the signal again, and EMG biofeedback picks up tiny efforts that nobody can see, so you know they count. For standing and walking there is robotic-assisted training, and in the warm pool water takes your weight. Dr. Priyanka Sharma and the neuro team at Navthera plan each step around the cause of your paralysis.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When can physiotherapy help with paralysis?
 
 - One side of the body is weak or not moving
 
@@ -41,7 +41,7 @@ Get urgent medical care: Any sudden weakness or facial droop is an emergency. Ca
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - The diagnosis, scans and your doctor's advice
 
@@ -55,7 +55,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## What does paralysis physiotherapy include?
 
 ### Stretching and positioning
 
@@ -85,23 +85,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## What are the stages of paralysis rehabilitation?
 
 1
 
-#### Prevent problems
+### Prevent problems
 
 Guard against stiff joints, bed sores and strain on the shoulder.
 
 2
 
-#### Wake up movement
+### Wake up movement
 
 Look for every movement that returns and strengthen it.
 
 3
 
-#### Put it to use
+### Put it to use
 
 Eating, washing, dressing and getting around.
 

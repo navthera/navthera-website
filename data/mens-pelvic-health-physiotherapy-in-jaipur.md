@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Pelvic Health Physiotherapy
@@ -9,7 +9,7 @@ Most men have never been told they have a pelvic floor. These muscles help you c
 
 Overview
 
-## What it is
+## When do men need pelvic physiotherapy?
 
 Often a man first hears of pelvic physiotherapy when he is already home from prostate surgery and changing pads. If your operation is still ahead, it helps to learn the muscles now and pick up the practice again afterwards.
 
@@ -19,13 +19,13 @@ You may also want to read: urinary incontinence physiotherapy and pelvic pain ph
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for men's pelvic health?
 
 Most men are handed a leaflet after prostate surgery and left to guess. We would rather you see it working. EMG biofeedback shows whether the right muscle is firing, and the magnetic stimulation chair can give strong contractions without you removing a single item of clothing, once your surgeon allows it. Your physiotherapist builds the programme around your operation date, your work and your riding. It is a discreet, practical service from Jaipur's most advanced physiotherapy and rehab centre, not a lecture.
 
 Is this you?
 
-## Signs physiotherapy may help
+## Which problems can men's pelvic physiotherapy help?
 
 - Leaking urine after prostate surgery
 
@@ -41,7 +41,7 @@ Get urgent medical care: See a doctor at once for testicular swelling or sudden 
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - Your operation or medical history
 
@@ -53,7 +53,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## What does men's pelvic physiotherapy include?
 
 ### Muscle training
 
@@ -83,23 +83,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## How does recovery go before and after prostate surgery?
 
 1
 
-#### Before surgery
+### Before surgery
 
 If an operation is planned, learn the muscles ahead of it.
 
 2
 
-#### Once the catheter is out
+### Once the catheter is out
 
 Start again as your surgeon allows.
 
 3
 
-#### Back to routine
+### Back to routine
 
 Staying in control while walking, lifting and working.
 

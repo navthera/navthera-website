@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Sports Rehabilitation
@@ -9,7 +9,7 @@ The ankle stops hurting, you go back to the Sunday match, and it rolls again. So
 
 Overview
 
-## What it is
+## Which sports injuries do we treat?
 
 We see sprained ligaments, pulled muscles, tendon pain, ankle and shoulder injuries, and players recovering from sports surgery.
 
@@ -19,13 +19,13 @@ You may also want to read: sports rehabilitation and knee pain physiotherapy.
 
 Why Navthera
 
-## Why come to Navthera for this
+## Why choose Navthera for a sports injury?
 
 Cricketers, runners and gym regulars want to know when they can play again, not just when it stops hurting. Dr. Keshav Choudhary, with a PhD in sports rehabilitation, builds your return around strength and movement tests. Underwater treadmill running lets you keep fitness early without pounding the joint, while shockwave and Class IV laser help stubborn tendon trouble where suitable, and cryotherapy calms fresh swelling. At Jaipur's most advanced physio and rehab centre, the whole journey from first ice to first match stays with one team.
 
 Is this you?
 
-## Signs physiotherapy may help
+## When does a sports injury need physiotherapy?
 
 - Pain or swelling after a twist, pull or fall
 
@@ -41,7 +41,7 @@ Get urgent medical care: See a doctor urgently for a suspected fracture or dislo
 
 First visit
 
-## How we assess you
+## What happens at your first visit?
 
 - How you got hurt and what you play
 
@@ -53,7 +53,7 @@ First visit
 
 Treatment
 
-## What treatment can include
+## How does physiotherapy treat a sports injury?
 
 ### Early care
 
@@ -83,23 +83,23 @@ Not every treatment suits everyone. Your physiotherapist chooses after assessing
 
 Recovery
 
-## How recovery usually goes
+## What are the stages of returning to sport?
 
 1
 
-#### Calm it
+### Calm it
 
 Bring pain and swelling down.
 
 2
 
-#### Rebuild
+### Rebuild
 
 Full movement and strength.
 
 3
 
-#### Return
+### Return
 
 Drills first, then practice, and matches once you pass the tests.
 

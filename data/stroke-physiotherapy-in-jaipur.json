@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Stroke physiotherapy",
   "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "How does a stroke affect movement?",
+    "answer": "A stroke can leave one side of the body weak or tight. Some people find their balance has gone, and some have trouble speaking or swallowing. No two people are affected in quite the same way, so we begin with what you can do today. The brain relearns mostly through practice. That means doing the real movement again and again, with only as much help as you need. Your goals should be ones your family can see for themselves: sitting up without a hand behind your back, walking to the dining table, doing up your shirt buttons."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after a stroke?",
+    "answer": "Relearning after a stroke takes a huge number of repetitions, more than tired arms and a single therapist can easily give. Our robotic-assisted gait trainer supports your legs while you practise walking, functional electrical stimulation wakes muscles that will not switch on, and virtual reality turns arm practice into tasks you can see. EMG biofeedback shows the effort on screen. Dr. Priyanka Sharma, with over ten years in neurological physiotherapy, leads this work at Jaipur's most advanced physio and rehab centre."
+  },
   "warning_signs": "A new stroke is an emergency. If a face droops, an arm or leg suddenly weakens, speech becomes unclear or balance or sight is suddenly lost, call 108 or go to the nearest hospital at once. Do not wait for a physiotherapy appointment.",
   "signs": [
     "An arm or leg that feels weak or heavy",
@@ -21,6 +29,23 @@
     "Aquatherapy",
     "Speech and swallowing"
   ],
+  "recovery": {
+    "question": "What are the stages of stroke recovery?",
+    "stages": [
+      {
+        "name": "First weeks",
+        "what": "How to lie and sit comfortably, standing up, and moving safely from bed to chair. Your family learns this with you."
+      },
+      {
+        "name": "Building up",
+        "what": "Walking, using the arm and hand, balance and stamina."
+      },
+      {
+        "name": "Getting back to your life",
+        "what": "Stairs, going outdoors, work or hobbies, and exercises to carry on at home."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "My father is still in hospital. Can therapy start now?",

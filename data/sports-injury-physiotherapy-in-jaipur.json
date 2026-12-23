@@ -1,9 +1,17 @@
 {
   "publisher": "Navthera Advanced Physio and Rehab Centre",
   "page": "https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "name": "Sports injury physiotherapy",
   "department": "https://www.navthera.in/sports-rehabilitation",
+  "overview": {
+    "question": "Which sports injuries do we treat?",
+    "answer": "We see sprained ligaments, pulled muscles, tendon pain, ankle and shoulder injuries, and players recovering from sports surgery. At first the aim is to protect what is hurt. After that the training starts to look like your sport, whether you bowl fast in gully cricket, play badminton at the society court, run or lift at the gym."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for a sports injury?",
+    "answer": "Cricketers, runners and gym regulars want to know when they can play again, not just when it stops hurting. Dr. Keshav Choudhary, with a PhD in sports rehabilitation, builds your return around strength and movement tests. Underwater treadmill running lets you keep fitness early without pounding the joint, while shockwave and Class IV laser help stubborn tendon trouble where suitable, and cryotherapy calms fresh swelling. At Jaipur's most advanced physio and rehab centre, the whole journey from first ice to first match stays with one team."
+  },
   "warning_signs": "See a doctor urgently for a suspected fracture or dislocation, a pop with rapid swelling, numbness, or a head knock with confusion or vomiting.",
   "signs": [
     "Pain or swelling after a twist, pull or fall",
@@ -20,6 +28,23 @@
     "Modalities",
     "Stopping a repeat"
   ],
+  "recovery": {
+    "question": "What are the stages of returning to sport?",
+    "stages": [
+      {
+        "name": "Calm it",
+        "what": "Bring pain and swelling down."
+      },
+      {
+        "name": "Rebuild",
+        "what": "Full movement and strength."
+      },
+      {
+        "name": "Return",
+        "what": "Drills first, then practice, and matches once you pass the tests."
+      }
+    ]
+  },
   "faqs": [
     {
       "q": "When can I play again?",

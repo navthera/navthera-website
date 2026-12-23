@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/blog/spinal-cord-injury-rehabilitation-jaipur (copied 2026-12-22)
+Source: https://www.navthera.in/blog/spinal-cord-injury-rehabilitation-jaipur (copied 2026-12-23)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 The Navthera Journal · 20 November 2026

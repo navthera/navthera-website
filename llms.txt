@@ -62,6 +62,7 @@
 - [Posture Problems Physiotherapy in Jaipur](https://www.navthera.in/conditions/posture-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/posture-physiotherapy-in-jaipur.json
 - [Sciatica Physiotherapy in Jaipur](https://www.navthera.in/conditions/sciatica-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/sciatica-physiotherapy-in-jaipur.json
 - [Shoulder Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/shoulder-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/shoulder-pain-physiotherapy-in-jaipur.json
+- [Wrist and Hand Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/wrist-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/wrist-pain-physiotherapy-in-jaipur.json
 - [Physiotherapy After ACL Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-acl-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-acl-surgery-in-jaipur.json
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.json
 
@@ -95,6 +96,7 @@
 - [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur
 - [Stroke Physiotherapy in Jaipur](https://www.navthera.in/data/stroke-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur
 - [Urinary Incontinence Physiotherapy in Jaipur](https://www.navthera.in/data/urinary-incontinence-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur
+- [Wrist and Hand Pain Physiotherapy in Jaipur](https://www.navthera.in/data/wrist-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/wrist-pain-physiotherapy-in-jaipur
 - [Book a Physiotherapy Appointment in Jaipur](https://www.navthera.in/data/contact.md): https://www.navthera.in/contact
 - [Geriatric Physiotherapy in Jaipur](https://www.navthera.in/data/geriatric-physiotherapy.md): https://www.navthera.in/geriatric-physiotherapy
 - [Neuro Rehabilitation Centre in Jaipur](https://www.navthera.in/data/neuro-rehabilitation.md): https://www.navthera.in/neuro-rehabilitation

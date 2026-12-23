@@ -307,6 +307,8 @@ Book Free Assessment Call Us
 
 - Shoulder Pain Physiotherapy in Jaipur
 
+- Wrist and Hand Pain Physiotherapy in Jaipur
+
 - Physiotherapy After ACL Surgery in Jaipur
 
 - Physiotherapy After Knee Replacement in Jaipur

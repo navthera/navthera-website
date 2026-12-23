@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/wrist-pain-physiotherapy-in-jaipur",
+  "checked": "2026-12-23",
+  "name": "Wrist and hand pain physiotherapy",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What causes wrist and hand pain?",
+    "answer": "Wrists and hands carry many small tendons and nerves. Repeated gripping, typing or pinching can irritate a tendon, often on the thumb side, and new mothers may notice it from lifting a baby. An old fracture can also leave the joint stiff and weak. Numb or tingling fingers need care. A nerve may be squeezed at the wrist, but the cause can also be in the neck or elsewhere, so get it assessed by a doctor first, especially if it is new, constant or waking you, or if you have diabetes. Two-wheelers ask a lot of the hands, with a clutch to squeeze, a throttle to hold and vibration from rough roads. Kitchen work adds twisting, chopping and lifting heavy vessels with one hand. Telling us which of these you cannot avoid helps us plan exercise and changes that work around your real week."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for wrist and hand pain?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, has over seven years of experience in orthopaedic and sports physiotherapy. Navthera, Jaipur's most advanced physiotherapy and rehabilitation centre, begins with your own tasks, from the keyboard to the kitchen, and checks nerve signs before any strengthening. If the findings point to a doctor or a test, we tell you plainly and do not keep exercising through it."
+  },
+  "warning_signs": "Call 108 now for sudden weakness or numbness of one hand or arm, a drooping face or slurred speech.\nGo to a hospital emergency department after a fall if the wrist is deformed, very swollen, or you cannot move the fingers, or for a deep cut or a pale, cold hand.\nSee a doctor the same day for a hot red swollen wrist, fever, or new or worsening tingling or numbness.",
+  "signs": [
+    "Pain on gripping, wringing or opening a jar",
+    "Ache at the base of the thumb when lifting a child or a pan",
+    "Stiffness after a plaster has been removed",
+    "Soreness that grows through a day of typing",
+    "Weaker grip than before",
+    "Night numbness that a doctor has already checked"
+  ],
+  "treatments": [
+    "Load changes",
+    "Tendon and grip exercise",
+    "Movement after plaster",
+    "Splint advice",
+    "Pain relief aids",
+    "Home programme"
+  ],
+  "recovery": {
+    "question": "How does wrist pain usually improve?",
+    "stages": [
+      {
+        "name": "Settle",
+        "what": "Less irritating load and gentle movement."
+      },
+      {
+        "name": "Strengthen",
+        "what": "Grip and wrist strength for daily chores."
+      },
+      {
+        "name": "Return",
+        "what": "Typing, riding and cooking for longer, with sensible breaks."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should I wear a wrist band all day?",
+      "a": "Not without advice. Long use can leave the wrist weaker."
+    },
+    {
+      "q": "Is it from my phone?",
+      "a": "Heavy thumb use can add to it. We look at your whole day."
+    },
+    {
+      "q": "Can I exercise with numb fingers?",
+      "a": "Get them checked by a doctor first."
+    },
+    {
+      "q": "How soon after a fracture can I start?",
+      "a": "When your treating doctor says the bone is ready to move."
+    },
+    {
+      "q": "Can I keep working during treatment?",
+      "a": "Often yes, with changes such as shorter typing spells or using both hands. We will say if a task should pause for a while."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Say which hand and whether you have had a fall or plaster."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

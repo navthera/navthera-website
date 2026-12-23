@@ -69,6 +69,10 @@ Sciatica physiotherapy in Jaipur for pain running from the back down the leg: as
 
 Shoulder pain physiotherapy in Jaipur for frozen shoulder and rotator cuff trouble: assessment, graded exercise and hands-on care at Navthera.
 
+## Wrist and Hand Pain Physiotherapy in Jaipur
+
+Wrist pain physiotherapy in Jaipur for typing, riding and kitchen strain, stiff hands and numb fingers checked first, at Navthera on Gopalpura Bypass.
+
 ## Physiotherapy After Knee Replacement in Jaipur
 
 Physiotherapy after knee replacement in Jaipur: bending, straightening, walking and stairs, guided by your surgeon's instructions, at Navthera.

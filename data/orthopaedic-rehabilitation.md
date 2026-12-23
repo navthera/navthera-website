@@ -145,7 +145,7 @@ Time in a cast or sling leaves a joint stiff and the muscle around it wasted, an
 
 ## Conditions we treat in this department
 
-Physiotherapy After Joint Surgery in JaipurKnee Pain and Arthritis Physiotherapy in JaipurBack Pain Physiotherapy in JaipurShoulder Pain Physiotherapy in Jaipur
+Physiotherapy After Joint Surgery in JaipurKnee Pain and Arthritis Physiotherapy in JaipurBack Pain Physiotherapy in JaipurShoulder Pain Physiotherapy in JaipurPhysiotherapy After Knee Replacement in Jaipur
 
 ## Related guides and departments
 

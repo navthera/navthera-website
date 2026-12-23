@@ -61,6 +61,10 @@ Back pain physiotherapy in Jaipur, including sciatica: assessment, exercise, pos
 
 Shoulder pain physiotherapy in Jaipur for frozen shoulder and rotator cuff trouble: assessment, graded exercise and hands-on care at Navthera.
 
+## Physiotherapy After Knee Replacement in Jaipur
+
+Physiotherapy after knee replacement in Jaipur: bending, straightening, walking and stairs, guided by your surgeon's instructions, at Navthera.
+
 Sports Rehabilitation
 
 ## Sports Injury Physiotherapy in Jaipur

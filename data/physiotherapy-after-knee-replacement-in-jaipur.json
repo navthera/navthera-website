@@ -1,0 +1,72 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur",
+  "checked": "2026-12-23",
+  "name": "Physiotherapy after knee replacement",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "Why does a new knee need physiotherapy?",
+    "answer": "A new joint does not move well by itself. Swelling, soreness and thigh muscles that have gone quiet all get in the way, so the early work is about getting the knee fully straight, bending a little more, and trusting it with your weight. Your surgeon decides how much weight the leg may take, how far to bend, when the dressing comes off and whether squatting or sitting cross-legged will ever be advised for your implant. Bring the discharge summary so that our plan follows it. Ask your surgeon directly about floor sitting and Indian toilets before you try either."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after knee replacement?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, has over seven years in orthopaedic and sports physiotherapy. Navthera, Jaipur's most advanced physiotherapy and rehabilitation centre, also has Rajasthan's first purpose-built aquatherapy pool, which may be an option once your surgeon says the wound is ready. The centre is on Gopalpura Bypass in Jaipur and is open Monday to Saturday from 8 am to 8 pm, and Sunday from 9 am to 2 pm."
+  },
+  "warning_signs": "Call 108 now for chest pain, sudden breathlessness, coughing blood or fainting after surgery.\nGo to a hospital emergency department now for new pain, swelling, warmth or redness in the calf or thigh, or after a fall when you cannot stand on the leg.\nCall your surgeon the same day for fever, a wound that leaks, opens or grows redder, pain that rises quickly, or new numbness in the foot.",
+  "signs": [
+    "You have had a knee replacement and have been cleared to start therapy",
+    "The knee will not straighten fully when you lie down",
+    "Bending to sit on a chair or get into a car is hard",
+    "You still depend on a walker and want to know the next step",
+    "Stairs feel unsafe",
+    "The thigh feels weak and the knee wobbles"
+  ],
+  "treatments": [
+    "Straightening and bending",
+    "Waking the thigh",
+    "Walking practice",
+    "Stairs",
+    "Swelling care",
+    "Pool work"
+  ],
+  "recovery": {
+    "question": "What happens week by week after knee replacement?",
+    "stages": [
+      {
+        "name": "Weeks 1 to 2",
+        "what": "Swelling control, straightening the knee, short walks at home with support. Timing differs for every person."
+      },
+      {
+        "name": "Weeks 3 to 6",
+        "what": "More bending, stronger thigh, longer walks and first stair practice as cleared."
+      },
+      {
+        "name": "After 6 weeks",
+        "what": "Balance, stamina and the tasks that matter at home, at the pace your surgeon agrees."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "When should therapy start?",
+      "a": "Usually within days of surgery, in hospital. Start outpatient visits when your surgeon advises."
+    },
+    {
+      "q": "Is pain during exercise normal?",
+      "a": "Some discomfort is expected. Severe or rising pain, new swelling or calf pain needs medical advice."
+    },
+    {
+      "q": "When can I ride a scooter or drive?",
+      "a": "Only when your surgeon clears you and you can brake and put your foot down safely."
+    },
+    {
+      "q": "Can I use a western commode?",
+      "a": "It is easier in the early weeks. A raised seat and a rail may help."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us the date of surgery and whether you can travel by car."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

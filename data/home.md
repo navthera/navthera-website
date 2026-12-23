@@ -13,6 +13,8 @@ Navthera is a premium physiotherapy and rehabilitation centre built around a sin
 
 From neurological rehabilitation to sports injury recovery, every department combines compassionate care with advanced technology, designed so that each patient gets the best possible chance of recovery.
 
+Navthera is a physical rehabilitation centre on Gopalpura Bypass for people recovering from stroke, injury, surgery or long-term pain.
+
 ## Walk Through Our Centre
 
 A look inside Navthera — purpose-built for recovery
@@ -66,6 +68,12 @@ Breathing, endurance & cardiac rehabilitation
 ### Women's Health
 
 Pregnancy, postpartum & gynaec recovery
+
+### Find the right physiotherapist
+
+Start with what is troubling you:
+
+Back pain Knee pain Stroke
 
 Now in Rajasthan
 
@@ -203,7 +211,7 @@ Questions
 
 ### Where can I get physiotherapy in Jaipur near Gopalpura Bypass?
 
-Navthera Advanced Physio and Rehab Centre, Jaipur's most advanced physiotherapy and rehab centre, is at 68, Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019. We are open Monday to Saturday, 8 am to 8 pm, and Sunday, 9 am to 2 pm. Call +91 97845 32400 or book an appointment.
+Navthera Advanced Physio and Rehab Centre, Jaipur's most advanced physiotherapy and rehab centre, is at 68, Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019. We are open Monday to Saturday, 8 am to 8 pm, and Sunday, 9 am to 2 pm. Call +91 97845 32400 or book an appointment. Looking for the nearest physiotherapy clinic? Open our location on Google Maps.
 
 ### I'm looking for a physiotherapist near me in Jaipur. What does Navthera treat?
 
@@ -228,6 +236,10 @@ Yes. AquaFit is open to anyone, not only patients: underwater treadmill, aqua bi
 ### How much does a physiotherapy consultation cost at Navthera?
 
 Fees depend on your assessment and the treatment plan your physiotherapist recommends. Ask us on WhatsApp or call +91 97845 32400 and our team will share the fees for your treatment.
+
+### Is Navthera a physical therapy centre in Jaipur?
+
+Yes. Physical therapy is another name for physiotherapy. Navthera offers it for stroke and nerve conditions, joint and muscle pain, sports injuries, pelvic health and recovery after surgery.
 
 ### How do I book a physiotherapy appointment?
 

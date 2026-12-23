@@ -3,7 +3,7 @@ Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepas
 
 The Navthera Journal · 7 September 2026
 
-# Stroke rehabilitation in Jaipur: what it can do for you
+# Stroke Recovery and Rehabilitation in Jaipur
 
 By Raj Gupta
 
@@ -73,6 +73,28 @@ Water carries much of your body weight, so standing and stepping can be practise
 
 Timing may matter as well as quantity. The CPASS trial (PNAS, 2021) gave extra arm training at different points after stroke and found the largest improvement at one year among those treated at 60 to 90 days. It was an early-phase trial of 72 participants, so treat it as a promising signal rather than a rule — but inside the first few months it is a good reason to get organised now.
 
+## Recovery by type of stroke
+
+An ischemic stroke happens when a clot blocks blood flow to part of the brain. A bleeding (haemorrhagic) stroke happens when a blood vessel bursts. Rehabilitation aims at the same goal after both, which is getting daily tasks back through practice, but your doctor decides when it is safe to start and how hard to push, especially after a bleed or surgery.
+
+A brain stem stroke can affect balance, swallowing, speech and both sides of the body, so swallowing is checked before eating and drinking freely. A left side stroke usually weakens the right side of the body and often affects language. A right side stroke usually weakens the left side, and some people stop noticing things on their left or act without seeing the risk. Every stroke is different, so the plan follows what you can and cannot do today.
+
+A second stroke is an emergency like the first. Recovery afterwards can take longer, and the plan starts again from a fresh assessment. Take your medicines as prescribed and keep your doctor's follow-up visits.
+
+## Hand and arm recovery after a stroke
+
+The hand is often the slowest to come back. Useful practice is ordinary: reaching for a glass, holding a roti plate steady, turning a key, doing up buttons. Support the weak arm when you sit and sleep, never pull someone up by it, and report shoulder pain early. Electrical stimulation and guided practice may help when movement is very small, though no one can promise how much will return.
+
+## Memory, thinking and speech
+
+Some people find it hard to remember instructions, concentrate, plan a task or find words. Keep instructions short, do one thing at a time, use the same routine each day and give time to answer. Tell the doctor about low mood, as it is common after a stroke and can be treated. For speech, language and swallowing, see our speech therapy in Jaipur.
+
+## Recovery after 6 months, 1 year and 2 years
+
+After 6 months, progress is often slower than in the first weeks, but practice still counts. Pick one or two tasks that matter and measure them. After 1 year, a fresh assessment can find movements you have stopped trying, along with stiffness, balance and walking problems. After 2 years, goals may be about walking outdoors, using the weak arm as a helper, stamina and avoiding falls. How much changes differs from person to person.
+
+Read about stroke physiotherapy in Jaipur and paralysis physiotherapy in Jaipur.
+
 ## Spasticity and shoulder pain, and what is done about them
 
 Spasticity — muscles that stiffen and resist being moved — affects about a quarter of stroke survivors, and close to 40 per cent of those left with weakness after a first stroke. The reassuring figure is the next one: around 9 per cent develop spasticity severe enough to be disabling (Frontiers in Neurology, 2021). It is watched for from the start and reviewed with your doctor, and it does not stop active practice — continuing to use the arm and the leg is part of the treatment.
@@ -86,6 +108,32 @@ Stroke is becoming more common here: incidence rose from 76 per 100,000 in 1990 
 The most striking finding is not about buildings. Asked why they had not used rehabilitation, stroke survivors in India named neither cost nor distance most often: 83.3 per cent simply did not know it was available to them.
 
 Which is what makes an article like this worth passing on: if you know a family told there is nothing more to be done, the evidence above says otherwise.
+
+## Common questions about stroke recovery
+
+### How long does stroke recovery take?
+
+There is no fixed end date. The fastest change is often in the first months, and practice can still help after that. It differs from person to person.
+
+### When should rehabilitation start?
+
+As soon as the treating doctor says the person is medically stable.
+
+### What aftercare does a stroke patient need at home?
+
+Medicines as prescribed, follow-up visits, safe transfers, daily practice, skin care if the person cannot move, and watching for swallowing trouble or falls.
+
+### Can recovery happen after a second stroke?
+
+Improvement is possible. It can take longer, and the plan starts from a new assessment.
+
+### Is recovery different after a bleeding stroke?
+
+The practice is similar, but the timing and effort must follow your doctor's advice.
+
+### What are the warning signs of another stroke?
+
+A drooping face, sudden weakness of an arm or leg, unclear speech, or sudden loss of balance or sight. Call 108 at once, even if it passes.
 
 ## Where to go from here
 

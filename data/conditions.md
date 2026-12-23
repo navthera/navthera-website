@@ -74,3 +74,7 @@ Sports Rehabilitation
 ## Sports Injury Physiotherapy in Jaipur
 
 Sports injury physiotherapy in Jaipur for ligament, muscle, ankle and shoulder injuries, with staged return to play at Navthera.
+
+## Physiotherapy After ACL Surgery in Jaipur
+
+Physiotherapy after ACL surgery in Jaipur: knee movement, walking, strength and a step by step return to sport, following your surgeon's plan.

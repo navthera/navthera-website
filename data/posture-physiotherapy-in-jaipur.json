@@ -1,0 +1,75 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/posture-physiotherapy-in-jaipur",
+  "checked": "2026-12-23",
+  "name": "Posture physiotherapy",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What causes posture problems?",
+    "answer": "There is no single perfect posture. Trouble usually comes from holding one position for hours, with muscles that tire easily. A head tipped down over a phone, or a screen set too low, asks more of the neck and upper back. So the aim is to give you strength, more than one comfortable way to sit, and habits that break up the day. In a growing child or teenager, a curve in the spine or one shoulder sitting higher should be seen by a doctor. Ache from sitting often mixes with other things: short sleep, exam stress, little walking and a heavy bag on one shoulder. We ask about these too, because a single exercise sheet rarely fixes a day spent mostly still. Small changes that fit your timetable are easier to keep than a long routine you drop in a week."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for posture?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, has over seven years of experience in orthopaedic and sports physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, posture work starts from your real desk, class and phone habits. You practise the changes with a physiotherapist, then take home a routine short enough to fit between lectures or calls."
+  },
+  "warning_signs": "Call 108 now for chest pain, trouble breathing, a sudden severe headache, or sudden weakness, drooping face or slurred speech.\nGo to a hospital emergency department for new weakness in arms or legs, trouble walking or loss of bladder or bowel control.\nSee a doctor the same day for new tingling or numbness, pain after a fall, fever with back pain, or a spine curve that is changing in a child.",
+  "signs": [
+    "Neck or upper back ache that builds through the day",
+    "Shoulders that round forward when you are tired",
+    "Headache after long screen work",
+    "Stiffness after sitting through a class or meeting",
+    "Family members keep telling you to sit straight",
+    "Discomfort that eases when you move about"
+  ],
+  "treatments": [
+    "Movement breaks",
+    "Upper back and shoulder strength",
+    "Neck endurance",
+    "Workstation changes",
+    "Hands-on care"
+  ],
+  "recovery": {
+    "question": "How does posture improve?",
+    "stages": [
+      {
+        "name": "Notice",
+        "what": "Learning your triggers and changing position more often."
+      },
+      {
+        "name": "Build",
+        "what": "Stronger back and shoulder muscles and easier sitting."
+      },
+      {
+        "name": "Keep",
+        "what": "A short routine you actually continue during exams or busy weeks."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Will a posture brace help?",
+      "a": "It may remind you for a while, but strength and movement matter more."
+    },
+    {
+      "q": "Can posture be changed as an adult?",
+      "a": "Habits and strength can improve at any age. How much differs."
+    },
+    {
+      "q": "Is my child's school bag a problem?",
+      "a": "Keep it light and on both shoulders. See a doctor if you notice uneven shoulders or pain."
+    },
+    {
+      "q": "Do I need an X-ray?",
+      "a": "Usually not for ache from sitting. A doctor decides if there are warning signs."
+    },
+    {
+      "q": "Should I buy a special chair?",
+      "a": "Not to begin with. A cushion behind the lower back, a footrest or a raised screen often helps, and we can check what you already own."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us your work or study hours."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

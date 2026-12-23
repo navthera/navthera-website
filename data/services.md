@@ -300,3 +300,5 @@ Book Free Assessment Call Us
 - Pelvic Organ Prolapse Physiotherapy in Jaipur
 
 - Back Pain Physiotherapy in Jaipur
+
+- Shoulder Pain Physiotherapy in Jaipur

@@ -315,4 +315,6 @@ Book Free Assessment Call Us
 
 - Physiotherapy After Knee Replacement in Jaipur
 
+- Bell's Palsy Physiotherapy in Jaipur
+
 - Neck Pain and Cervical Physiotherapy in Jaipur

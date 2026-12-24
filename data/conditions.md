@@ -19,6 +19,10 @@ Spinal cord injury physiotherapy in Jaipur: sitting balance, transfers, standing
 
 Paralysis physiotherapy in Jaipur after stroke, spinal injury or nerve damage: movement, standing and walking practice with FES and robotics at Navthera.
 
+## Bell's Palsy Physiotherapy in Jaipur
+
+Bell's palsy physiotherapy in Jaipur after a doctor has ruled out a stroke: gentle face exercises, eye care advice and help with eating and speech.
+
 Geriatric Physiotherapy
 
 ## Falls and Balance Physiotherapy in Jaipur

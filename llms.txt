@@ -66,6 +66,7 @@
 - [Wrist and Hand Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/wrist-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/wrist-pain-physiotherapy-in-jaipur.json
 - [Physiotherapy After ACL Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-acl-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-acl-surgery-in-jaipur.json
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.json
+- [Bell's Palsy Physiotherapy in Jaipur](https://www.navthera.in/conditions/bells-palsy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/bells-palsy-physiotherapy-in-jaipur.json
 - [Neck Pain and Cervical Physiotherapy in Jaipur](https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.json
 
 ## Page text (Markdown)
@@ -85,6 +86,7 @@
 - [Cardiac & Pulmonary Rehab in Jaipur](https://www.navthera.in/data/cardio-respiratory-rehabilitation.md): https://www.navthera.in/cardio-respiratory-rehabilitation
 - [Conditions We Treat in Jaipur](https://www.navthera.in/data/conditions.md): https://www.navthera.in/conditions
 - [Back Pain Physiotherapy in Jaipur](https://www.navthera.in/data/back-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur
+- [Bell's Palsy Physiotherapy in Jaipur](https://www.navthera.in/data/bells-palsy-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/bells-palsy-physiotherapy-in-jaipur
 - [Diastasis Recti Physiotherapy in Jaipur](https://www.navthera.in/data/diastasis-recti-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/diastasis-recti-physiotherapy-in-jaipur
 - [Falls and Balance Physiotherapy in Jaipur](https://www.navthera.in/data/falls-and-balance-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur
 - [Knee Pain and Arthritis Physiotherapy in Jaipur](https://www.navthera.in/data/knee-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur

@@ -1,0 +1,77 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/bells-palsy-physiotherapy-in-jaipur",
+  "checked": "2026-12-24",
+  "name": "Bell's palsy physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is Bell's palsy?",
+    "answer": "Bell's palsy is a sudden weakness of the muscles on one side of the face, caused by a problem in the nerve that moves them. It affects the forehead too, so you may not be able to raise that eyebrow. Only a doctor can tell it apart from a stroke, so never decide this at home. Most people recover well, many of them within weeks or a few months. Doctors often give medicine that works best when it is started within the first three days, so don't wait for the face to settle by itself. Physiotherapy comes after that visit. It helps you move the face evenly and avoid habits, such as forcing a big smile, that can teach the muscles wrong patterns."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for Bell's palsy?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years of experience in neurological physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, face exercises are kept small and exact, and you check them in a mirror before doing them alone at home. If eating or speech has become difficult, a speech and swallowing therapist works in the same building, so you don't have to look for a second clinic."
+  },
+  "warning_signs": "Call 108 now if a face droops for the first time, even if you suspect Bell's palsy. The same goes for weakness on both sides of the face, a weak arm or leg, slurred speech, sudden numbness on one side, or sudden loss of balance or sight. Call 108 too for new face weakness with a very bad headache or confusion, or after a head injury. Only a hospital can rule out a stroke.\nGo to a hospital emergency department for fever with a stiff neck, even if a doctor has already checked the face weakness.\nSee a doctor the same day for a painful, red or dry eye that won't close, blurred sight, or a rash or blisters around the ear.",
+  "signs": [
+    "A doctor has confirmed Bell's palsy and you want to know which exercises are safe",
+    "After a doctor has confirmed Bell's palsy: your smile still pulls to one side in photos",
+    "After a doctor has confirmed it: water or dal leaks from one corner of your mouth",
+    "After a doctor has confirmed it: food collects inside the weak cheek",
+    "After a doctor has confirmed it: your eye closes by itself when you smile or chew",
+    "Movement is coming back, but the face feels tight",
+    "After a doctor has confirmed it: words with p and b sound unclear on the phone"
+  ],
+  "treatments": [
+    "Small face movements",
+    "Letting tight muscles go",
+    "Eye care habits",
+    "Eating and drinking",
+    "Speech",
+    "Home practice"
+  ],
+  "recovery": {
+    "question": "How does Bell's palsy usually recover?",
+    "stages": [
+      {
+        "name": "Protect",
+        "what": "The eye is kept safe and the face rests. Exercises stay very light."
+      },
+      {
+        "name": "Wake up",
+        "what": "Small movements return and you learn to make them evenly."
+      },
+      {
+        "name": "Fine control",
+        "what": "Smiling, whistling and speaking feel more natural, and unwanted movements are worked on."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How do I know it is not a stroke?",
+      "a": "You can't be sure at home. With a stroke the forehead often still moves, but that is a test for a doctor, not for you. Call 108 when a face droops for the first time."
+    },
+    {
+      "q": "How long does Bell's palsy last?",
+      "a": "Many people see improvement within a few weeks and most recover over some months. Some are left with weakness or tightness, which can still be worked on."
+    },
+    {
+      "q": "Should I chew gum or force big smiles to make it stronger?",
+      "a": "No. Hard, repeated effort can teach muscles to move together in the wrong way. Slow and small movements are safer."
+    },
+    {
+      "q": "Can cold wind from the AC cause it?",
+      "a": "Many people believe so, but it has not been shown to be the cause. The nerve becomes swollen, and a viral infection is often suspected."
+    },
+    {
+      "q": "My eye doesn't close at night. What should I do?",
+      "a": "Ask your doctor the same day how to protect it. A dry eye can be damaged, and you may need drops, ointment or a cover for sleeping."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us the date it started and what the doctor said."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

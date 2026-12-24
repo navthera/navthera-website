@@ -322,3 +322,5 @@ Book Free Assessment Call Us
 - Neck Pain and Cervical Physiotherapy in Jaipur
 
 - Parkinson's Disease Physiotherapy in Jaipur
+
+- Slip Disc Physiotherapy in Jaipur

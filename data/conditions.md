@@ -93,6 +93,10 @@ Physiotherapy after knee replacement in Jaipur: bending, straightening, walking 
 
 Neck pain physiotherapy in Jaipur for stiffness, cervical spondylosis and pain that travels to the arm: assessment, exercise and hands-on care at Navthera.
 
+## Slip Disc Physiotherapy in Jaipur
+
+Slip disc physiotherapy in Jaipur: what your MRI report really means, exercises that suit you, and decompression only when the assessment supports it.
+
 Sports Rehabilitation
 
 ## Sports Injury Physiotherapy in Jaipur

@@ -70,6 +70,7 @@
 - [Cerebral Palsy Physiotherapy in Jaipur](https://www.navthera.in/conditions/cerebral-palsy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/cerebral-palsy-physiotherapy-in-jaipur.json
 - [Neck Pain and Cervical Physiotherapy in Jaipur](https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.json
 - [Parkinson's Disease Physiotherapy in Jaipur](https://www.navthera.in/conditions/parkinsons-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/parkinsons-physiotherapy-in-jaipur.json
+- [Slip Disc Physiotherapy in Jaipur](https://www.navthera.in/conditions/slip-disc-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/slip-disc-physiotherapy-in-jaipur.json
 
 ## Page text (Markdown)
 
@@ -102,6 +103,7 @@
 - [Posture Physiotherapy in Jaipur](https://www.navthera.in/data/posture-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/posture-physiotherapy-in-jaipur
 - [Sciatica Physiotherapy in Jaipur](https://www.navthera.in/data/sciatica-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sciatica-physiotherapy-in-jaipur
 - [Shoulder Pain Physiotherapy in Jaipur](https://www.navthera.in/data/shoulder-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/shoulder-pain-physiotherapy-in-jaipur
+- [Slip Disc Physiotherapy in Jaipur](https://www.navthera.in/data/slip-disc-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/slip-disc-physiotherapy-in-jaipur
 - [Spinal Cord Injury Physiotherapy in Jaipur](https://www.navthera.in/data/spinal-cord-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur
 - [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur
 - [Stroke Physiotherapy in Jaipur](https://www.navthera.in/data/stroke-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur

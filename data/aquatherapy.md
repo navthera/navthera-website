@@ -25,9 +25,9 @@ Hover to explore
 
 Understanding Aquatherapy
 
-## What is Aquatherapy?
+## What is Aquatherapy (Hydrotherapy)?
 
-Navthera's aquatherapy facility provides rehabilitation in a temperature-controlled therapeutic pool designed for safe, comfortable movement. Water reduces body weight and joint pressure, allowing patients to move more freely with far less pain. Our programs span mobility, strength, balance, walking rehabilitation, post-surgery recovery, neurological rehab, and weight management — each session supervised and personalised by trained therapists to your condition and goals.
+Aquatherapy, also called hydrotherapy or aqua physiotherapy, is exercise and treatment in warm water with a therapist. Navthera's aquatherapy facility provides rehabilitation in a temperature-controlled therapeutic pool designed for safe, comfortable movement. Water reduces body weight and joint pressure, allowing patients to move more freely with far less pain. Our programs span mobility, strength, balance, walking rehabilitation, post-surgery recovery, neurological rehab, and weight management — each session supervised and personalised by trained therapists to your condition and goals.
 
 Water creates a healing environment that cannot be replicated on land. Buoyancy allows earlier movement after injury or surgery; warm water relaxes muscles, improves circulation, and reduces pain; and natural resistance strengthens muscles without overloading joints. The result: patients recover faster, regain mobility and balance sooner, and return to daily life ahead of what conventional therapy alone would allow.
 
@@ -270,6 +270,10 @@ Yes, aquatherapy is often recommended after surgery, typically once wounds have 
 ### What should I bring to my session?
 
 Please wear jersey-material or pool-appropriate clothing — cotton clothing is strictly not permitted in the pool. Do bring a towel and a change of clothes. If you happen to forget any of these, they are available to purchase at the centre.
+
+### What does a hydrotherapy session cost in Jaipur?
+
+Fees depend on your assessment, because it decides whether pool sessions suit you and how many you may need. Ask us on WhatsApp or call +91 97845 32400.
 
 ## Ready to Experience Aquatherapy?
 

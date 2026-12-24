@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/ (copied 2026-12-23)
+Source: https://www.navthera.in/ (copied 2026-12-24)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 # Advanced Physiotherapy & Rehabilitation Centre in Jaipur

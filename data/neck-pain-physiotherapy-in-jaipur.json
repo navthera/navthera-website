@@ -1,0 +1,71 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur",
+  "checked": "2026-12-24",
+  "name": "Neck pain physiotherapy",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What is cervical physiotherapy?",
+    "answer": "Cervical physiotherapy focuses on your neck. If your report mentions cervical spondylosis, it describes wear in the discs and small joints of the neck. These changes are common with age, even in people who feel no pain. Long hours bent over a phone, sewing machine or shop counter can leave your neck stiff. An irritated nerve in your neck can cause pain in your shoulder, arm or fingers. Check the emergency signs below before booking. Other new tingling or numbness needs a doctor's assessment today."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for neck pain?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy at Navthera, has over seven years of experience in orthopaedic and sports physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, the team checks which movements neck stiffness limits. After assessment, your physiotherapist may suggest hands-on care or TECAR, which warms deep tissue, alongside exercises. You can then repeat a turn that bothered you and see how it feels."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness in one arm, leg or side of the body, sudden loss of balance or vision, a sudden severe headache, chest pain or trouble breathing. This applies even without neck pain.\nFor neck pain after a serious fall or road accident, call 108 and keep the person still. Move them only if they are in immediate danger.\nGo to a hospital emergency department now for new limb weakness or clumsiness, difficulty walking, numbness around the groin or loss of bladder or bowel control.\nFever with a stiff neck also needs emergency care. Other warning signs include a very bad headache, confusion, unusual sleepiness, discomfort in bright light or a rash that stays visible when pressed. Do not wait for a rash or all these signs.\nSee a doctor the same day for sudden severe neck pain, rapidly worsening pain or new tingling or numbness without the emergency signs above.",
+  "signs": [
+    "Turning your head to reverse the car or cross the road hurts",
+    "A stiff neck in the morning that takes a while to loosen",
+    "Headaches that seem to start at the back of the neck",
+    "Arm pain that a doctor has already assessed. If you notice new tingling or numbness, check the emergency signs below and see a doctor first.",
+    "An ache that builds up through a day at a desk or on a two-wheeler",
+    "You wake with neck pain even after changing pillows"
+  ],
+  "treatments": [
+    "Turning your head",
+    "Neck and shoulder strength",
+    "Hands-on care",
+    "Changes at work",
+    "Practice at home"
+  ],
+  "recovery": {
+    "question": "How does neck pain usually improve?",
+    "stages": [
+      {
+        "name": "Small turns feel easier",
+        "what": "At first, you may find it easier to turn towards someone sitting beside you, even if looking over your shoulder still hurts."
+      },
+      {
+        "name": "More time at work feels comfortable",
+        "what": "As your neck and shoulders build strength, the ache that used to start halfway through a shift may come on later or settle sooner during a break."
+      },
+      {
+        "name": "Back to everyday tasks",
+        "what": "You may be able to finish a shift and still turn comfortably on the way home. By this stage, you and your physiotherapist have a plan for managing a return of stiffness."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "My report says cervical spondylosis. Does that explain the pain?",
+      "a": "It might be part of the picture. These changes also show up in people without neck pain. Bring your report and tell us which movements bring on the ache so we can compare the findings with what you feel."
+    },
+    {
+      "q": "My fingers tingle when my neck hurts. Should I book physiotherapy first?",
+      "a": "Get medical help first. Call 108 for sudden weakness or numbness in one arm or on one side, even if it passes. Go to a hospital emergency department for other new weakness, clumsy hands or difficulty walking. For new tingling or numbness without emergency signs, see a doctor today."
+    },
+    {
+      "q": "Can I ride my scooter if I can only turn my head a little?",
+      "a": "If you cannot look over your shoulder safely to check traffic, avoid riding or driving. Arrange another way to get to the centre."
+    },
+    {
+      "q": "What can I try at night or at my desk for a stiff neck?",
+      "a": "Try a low, firm pillow that keeps your head level with the rest of your body. At your desk, change position between calls and move your neck gently. Only wear a cervical collar if your doctor advises it."
+    },
+    {
+      "q": "How do I book a neck assessment in Jaipur?",
+      "a": "Call or WhatsApp +91 97845 32400 to book at Navthera on Gopalpura Bypass. Mention when the pain started and whether it travels into your arm. Bring any scans or reports you already have."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

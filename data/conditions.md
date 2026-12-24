@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions (copied 2026-12-23)
+Source: https://www.navthera.in/conditions (copied 2026-12-24)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 # Conditions We Treat in Jaipur
@@ -76,6 +76,10 @@ Wrist pain physiotherapy in Jaipur for typing, riding and kitchen strain, stiff 
 ## Physiotherapy After Knee Replacement in Jaipur
 
 Physiotherapy after knee replacement in Jaipur: bending, straightening, walking and stairs, guided by your surgeon's instructions, at Navthera.
+
+## Neck Pain and Cervical Physiotherapy in Jaipur
+
+Neck pain physiotherapy in Jaipur for stiffness, cervical spondylosis and pain that travels to the arm: assessment, exercise and hands-on care at Navthera.
 
 Sports Rehabilitation
 

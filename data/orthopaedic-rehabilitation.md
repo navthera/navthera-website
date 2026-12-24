@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/orthopaedic-rehabilitation (copied 2026-12-23)
+Source: https://www.navthera.in/orthopaedic-rehabilitation (copied 2026-12-24)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Department
@@ -145,7 +145,7 @@ Time in a cast or sling leaves a joint stiff and the muscle around it wasted, an
 
 ## Conditions we treat in this department
 
-Physiotherapy After Joint Surgery in JaipurKnee Pain and Arthritis Physiotherapy in JaipurBack Pain Physiotherapy in JaipurPosture Problems Physiotherapy in JaipurSciatica Physiotherapy in JaipurShoulder Pain Physiotherapy in JaipurWrist and Hand Pain Physiotherapy in JaipurPhysiotherapy After Knee Replacement in Jaipur
+Physiotherapy After Joint Surgery in JaipurKnee Pain and Arthritis Physiotherapy in JaipurBack Pain Physiotherapy in JaipurPosture Problems Physiotherapy in JaipurSciatica Physiotherapy in JaipurShoulder Pain Physiotherapy in JaipurWrist and Hand Pain Physiotherapy in JaipurPhysiotherapy After Knee Replacement in JaipurNeck Pain and Cervical Physiotherapy in Jaipur
 
 ## Related guides and departments
 

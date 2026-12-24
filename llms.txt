@@ -66,6 +66,7 @@
 - [Wrist and Hand Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/wrist-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/wrist-pain-physiotherapy-in-jaipur.json
 - [Physiotherapy After ACL Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-acl-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-acl-surgery-in-jaipur.json
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.json
+- [Neck Pain and Cervical Physiotherapy in Jaipur](https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.json
 
 ## Page text (Markdown)
 
@@ -88,6 +89,7 @@
 - [Falls and Balance Physiotherapy in Jaipur](https://www.navthera.in/data/falls-and-balance-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur
 - [Knee Pain and Arthritis Physiotherapy in Jaipur](https://www.navthera.in/data/knee-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur
 - [Men's Pelvic Health Physiotherapy in Jaipur](https://www.navthera.in/data/mens-pelvic-health-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur
+- [Neck Pain Physiotherapy in Jaipur](https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur
 - [Paralysis Physiotherapy in Jaipur](https://www.navthera.in/data/paralysis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur
 - [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur
 - [Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur

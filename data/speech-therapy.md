@@ -3,7 +3,9 @@ Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepas
 
 Speech & Swallowing Rehabilitation
 
-# Speech therapy at Navthera: because communication is not optional.
+# Speech Therapist in Jaipur for Adults and Children
+
+Speech therapy at Navthera: because communication is not optional.
 
 Speaking, swallowing, and being understood are things most people never think about — until they can't do them. After a stroke, a head injury, or as a neurological condition progresses, these abilities can break down in ways that isolate a person more than any physical disability. We have a dedicated speech and swallowing therapist to address exactly this.
 
@@ -34,6 +36,38 @@ Losing any of these is profoundly isolating. A person who cannot speak clearly s
 Speech, swallowing, and movement are not separate systems. They share neural pathways, and they break down together. A stroke that weakens one side of the body also weakens the muscles of the face, tongue, and throat on that side. A brain injury that affects coordination also affects the precise timing that swallowing requires. Parkinson's disease slows every movement — including the movements of the larynx and the diaphragm that produce speech.
 
 This is why speech therapy works best when it is integrated into a broader rehabilitation programme, not done in isolation at a separate clinic. The speech therapist and the physiotherapist see the same patient, understand the same neurological picture, and coordinate treatment. The exercises reinforce each other.
+
+Speech After a Stroke
+
+## How does speech therapy help after a stroke?
+
+Speech therapy after a stroke (doctors also write CVA) works on finding words, speaking clearly, understanding others and safer swallowing. Which part comes first depends on what the stroke affected.
+
+Finding words (aphasia): your father knows what he wants, but "water" comes out as "window", or nothing comes at all. Practice starts with names, everyday requests and short sentences.
+
+Clear speech (dysarthria): the words are right but sound slurred. Work goes into breath, lips, tongue and a slower pace.
+
+Swallowing (dysphagia): coughing at tea, a wet voice after water or food left in the cheek are warning signs. Please don't test foods or try chin positions at home before an assessment.
+
+At home, switch off the TV, ask one question at a time, offer two choices and wait. Give the person time before you finish the sentence. Read our stroke recovery guide and see stroke physiotherapy in Jaipur for walking and arm use.
+
+Call 108 now if speech suddenly becomes unclear, a face droops, an arm or leg suddenly weakens, or someone is choking or struggling to breathe.
+
+Go to a hospital emergency department now if a person can no longer swallow water or medicines.
+
+See a doctor the same day for new coughing at meals with fever.
+
+Adults and Children
+
+## Who does our speech therapist see?
+
+### Speech therapy for adults
+
+Adults come after a stroke or head injury, with Parkinson's disease, with a hoarse or tired voice, or because eating has become difficult. Teachers and singers come for voice strain. Bring your discharge papers or reports, and someone who talks with you every day if you can.
+
+### Speech therapy for children
+
+Children come for late talking, unclear sounds, feeding problems or hearing loss. Sessions for young children look like play. If your child also sits, crawls or walks late, ask your child's doctor to check it, and read our guide to paediatric rehabilitation. Tell us your child's age and the words they use now when you book.
 
 Conditions We Help With
 
@@ -152,6 +186,14 @@ No. If a child is not using words by 18 months or not combining two words by age
 ### Is speech therapy only for children?
 
 Not at all. The majority of speech therapy referrals are for adults — stroke survivors, people with Parkinson's disease, patients recovering from brain surgery or head injuries, and adults with voice disorders. The term "speech therapy" is misleading because it also covers swallowing, voice, language, cognition, and hearing — all of which affect adults at least as much as children.
+
+### Can speech come back after a brain stroke?
+
+Often it improves, and sometimes a great deal, but nobody can promise how much. The fastest change is usually in the first months, and practice can still help later. An assessment shows which skills to work on first.
+
+### What does speech therapy cost in Jaipur?
+
+Fees depend on your assessment; ask on WhatsApp or call +91 97845 32400.
 
 ## Need help with speech, swallowing, or communication?
 

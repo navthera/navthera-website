@@ -7,6 +7,12 @@ Department
 
 Comprehensive women's health rehabilitation with advanced pelvic therapies and targeted exercise programs.
 
+Gynae Physiotherapy
+
+## What is women's health physiotherapy?
+
+Women's health physiotherapy, which many people call gynae physiotherapy, is physical therapy for pregnancy, recovery after birth, the pelvic floor and recovery after gynaecological surgery. Navthera offers it on Gopalpura Bypass in Jaipur. The training of Dr. Priyanka Sharma (PT) includes pre- and post-natal physiotherapy.
+
 Conditions We Treat
 
 Pregnancy & Postpartum
@@ -83,6 +89,64 @@ Targeted diastasis recti repair, posture correction, and pain relief restore the
 
 Addressing muscle weakness, pain, bladder control, and posture together - helping women recover fully and return to daily activities with confidence
 
+During Pregnancy
+
+## Prenatal physiotherapy: what helps in each stage of pregnancy?
+
+Prenatal physiotherapy can ease back and pelvic pain, help you keep moving and prepare your body for birth. Ask your gynaecologist first whether exercise is safe in your pregnancy.
+
+### First three months
+
+Tiredness and nausea set the pace. Short walks, gentle posture work and learning the pelvic floor squeeze are enough for many women.
+
+### Middle months
+
+The belly grows and the lower back starts to complain. We work on hips, back and breathing, and on easier ways to lift, sit at a desk and get up from the floor.
+
+### Last three months
+
+Lying flat on the back for long may no longer feel good, so exercises move to sitting, standing or lying on the side. Practice turns to comfortable sleeping positions, relaxing the pelvic floor and breathing.
+
+### When to get help, at any stage of pregnancy
+
+Stop exercising and call 108 for heavy bleeding, chest pain, trouble breathing, fainting or a fit.
+
+Go to your maternity hospital at once for any other bleeding, strong or one-sided tummy pain (also in early pregnancy), leaking water or a baby who moves less than usual. Do the same for strong regular pains before your date, a very bad headache, blurred sight, sudden swelling of the face or hands, or a painful swollen calf.
+
+See a doctor the same day for fever or burning when you pass urine.
+
+Pelvic Girdle Pain
+
+## What is pelvic girdle pain?
+
+Pelvic girdle pain is pain at the front or back of the pelvis, common in pregnancy, that can spread to the hips or thighs. Turning in bed, climbing stairs, getting out of a car or standing on one leg to put on a salwar can be sharp.
+
+Small changes often help: keep your knees together when you turn or get out of a car, sit down to dress, take shorter steps and place a pillow between your knees at night. A physiotherapist can check which movements to change and give you exercises for the hips and pelvis. If you cannot walk, or the pain comes in waves, go to your maternity hospital at once.
+
+After Delivery
+
+## Postnatal recovery after normal birth and after C-section
+
+Postnatal physiotherapy helps you rebuild your tummy, back and pelvic floor after birth, at a pace that fits a mother with little sleep.
+
+### After a normal birth
+
+Gentle breathing, short walks and light pelvic floor squeezes can often begin within days if your doctor agrees and they don't hurt. After stitches or a difficult birth, wait for your doctor's advice.
+
+### After a C-section
+
+It is an operation, so your doctor clears you first. Early on it is about getting out of bed by rolling to the side, supporting the scar when you cough and not lifting anything heavier than your baby. Exercise for the tummy comes later, step by step.
+
+A ridge down the middle of the tummy may be diastasis recti. For leaking when you cough or laugh, see urinary incontinence physiotherapy. For heaviness or pain, read about pelvic floor physiotherapy in Jaipur.
+
+### When to get help after any birth
+
+Call 108 now for very heavy bleeding, such as soaking a pad within an hour or passing large clots, feeling faint or fainting, chest pain, trouble breathing or a fit.
+
+Go to a hospital now for a painful swollen calf, a very bad headache or blurred sight.
+
+See a doctor the same day for fever, or stitches or a scar that are red, open or leaking.
+
 ## Conditions we treat in this department
 
 Diastasis Recti Physiotherapy in Jaipur
@@ -107,7 +171,7 @@ Sometimes, but not always. Without targeted rehabilitation, incontinence often p
 
 ### Can I exercise during pregnancy?
 
-Yes. Prenatal rehabilitation at Navthera in Jaipur helps manage pregnancy-related pain, reduces risk of excessive weight gain, and prepares your body for childbirth. Gentle mobility work, pelvic floor training, and posture correction during pregnancy lead to easier labour and faster postpartum recovery.
+Yes, if your gynaecologist agrees. Prenatal rehabilitation at Navthera in Jaipur helps manage pregnancy-related pain, reduces risk of excessive weight gain, and prepares your body for childbirth. Gentle mobility work, pelvic floor training, and posture correction during pregnancy lead to easier labour and faster postpartum recovery.
 
 ### What is diastasis recti and how is it treated?
 

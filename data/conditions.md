@@ -111,6 +111,10 @@ Sports injury physiotherapy in Jaipur for ligament, muscle, ankle and shoulder i
 
 Physiotherapy after ACL surgery in Jaipur: knee movement, walking, strength and a step by step return to sport, following your surgeon's plan.
 
+## Meniscus Tear Physiotherapy in Jaipur
+
+Meniscus tear physiotherapy in Jaipur for knee pain when squatting or twisting, with strength work, a pool option and clear signs to see a surgeon.
+
 Women's Health Physiotherapy
 
 ## Diastasis Recti Physiotherapy in Jaipur

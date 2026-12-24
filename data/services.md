@@ -321,6 +321,8 @@ Book Free Assessment Call Us
 
 - Frozen Shoulder Physiotherapy in Jaipur
 
+- Meniscus Tear Physiotherapy in Jaipur
+
 - Neck Pain and Cervical Physiotherapy in Jaipur
 
 - Parkinson's Disease Physiotherapy in Jaipur

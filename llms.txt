@@ -68,6 +68,7 @@
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.json
 - [Bell's Palsy Physiotherapy in Jaipur](https://www.navthera.in/conditions/bells-palsy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/bells-palsy-physiotherapy-in-jaipur.json
 - [Neck Pain and Cervical Physiotherapy in Jaipur](https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.json
+- [Parkinson's Disease Physiotherapy in Jaipur](https://www.navthera.in/conditions/parkinsons-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/parkinsons-physiotherapy-in-jaipur.json
 
 ## Page text (Markdown)
 
@@ -93,6 +94,7 @@
 - [Men's Pelvic Health Physiotherapy in Jaipur](https://www.navthera.in/data/mens-pelvic-health-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur
 - [Neck Pain Physiotherapy in Jaipur](https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur
 - [Paralysis Physiotherapy in Jaipur](https://www.navthera.in/data/paralysis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur
+- [Parkinson's Disease Physiotherapy in Jaipur](https://www.navthera.in/data/parkinsons-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/parkinsons-physiotherapy-in-jaipur
 - [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur
 - [Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur
 - [Posture Physiotherapy in Jaipur](https://www.navthera.in/data/posture-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/posture-physiotherapy-in-jaipur

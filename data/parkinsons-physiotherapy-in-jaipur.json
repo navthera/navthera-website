@@ -1,0 +1,77 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/parkinsons-physiotherapy-in-jaipur",
+  "checked": "2026-12-24",
+  "name": "Parkinson's disease physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is Parkinson's disease?",
+    "answer": "Parkinson's disease is a condition of the brain that makes movement slower, smaller and stiffer over time. Steps shorten, one arm stops swinging, the voice gets softer and getting out of a low sofa takes three attempts. Some people have a tremor and some never do. There is no treatment yet that stops the disease. Medicine from a neurologist eases many of the symptoms, and exercise helps people walk, balance and stay active alongside it. Freezing often happens at doorways, in tight spaces or when someone hurries. A line on the floor, a steady count or a bigger first step can help the feet move."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for Parkinson's disease?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years of experience in neurological physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, we practise the exact doorway, turn or chair that causes trouble, not only walking in a straight line. A robotic-assisted gait trainer, virtual reality and a supervised pool are available if your assessment supports them."
+  },
+  "warning_signs": "Call 108 now for a drooping face, sudden weakness or numbness on one side, unclear speech that starts suddenly, chest pain, trouble breathing, or food or water that goes down the wrong way and makes breathing hard. Call 108 too for a fall with a head, neck or hip injury: keep still and don't let anyone move you.\nGo to a hospital emergency department for sudden severe stiffness with fever or confusion, especially after missed medicines, or for other new weakness in an arm or leg.\nSee a doctor the same day for sudden worsening, new numbness or tingling in one arm or leg, repeated falls, fainting when standing up, or seeing things that are not there. Never stop Parkinson's medicines on your own.",
+  "signs": [
+    "Feet that stick at doorways or while turning",
+    "Steps that have become short and shuffling",
+    "A fall that a doctor has already checked, or catching the furniture to avoid one",
+    "Trouble turning over in bed or getting up from a low seat",
+    "Buttons, chapati and handwriting taking much longer",
+    "A stoop that family members notice in photos",
+    "A softer voice (our speech therapist sees this)"
+  ],
+  "treatments": [
+    "Walking with cues",
+    "Big movements",
+    "Balance practice",
+    "Getting up and turning over",
+    "Gait trainer, VR or water",
+    "Home practice"
+  ],
+  "recovery": {
+    "question": "How does physiotherapy change as Parkinson's progresses?",
+    "stages": [
+      {
+        "name": "Early on",
+        "what": "Building strength, long steps and an exercise habit while movement is still easy."
+      },
+      {
+        "name": "As things change",
+        "what": "Cues for freezing, safer turning and ways to prevent falls."
+      },
+      {
+        "name": "Later",
+        "what": "Easier transfers, comfortable positions and help for the person giving care."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What should family say when the feet freeze?",
+      "a": "Stop pulling, and stay calm. Ask the person to stand tall, shift weight from side to side and take one big step. Counting \"one, two, three\" together often helps."
+    },
+    {
+      "q": "Does exercise slow Parkinson's down?",
+      "a": "It clearly helps walking, balance and strength. Whether it slows the disease itself is not proven yet, so we won't promise that."
+    },
+    {
+      "q": "When is the best time for a session?",
+      "a": "Usually when the medicine is working well. Keep a note of good and bad hours for a few days and tell us when you book."
+    },
+    {
+      "q": "Is it safe to exercise after a fall?",
+      "a": "Often yes, once a doctor has checked for injury. We start by finding out why the fall happened."
+    },
+    {
+      "q": "Can you help with the soft voice and choking on water?",
+      "a": "Our speech and swallowing therapist can assess both. Tell your neurologist about choking too, because it can lead to chest infections."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us who the patient is, how they walk today and the timing of their medicines."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

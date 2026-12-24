@@ -318,3 +318,5 @@ Book Free Assessment Call Us
 - Bell's Palsy Physiotherapy in Jaipur
 
 - Neck Pain and Cervical Physiotherapy in Jaipur
+
+- Parkinson's Disease Physiotherapy in Jaipur

@@ -101,6 +101,10 @@ Neck pain physiotherapy in Jaipur for stiffness, cervical spondylosis and pain t
 
 Slip disc physiotherapy in Jaipur: what your MRI report really means, exercises that suit you, and decompression only when the assessment supports it.
 
+## Physiotherapy After Hip Replacement in Jaipur
+
+Physiotherapy after hip replacement in Jaipur: walking, stairs and safe sitting, within the movement limits your surgeon has set, at Navthera.
+
 Sports Rehabilitation
 
 ## Sports Injury Physiotherapy in Jaipur

@@ -73,6 +73,7 @@
 - [Neck Pain and Cervical Physiotherapy in Jaipur](https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.json
 - [Parkinson's Disease Physiotherapy in Jaipur](https://www.navthera.in/conditions/parkinsons-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/parkinsons-physiotherapy-in-jaipur.json
 - [Slip Disc Physiotherapy in Jaipur](https://www.navthera.in/conditions/slip-disc-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/slip-disc-physiotherapy-in-jaipur.json
+- [Physiotherapy After Hip Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-hip-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-hip-replacement-in-jaipur.json
 
 ## Page text (Markdown)
 
@@ -120,6 +121,7 @@
 - [Orthopaedic Physiotherapy in Jaipur](https://www.navthera.in/data/orthopaedic-rehabilitation.md): https://www.navthera.in/orthopaedic-rehabilitation
 - [Pelvic Floor Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-health-physiotherapy.md): https://www.navthera.in/pelvic-health-physiotherapy
 - [Physiotherapy After ACL Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-acl-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-acl-surgery-in-jaipur
+- [Physiotherapy After Hip Replacement in Jaipur](https://www.navthera.in/data/physiotherapy-after-hip-replacement-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-hip-replacement-in-jaipur
 - [Physiotherapy After Joint Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-joint-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur
 - [Physiotherapy & Rehabilitation Services in Jaipur](https://www.navthera.in/data/services.md): https://www.navthera.in/services

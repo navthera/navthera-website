@@ -319,6 +319,8 @@ Book Free Assessment Call Us
 
 - Cerebral Palsy Physiotherapy in Jaipur
 
+- Frozen Shoulder Physiotherapy in Jaipur
+
 - Neck Pain and Cervical Physiotherapy in Jaipur
 
 - Parkinson's Disease Physiotherapy in Jaipur

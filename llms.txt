@@ -68,6 +68,7 @@
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.json
 - [Bell's Palsy Physiotherapy in Jaipur](https://www.navthera.in/conditions/bells-palsy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/bells-palsy-physiotherapy-in-jaipur.json
 - [Cerebral Palsy Physiotherapy in Jaipur](https://www.navthera.in/conditions/cerebral-palsy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/cerebral-palsy-physiotherapy-in-jaipur.json
+- [Frozen Shoulder Physiotherapy in Jaipur](https://www.navthera.in/conditions/frozen-shoulder-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/frozen-shoulder-physiotherapy-in-jaipur.json
 - [Neck Pain and Cervical Physiotherapy in Jaipur](https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.json
 - [Parkinson's Disease Physiotherapy in Jaipur](https://www.navthera.in/conditions/parkinsons-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/parkinsons-physiotherapy-in-jaipur.json
 - [Slip Disc Physiotherapy in Jaipur](https://www.navthera.in/conditions/slip-disc-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/slip-disc-physiotherapy-in-jaipur.json
@@ -93,6 +94,7 @@
 - [Cerebral Palsy Physiotherapy in Jaipur](https://www.navthera.in/data/cerebral-palsy-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/cerebral-palsy-physiotherapy-in-jaipur
 - [Diastasis Recti Physiotherapy in Jaipur](https://www.navthera.in/data/diastasis-recti-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/diastasis-recti-physiotherapy-in-jaipur
 - [Falls and Balance Physiotherapy in Jaipur](https://www.navthera.in/data/falls-and-balance-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur
+- [Frozen Shoulder Physiotherapy in Jaipur](https://www.navthera.in/data/frozen-shoulder-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/frozen-shoulder-physiotherapy-in-jaipur
 - [Knee Pain and Arthritis Physiotherapy in Jaipur](https://www.navthera.in/data/knee-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/knee-pain-physiotherapy-in-jaipur
 - [Men's Pelvic Health Physiotherapy in Jaipur](https://www.navthera.in/data/mens-pelvic-health-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur
 - [Neck Pain Physiotherapy in Jaipur](https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur

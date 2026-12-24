@@ -89,6 +89,10 @@ Wrist pain physiotherapy in Jaipur for typing, riding and kitchen strain, stiff 
 
 Physiotherapy after knee replacement in Jaipur: bending, straightening, walking and stairs, guided by your surgeon's instructions, at Navthera.
 
+## Frozen Shoulder Physiotherapy in Jaipur
+
+Frozen shoulder physiotherapy in Jaipur for each stage, from night pain to stiffness, with advice for people with diabetes, at Navthera.
+
 ## Neck Pain and Cervical Physiotherapy in Jaipur
 
 Neck pain physiotherapy in Jaipur for stiffness, cervical spondylosis and pain that travels to the arm: assessment, exercise and hands-on care at Navthera.

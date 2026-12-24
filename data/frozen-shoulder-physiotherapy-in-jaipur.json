@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/frozen-shoulder-physiotherapy-in-jaipur",
+  "checked": "2026-12-24",
+  "name": "Frozen shoulder physiotherapy",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What is a frozen shoulder?",
+    "answer": "Frozen shoulder is a condition in which the capsule around the shoulder joint becomes inflamed, thickens and tightens. Doctors call it adhesive capsulitis. The arm stops moving far even when somebody else lifts it, which is how it differs from most other shoulder pain. It usually passes through three stages: painful, stiff, then slowly loosening. The whole course often takes one to three years, and most people get back useful movement. It is more common between 40 and 60, and in people with diabetes, where it can also be more stubborn. If you have never had your blood sugar tested, ask your doctor about it."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for a frozen shoulder?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, has over seven years of experience in orthopaedic and sports physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, we first work out which stage your frozen shoulder is in, because that decides how firmly to stretch. In the painful months we aim for relief with gentle movement. Harder work waits until the shoulder can take it."
+  },
+  "warning_signs": "Call 108 now for shoulder or arm pain with chest pressure, sweating or trouble breathing, or for a drooping face, slurred speech or sudden arm weakness.\nGo to a hospital emergency department after a fall or a fit if the shoulder looks out of shape, you cannot move the arm, or the hand is numb or pale. Go there too for new weakness in the arm that did not come on suddenly.\nSee a doctor the same day for a hot, red or swollen shoulder, fever, or new tingling or numbness in the arm.",
+  "signs": [
+    "Pain at night that wakes you when you roll over",
+    "You cannot rotate the arm outwards to open a door or start a scooter",
+    "Fastening a bra, tying a drawstring or reaching a back pocket has become impossible",
+    "The other hand has to lift the sore arm into a sleeve",
+    "The shoulder became stiff after weeks in a sling",
+    "You have diabetes and one shoulder is getting tighter each month"
+  ],
+  "treatments": [
+    "In the painful stage",
+    "In the stiff stage",
+    "When it loosens",
+    "Sleep positions",
+    "Laser or shockwave",
+    "Home routine"
+  ],
+  "recovery": {
+    "question": "What are the three stages of a frozen shoulder?",
+    "stages": [
+      {
+        "name": "Freezing: the painful months",
+        "what": "Pain leads, and movement slowly shrinks. We aim for sleep and comfort."
+      },
+      {
+        "name": "Frozen: the stiff months",
+        "what": "Less pain, but the arm is stuck. This is when stretching earns its place."
+      },
+      {
+        "name": "Thawing: movement returns",
+        "what": "Reach comes back little by little and strength work begins."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long does a frozen shoulder last?",
+      "a": "Often one to three years in all. Physiotherapy aims to reduce pain and get you using the arm sooner, but it can't promise a date."
+    },
+    {
+      "q": "Why is it worse at night?",
+      "a": "The joint is inflamed, and lying on it or letting it hang pulls on the sore capsule. A pillow under the arm often helps."
+    },
+    {
+      "q": "Is it linked to diabetes?",
+      "a": "Yes. People with diabetes get it more often. Good sugar control matters for your health in general, so keep your doctor informed."
+    },
+    {
+      "q": "Should someone pull my arm hard to break the stiffness?",
+      "a": "No. Please don't let anyone force it. Strong pulling can injure the shoulder and make the pain flare."
+    },
+    {
+      "q": "Would an injection help?",
+      "a": "It can ease pain for some people, mostly early on. That is a decision for your doctor, and exercise usually goes on afterwards."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us when the pain started, how you sleep and whether you have diabetes."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

@@ -23,6 +23,10 @@ Paralysis physiotherapy in Jaipur after stroke, spinal injury or nerve damage: m
 
 Bell's palsy physiotherapy in Jaipur after a doctor has ruled out a stroke: gentle face exercises, eye care advice and help with eating and speech.
 
+## Cerebral Palsy Physiotherapy in Jaipur
+
+Cerebral palsy physiotherapy in Jaipur for children: play-based practice for sitting, standing and walking, with ideas for home, school and equipment.
+
 ## Parkinson's Disease Physiotherapy in Jaipur
 
 Parkinson's disease physiotherapy in Jaipur for small steps, freezing at doorways, stiffness and falls, with cues the whole family can use at home.

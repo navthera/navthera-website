@@ -1,0 +1,78 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/cerebral-palsy-physiotherapy-in-jaipur",
+  "checked": "2026-12-24",
+  "name": "Cerebral palsy physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is cerebral palsy?",
+    "answer": "Cerebral palsy is a group of movement and posture problems caused by an injury to the brain, or a difference in how it developed, before, during or soon after birth. The brain injury does not get worse, but muscles can tighten and needs change as a child grows. No two children are alike. One walks on tiptoe and runs around the park, another needs support to hold up the head. Therapy doesn't remove the condition. It helps your child do more of what matters in the day: sit for a meal, reach a toy, stand at the sofa, walk into the classroom. Children learn through play, so sessions should look like play."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for cerebral palsy?",
+    "answer": "Dr. Arundhati Mahori leads the paediatric rehabilitation programme at Navthera, Jaipur's most advanced physiotherapy and rehabilitation centre. Her work includes children with cerebral palsy and developmental delay. Sessions are built around play, and parents get games they can repeat during bath time or meals instead of a long exercise list. Speech therapy and a temperature-controlled pool are at the same centre, if your child needs them."
+  },
+  "warning_signs": "Call 108 now for a first fit, a fit lasting more than five minutes, trouble breathing, a child who is choking and cannot breathe, cough or cry, blue lips, a drooping face, sudden weakness on one side, or a child you cannot wake properly. Call 108 too after a serious fall with neck or back pain: keep your child still and don't let anyone move them.\nGo to a hospital emergency department for any other serious fall, other new weakness, fever with unusual sleepiness, or a sudden loss of something your child could do before.\nSee a doctor the same day for coughing or gagging at meals that keeps coming back, a hip or leg that suddenly hurts to move, or feeding that has become difficult.",
+  "signs": [
+    "Your child sits, crawls or stands much later than expected and a doctor has checked why",
+    "Legs that cross or stiffen when you lift them",
+    "Walking on the toes or with one side dragging",
+    "One hand that is always closed or left out of play",
+    "Trouble holding the head or trunk steady while eating",
+    "Splints, a walker or shoes that no longer seem to fit",
+    "School has asked how your child should sit or move around"
+  ],
+  "treatments": [
+    "Practice through play",
+    "Stretching and positions",
+    "Strength and walking",
+    "School and daily life",
+    "Equipment advice",
+    "Water play",
+    "Practice at home"
+  ],
+  "recovery": {
+    "question": "How does therapy change as your child grows?",
+    "stages": [
+      {
+        "name": "First goals",
+        "what": "We agree on one or two things that would make your days easier."
+      },
+      {
+        "name": "Practice",
+        "what": "The same skill comes back in different games until it works outside the session too."
+      },
+      {
+        "name": "Growing up",
+        "what": "Growth spurts, a new school or new shoes can change things, so the plan is checked again."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Will my child walk?",
+      "a": "Some children walk alone, some with support and some use a wheelchair. An assessment and your child's doctor can give you a clearer picture. We won't promise an answer on the first day."
+    },
+    {
+      "q": "How early can therapy begin?",
+      "a": "As soon as a doctor is concerned about movement, even before there is a final diagnosis. Young children learn a lot through early practice."
+    },
+    {
+      "q": "My child cries in every session. Is that normal?",
+      "a": "New places and hands can be frightening. Bring a favourite toy and tell us what calms your child. We can slow down and start with play."
+    },
+    {
+      "q": "Can cerebral palsy go away?",
+      "a": "No, it is lifelong. But movement, comfort and independence can improve, and that is what therapy works on."
+    },
+    {
+      "q": "Can my child also get speech therapy here?",
+      "a": "Yes, our speech and swallowing therapist also works with children. Tell us when you book so that both needs are discussed."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us your child's age and one thing you would like to become easier."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

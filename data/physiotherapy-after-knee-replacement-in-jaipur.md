@@ -39,7 +39,7 @@ Is this you?
 
 - The thigh feels weak and the knee wobbles
 
-Get urgent medical care: Call 108 now for chest pain, sudden breathlessness, coughing blood or fainting after surgery. Go to a hospital emergency department now for new pain, swelling, warmth or redness in the calf or thigh, or after a fall when you cannot stand on the leg. Call your surgeon the same day for fever, a wound that leaks, opens or grows redder, pain that rises quickly, or new numbness in the foot.
+Get urgent medical care: Call 108 now for chest pain, sudden breathlessness, coughing blood or fainting after surgery. Go to a hospital emergency department now for new pain, swelling, warmth or redness in the calf or thigh, new weakness in the leg, a cold or numb foot, or after a fall when you cannot stand on the leg. Call your surgeon the same day for fever, a wound that leaks, opens or grows redder, pain that rises quickly, or new tingling or numbness in the leg.
 
 First visit
 
@@ -69,7 +69,7 @@ Simple squeezes and lifts, then sit-to-stand practice. Electrical muscle stimula
 
 ### Walking practice
 
-Moving from walker to stick to walking unaided as your strength and surgeon allow. Stop, tell us and see a doctor if you notice new tingling, numbness or weakness.
+Moving from walker to stick to walking unaided as your strength and surgeon allow. Stop and tell us if you notice new weakness, numbness or tingling, and follow the urgent care box on this page.
 
 ### Stairs
 
@@ -135,7 +135,7 @@ Usually within days of surgery, in hospital. Start outpatient visits when your s
 
 ### Is pain during exercise normal?
 
-Some discomfort is expected. Severe or rising pain, new swelling or calf pain needs medical advice.
+Some discomfort is expected. For severe or rising pain, new swelling or calf pain, follow the urgent care box on this page.
 
 ### When can I ride a scooter or drive?
 

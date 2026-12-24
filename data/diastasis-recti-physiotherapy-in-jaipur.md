@@ -41,7 +41,7 @@ Is this you?
 
 - Leaking urine along with tummy weakness
 
-Get urgent medical care: Call 108 now for very heavy bleeding after delivery (soaking a pad within an hour, large clots or feeling faint), chest pain, sudden breathlessness, fainting or fits. Go to a hospital emergency department for a painful swollen or red calf, a bulge that is hard, painful or will not go back, especially with vomiting, or a very bad headache with blurred vision. See a doctor the same day for fever, a caesarean wound that is red or leaking, or new pelvic pain.
+Get urgent medical care: Call 108 now for very heavy bleeding after delivery (soaking a pad within an hour, or large clots), feeling faint or fainting, chest pain, sudden breathlessness or a fit. Go to a hospital emergency department for a painful swollen or red calf, a bulge that is hard, painful or will not go back, especially with vomiting, a very bad headache or blurred vision, or new weakness in an arm or leg. See a doctor the same day for fever, a caesarean wound that is red or leaking, new pelvic pain, or new tingling or numbness.
 
 First visit
 
@@ -71,7 +71,7 @@ Rolling to your side before getting up and holding the baby close when lifting.
 
 ### Gradual strengthening
 
-Harder moves added only while the midline stays flat. Stop, tell us and see a doctor if you notice new tingling, numbness or weakness.
+Harder moves added only while the midline stays flat. Stop and tell us if you notice new weakness, numbness or tingling, and follow the urgent care box on this page.
 
 ### Pelvic floor care
 

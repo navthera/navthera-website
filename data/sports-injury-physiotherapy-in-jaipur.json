@@ -12,7 +12,7 @@
     "question": "Why choose Navthera for a sports injury?",
     "answer": "Cricketers, runners and gym regulars want to know when they can play again, not just when it stops hurting. Dr. Keshav Choudhary, with a PhD in sports rehabilitation, builds your return around strength and movement tests. Underwater treadmill running lets you keep fitness early without pounding the joint, while shockwave and Class IV laser help stubborn tendon trouble where suitable, and cryotherapy calms fresh swelling. At Jaipur's most advanced physio and rehab centre, the whole journey from first ice to first match stays with one team."
   },
-  "warning_signs": "See a doctor urgently for a suspected fracture or dislocation, a pop with rapid swelling, numbness, or a head knock with confusion or vomiting.",
+  "warning_signs": "Call 108 now if someone has passed out, has a fit, cannot be woken properly, or has neck or back pain after a hit or fall: keep them still.\nGo to a hospital emergency department for a suspected broken bone or dislocation, or a head knock with confusion or vomiting.\nSee a doctor the same day for a pop with rapid swelling, a hot red swollen joint, or new tingling or numbness.",
   "signs": [
     "Pain or swelling after a twist, pull or fall",
     "A joint that feels loose or gives way",
@@ -64,7 +64,7 @@
     },
     {
       "q": "I heard a pop in my knee while playing. Can I wait and see?",
-      "a": "No, see a doctor urgently, particularly if it swelled up fast. Rehab can follow once you know what is injured."
+      "a": "No. Follow the urgent care box on this page. Rehab can follow once you know what is injured."
     }
   ],
   "contact": "+91 97845 32400"

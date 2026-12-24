@@ -37,7 +37,7 @@ Is this you?
 
 - Erection problems that a doctor has already looked into
 
-Get urgent medical care: See a doctor at once for testicular swelling or sudden severe pain, inability to pass urine, blood in urine or semen, or fever.
+Get urgent medical care: Go to a hospital emergency department now for sudden severe testicle pain or sudden testicle swelling, being unable to pass urine, or numbness around the groin. See a doctor the same day for other testicle swelling, blood in urine or semen, or fever.
 
 First visit
 

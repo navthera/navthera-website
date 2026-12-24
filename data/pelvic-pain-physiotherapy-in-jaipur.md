@@ -37,7 +37,7 @@ Is this you?
 
 - Soreness around the tailbone, hips or lower back
 
-Get urgent medical care: See a doctor promptly for fever, sudden severe pain, unusual bleeding, pain in pregnancy, blood in urine or stool, or unexplained weight loss.
+Get urgent medical care: Call 108 now for very heavy bleeding, fainting or chest pain. Go to a hospital emergency department for sudden severe pain, any pain or bleeding in pregnancy, or being unable to pass urine. See a doctor the same day for fever, unusual bleeding, or blood in urine or stool. See a doctor soon for unexplained weight loss.
 
 First visit
 

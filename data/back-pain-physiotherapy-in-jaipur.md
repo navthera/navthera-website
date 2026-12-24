@@ -37,7 +37,7 @@ Is this you?
 
 - It keeps coming back
 
-Get urgent medical care: Go to emergency care for loss of bladder or bowel control, numbness around the groin or buttocks, weakness in both legs, fever with back pain, or pain after a serious fall.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Call 108 too after a serious fall or road accident with back or neck pain: keep still and don't let anyone move you. Go to a hospital emergency department now for other new weakness in an arm or leg, new pain, tingling, numbness or weakness in both legs, numbness around the groin or buttocks, loss of bladder or bowel control, trouble passing urine, a foot that suddenly drags or trouble walking. See a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, fever with back pain, back pain if you have had cancer, or severe pain that started suddenly or is quickly getting worse.
 
 First visit
 
@@ -135,7 +135,7 @@ Usually not, unless there are warning signs or your doctor has asked for one.
 
 ### Can sciatica get better without an operation?
 
-Many cases settle without surgery. If your leg is getting weaker, see a doctor.
+Many cases settle without surgery. A leg that is getting weaker is urgent: follow the urgent care box on this page.
 
 ### Can I keep riding my two-wheeler?
 

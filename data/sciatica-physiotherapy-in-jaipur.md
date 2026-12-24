@@ -39,7 +39,7 @@ Is this you?
 
 - Stiff lower back in the morning
 
-Get urgent medical care: Call 108 after a serious fall or accident with back pain: keep still. Go to a hospital emergency department now for loss of bladder or bowel control or trouble passing urine, numbness around the groin or buttocks, weakness or pain in both legs, or a foot that suddenly drags. See a doctor before booking, and the same day, for new tingling, numbness or weakness, fever, unexplained weight loss, a history of cancer, or severe pain that is quickly getting worse.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Call 108 too after a serious fall or road accident with back or neck pain: keep still and don't let anyone move you. Go to a hospital emergency department now for other new weakness in an arm or leg, new pain, tingling, numbness or weakness in both legs, numbness around the groin or buttocks, loss of bladder or bowel control, trouble passing urine, a foot that suddenly drags or trouble walking. See a doctor before booking, and the same day, for new tingling or numbness that came on slowly in one arm or leg, fever, unexplained weight loss, pain if you have had cancer, or severe pain that started suddenly or is quickly getting worse.
 
 First visit
 
@@ -81,7 +81,7 @@ Seat height, breaks on longer rides and how to get on and off.
 
 ### Home plan
 
-Stop if pain spreads further down or you notice new numbness or weakness, tell us, and see a doctor.
+Stop if pain spreads further down, and tell us. Stop and tell us if you notice new weakness, numbness or tingling, and follow the urgent care box on this page.
 
 Not every treatment suits everyone. Your physiotherapist chooses after assessing you.
 

@@ -37,7 +37,7 @@ Is this you?
 
 - Leaks that began after a delivery or prostate surgery
 
-Get urgent medical care: See a doctor quickly for blood in urine, burning with fever, being unable to pass urine, or new leakage with leg weakness or numbness around the groin.
+Get urgent medical care: Go to a hospital emergency department now if you cannot pass urine, or for new leakage with leg weakness or numbness around the groin. See a doctor the same day for blood in your urine, or burning with fever.
 
 First visit
 

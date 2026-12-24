@@ -41,7 +41,7 @@ Is this you?
 
 - Wanting a safe route back to football, badminton or running
 
-Get urgent medical care: Call 108 now for chest pain, sudden breathlessness or fainting. Go to a hospital emergency department now for new calf or thigh pain, swelling, warmth or redness, a fall or twist followed by a pop or inability to bear weight, or a cold or numb foot. Call your surgeon the same day for fever, wound discharge, rapidly increasing swelling or a knee that locks.
+Get urgent medical care: Call 108 now for chest pain, sudden breathlessness or fainting. Go to a hospital emergency department now for new calf or thigh pain, swelling, warmth or redness, a fall or twist followed by a pop or inability to bear weight, a cold or numb foot, or new weakness in the leg. Call your surgeon the same day for fever, wound discharge, rapidly increasing swelling, a knee that locks, or new tingling or numbness in the leg.
 
 First visit
 
@@ -67,7 +67,7 @@ Getting the knee straight and bending within the surgeon's limit.
 
 ### Thigh and hamstring strength
 
-Progressive work, with electrical muscle stimulation where useful. Stop, tell us and see a doctor if you notice new tingling, numbness or weakness.
+Progressive work, with electrical muscle stimulation where useful. Stop and tell us if you notice new weakness, numbness or tingling, and follow the urgent care box on this page.
 
 ### Walking and balance
 

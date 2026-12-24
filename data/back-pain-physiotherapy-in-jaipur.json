@@ -12,7 +12,7 @@
     "question": "Why choose Navthera for back pain?",
     "answer": "Back pain responds to the right exercise, but first it has to be calm enough to let you move. Our robotic spinal decompression may ease pressure on irritated discs, and shockwave, Class IV laser and TECAR are options for stubborn soft tissue pain, only after assessment. The warm pool lets you bend and walk without your full weight pressing down, which many find kinder than a gym floor. From there you build strength with a plan that fits your desk, your scooter and your sleep."
   },
-  "warning_signs": "Go to emergency care for loss of bladder or bowel control, numbness around the groin or buttocks, weakness in both legs, fever with back pain, or pain after a serious fall.",
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight.\nCall 108 too after a serious fall or road accident with back or neck pain: keep still and don't let anyone move you.\nGo to a hospital emergency department now for other new weakness in an arm or leg, new pain, tingling, numbness or weakness in both legs, numbness around the groin or buttocks, loss of bladder or bowel control, trouble passing urine, a foot that suddenly drags or trouble walking.\nSee a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, fever with back pain, back pain if you have had cancer, or severe pain that started suddenly or is quickly getting worse.",
   "signs": [
     "Pain when you bend, sit or stand",
     "Pain spreading to the buttock or down the leg",
@@ -56,7 +56,7 @@
     },
     {
       "q": "Can sciatica get better without an operation?",
-      "a": "Many cases settle without surgery. If your leg is getting weaker, see a doctor."
+      "a": "Many cases settle without surgery. A leg that is getting weaker is urgent: follow the urgent care box on this page."
     },
     {
       "q": "Can I keep riding my two-wheeler?",

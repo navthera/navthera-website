@@ -41,7 +41,7 @@ Is this you?
 
 - Discomfort that eases when you move about
 
-Get urgent medical care: Call 108 now for chest pain, trouble breathing, a sudden severe headache, or sudden weakness, drooping face or slurred speech. Go to a hospital emergency department for new weakness in arms or legs, trouble walking or loss of bladder or bowel control. See a doctor the same day for new tingling or numbness, pain after a fall, fever with back pain, or a spine curve that is changing in a child.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Also for chest pain, trouble breathing or a sudden severe headache. Go to a hospital emergency department now for other new weakness in arms or legs, symptoms in both legs, numbness around the groin, trouble walking or loss of bladder or bowel control. See a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, pain after a fall, fever with back pain, or a spine curve that is changing in a child.
 
 First visit
 
@@ -67,7 +67,7 @@ Short, planned changes of position that fit your timetable.
 
 ### Upper back and shoulder strength
 
-Exercises with light bands that you can do at home. Stop, tell us and see a doctor if you notice new tingling, numbness or weakness.
+Exercises with light bands that you can do at home. Stop and tell us if you notice new weakness, numbness or tingling, and follow the urgent care box on this page.
 
 ### Neck endurance
 

@@ -35,9 +35,9 @@ Is this you?
 
 - Trouble squatting, or sitting cross-legged and getting up again
 
-- A knee that gives way or gets stuck
+- A knee that gives way or gets stuck, once a doctor has checked it
 
-Get urgent medical care: Get urgent care for a knee you cannot bear weight on after a twist or fall, sudden large swelling, or a hot red knee with fever.
+Get urgent medical care: Call 108 now for chest pain or sudden breathlessness. Go to a hospital emergency department if you cannot put weight on the knee after a twist or fall, the knee looks out of shape, the calf is swollen, warm or painful, or the foot is cold or numb. See a doctor the same day for sudden large swelling, a knee that is stuck and will not straighten, a hot, red or swollen knee, or fever with knee pain.
 
 First visit
 

@@ -37,7 +37,7 @@ Is this you?
 
 - You are recovering from a ligament or meniscus operation
 
-Get urgent medical care: See a doctor urgently for a suspected fracture or dislocation, a pop with rapid swelling, numbness, or a head knock with confusion or vomiting.
+Get urgent medical care: Call 108 now if someone has passed out, has a fit, cannot be woken properly, or has neck or back pain after a hit or fall: keep them still. Go to a hospital emergency department for a suspected broken bone or dislocation, or a head knock with confusion or vomiting. See a doctor the same day for a pop with rapid swelling, a hot red swollen joint, or new tingling or numbness.
 
 First visit
 
@@ -143,7 +143,7 @@ Yes. We treat weekend players and gym-goers as well as serious athletes.
 
 ### I heard a pop in my knee while playing. Can I wait and see?
 
-No, see a doctor urgently, particularly if it swelled up fast. Rehab can follow once you know what is injured.
+No. Follow the urgent care box on this page. Rehab can follow once you know what is injured.
 
 Related
 

@@ -37,9 +37,9 @@ Is this you?
 
 - An ache in the upper arm after carrying shopping or a water can
 
-- Weakness when you hold something away from your body
+- Weakness when you hold something away from your body, once a doctor has checked it
 
-Get urgent medical care: Call 108 now for chest pain or pressure with shoulder or arm pain, trouble breathing, sweating or faintness, or a drooping face, slurred speech or sudden weakness of an arm. Go to a hospital emergency department after a fall if the shoulder looks out of shape, you cannot lift the arm at all, or the hand is numb or pale. See a doctor the same day for a hot, red or swollen shoulder, fever with pain, or new tingling or numbness down the arm.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Also for chest pain or pressure with shoulder or arm pain, trouble breathing, sweating or faintness. Go to a hospital emergency department after a fall if the shoulder looks out of shape, you cannot lift the arm at all, or the hand is numb or pale. Go too for other new weakness in the arm. See a doctor the same day for a hot, red or swollen shoulder, fever with pain, or new tingling or numbness that came on slowly down the arm.
 
 First visit
 
@@ -77,7 +77,7 @@ Shockwave, Class IV laser or cryotherapy may be suggested alongside exercise aft
 
 ### Home programme
 
-A few exercises written down, with how often to do them. Stop and tell us if you feel new tingling, numbness or weakness, and see a doctor.
+A few exercises written down, with how often to do them. Stop and tell us if you notice new weakness, numbness or tingling, and follow the urgent care box on this page.
 
 ### Water exercise
 

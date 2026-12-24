@@ -37,11 +37,11 @@ Is this you?
 
 - Soreness that grows through a day of typing
 
-- Weaker grip than before
+- Weaker grip than before, once a doctor has checked it
 
 - Night numbness that a doctor has already checked
 
-Get urgent medical care: Call 108 now for sudden weakness or numbness of one hand or arm, a drooping face or slurred speech. Go to a hospital emergency department after a fall if the wrist is deformed, very swollen, or you cannot move the fingers, or for a deep cut or a pale, cold hand. See a doctor the same day for a hot red swollen wrist, fever, or new or worsening tingling or numbness.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Go to a hospital emergency department after a fall if the wrist is deformed, very swollen, or you cannot move the fingers, or for a deep cut or a pale, cold hand. Go too for other new weakness in the hand or arm. See a doctor the same day for a hot red swollen wrist, fever, or new or worsening tingling or numbness that came on slowly.
 
 First visit
 
@@ -83,7 +83,7 @@ Laser or other methods may be suggested after assessment.
 
 ### Home programme
 
-Stop if numbness, tingling or weakness appears, tell us and see a doctor.
+Stop and tell us if you notice new weakness, numbness or tingling, and follow the urgent care box on this page.
 
 Not every treatment suits everyone. Your physiotherapist chooses after assessing you.
 

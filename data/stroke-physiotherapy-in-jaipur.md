@@ -39,7 +39,7 @@ Is this you?
 
 - Changes in speech or swallowing (our speech therapist sees these)
 
-Get urgent medical care: A new stroke is an emergency. If a face droops, an arm or leg suddenly weakens, speech becomes unclear or balance or sight is suddenly lost, call 108 or go to the nearest hospital at once. Do not wait for a physiotherapy appointment.
+Get urgent medical care: A new stroke is an emergency. If a face droops, an arm or leg suddenly weakens, one side suddenly goes numb, speech becomes unclear or balance or sight is suddenly lost, call 108 or go to the nearest hospital at once. Do not wait for a physiotherapy appointment.
 
 First visit
 

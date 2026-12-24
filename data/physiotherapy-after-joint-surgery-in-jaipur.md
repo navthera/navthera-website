@@ -35,7 +35,7 @@ Is this you?
 
 - You are not sure how much weight you can put on that leg or arm
 
-Get urgent medical care: Contact your surgeon or go to hospital for fever, a hot or red swollen wound, discharge from the wound, calf pain or swelling, sudden breathlessness or chest pain.
+Get urgent medical care: Call 108 now for chest pain or sudden breathlessness. Also for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Go to a hospital emergency department now for a swollen, warm or painful calf or thigh, other new weakness, a cold or numb foot or hand, or a fall after which you cannot use the joint. Call your surgeon the same day for fever, a hot or red swollen wound, discharge from the wound, or new tingling or numbness that came on slowly.
 
 First visit
 
@@ -141,7 +141,7 @@ That depends on which joint was operated on and what your surgeon allows. Some o
 
 ### It hurts when I exercise. Should I stop?
 
-Some discomfort can be normal while a joint is loosening, but tell your physiotherapist what you feel. Sharp or rising pain, or new swelling or redness, needs checking, and calf pain or breathlessness means going to hospital.
+Some discomfort can be normal while a joint is loosening, but tell your physiotherapist what you feel. For sharp or rising pain, new swelling or redness, calf pain or breathlessness, follow the urgent care box on this page.
 
 ### How many sessions will it take, and what will it cost?
 

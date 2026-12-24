@@ -35,9 +35,9 @@ Is this you?
 
 - Muscle spasms or stiffness
 
-- A change in how you walk after a spine injury or operation
+- A change in how you walk after a spine injury or operation, once your doctor has checked it
 
-Get urgent medical care: Sudden new weakness, numbness, loss of bladder or bowel control, or a pounding headache with flushing in someone with a high spinal injury needs emergency care now.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Call 108 too for a pounding headache with flushing or sweating in someone with a high spinal injury: sit them up and loosen anything tight while you wait. Go to a hospital emergency department now for any other new weakness, new numbness, new tingling in both legs, new trouble walking, or a new change in bladder or bowel control. See a doctor the same day for fever, a skin sore, or new tingling that came on slowly in one arm or leg.
 
 First visit
 

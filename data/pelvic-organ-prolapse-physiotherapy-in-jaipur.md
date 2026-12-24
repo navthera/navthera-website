@@ -37,7 +37,7 @@ Is this you?
 
 - Leaking urine
 
-Get urgent medical care: See your gynaecologist promptly if a bulge is stuck outside, bleeds, or you cannot pass urine.
+Get urgent medical care: Go to a hospital emergency department now if you cannot pass urine, or a bulge outside is very painful or turns dark. See your gynaecologist the same day if a bulge is stuck outside or bleeds.
 
 First visit
 

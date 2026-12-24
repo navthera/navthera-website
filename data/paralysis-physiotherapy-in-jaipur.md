@@ -27,17 +27,17 @@ Is this you?
 
 ## When can physiotherapy help with paralysis?
 
-- One side of the body is weak or not moving
+- One side of the body is weak or not moving, and a doctor has already found the cause
 
 - Both legs are affected
 
-- One side of the face droops
+- One side of the face droops, and a doctor has already found the cause
 
 - A foot that drags or slaps the ground while walking, so your chappal keeps slipping off
 
 - Muscles getting thinner or joints getting stiff from lack of use
 
-Get urgent medical care: Any sudden weakness or facial droop is an emergency. Call 108 or go to hospital immediately, even if it improves.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight, even if it improves. Go to a hospital emergency department for any other new weakness, or loss of bladder or bowel control.
 
 First visit
 

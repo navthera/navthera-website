@@ -39,7 +39,7 @@ Is this you?
 
 - Steps that have become slow, short or shuffling
 
-Get urgent medical care: Go to a hospital straight away after a fall with a head knock, blackout, severe pain, inability to stand or walk, or new weakness or speech trouble.
+Get urgent medical care: Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight. Call 108 too after a fall if the person has passed out, has neck or back pain, or cannot get up: keep them still. Go to a hospital emergency department after a fall with a head knock or severe pain, or for other new weakness or trouble walking. See a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, repeated falls or new giddiness.
 
 First visit
 

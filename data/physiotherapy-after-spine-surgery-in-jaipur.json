@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/recovery/physiotherapy-after-spine-surgery-in-jaipur",
+  "checked": "2026-12-24",
+  "name": "Physiotherapy after spine surgery",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What is physiotherapy after spine surgery?",
+    "answer": "Physiotherapy after spine surgery is a step by step return to walking, sitting, bending and lifting once your surgeon has cleared you. What is allowed, and when, depends on the operation. Removing part of a disc is very different from a fusion, where bones need months to join. The first weeks are mostly about walking a little more often, changing position and keeping the wound clean and dry. Lifting, twisting and long sitting usually come later. Some numbness or tiredness can remain for a while because nerves recover slowly. Weakness that is new or getting worse is different and is urgent: follow the urgent care box on this page."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after spine surgery?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, has over seven years of experience in orthopaedic and sports physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, your operation notes decide the first exercise, not a standard chart. Strength and feeling in your legs or arms are checked before we add load. If something has changed, we stop and send you back to your surgeon."
+  },
+  "warning_signs": "Call 108 now for chest pain, sudden breathlessness, a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, or after a serious fall. Keep still after a fall and don't let anyone move you.\nGo to a hospital emergency department now for loss of bladder or bowel control, trouble passing urine, numbness around the groin, other new weakness in an arm or leg, new pain, tingling or numbness in both legs, trouble walking, a very bad headache with a stiff neck or fever, or a swollen, painful calf.\nCall your surgeon the same day for fever, a wound that is red, open or leaking, clear fluid from the wound, new tingling or numbness that came on slowly in one arm or leg, or pain that keeps rising.",
+  "signs": [
+    "Your surgeon has cleared you to begin therapy",
+    "You are afraid to bend, turn in bed or tie your laces",
+    "Sitting at work for more than a short time brings the ache back",
+    "Your legs tire quickly on a normal walk, and your surgeon has checked it",
+    "Your back or neck feels stiff now that the wound has healed",
+    "You want to know how to lift safely before you go back to work"
+  ],
+  "treatments": [
+    "Walking plan",
+    "Getting out of bed",
+    "Sitting time",
+    "Trunk and leg strength",
+    "Lifting practice",
+    "Home programme"
+  ],
+  "recovery": {
+    "question": "What are the stages of recovery after spine surgery?",
+    "stages": [
+      {
+        "name": "Protect and walk",
+        "what": "Wound care, short walks, and no lifting beyond your surgeon's limit."
+      },
+      {
+        "name": "Move and strengthen",
+        "what": "Longer sitting, easier bending and steady strength work after clearance."
+      },
+      {
+        "name": "Back to work and life",
+        "what": "Lifting, travel and hobbies. After a fusion this usually takes many months."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "When can physiotherapy start after spine surgery?",
+      "a": "Walking often begins in hospital. Outpatient exercise starts when your surgeon clears it, which may be after some weeks, depending on the operation."
+    },
+    {
+      "q": "How long can I sit?",
+      "a": "In the first weeks, short periods are usually best. Stand up and walk before the ache builds. Your surgeon's limit comes first."
+    },
+    {
+      "q": "When can I lift my child or a water can?",
+      "a": "Only after your surgeon has cleared lifting. We then practise with lighter things before the real load."
+    },
+    {
+      "q": "Some numbness is still there. Is that bad?",
+      "a": "Nerves can take months to recover, and some numbness may stay. If anything is new or spreading, follow the urgent care box on this page."
+    },
+    {
+      "q": "Can I ride a scooter on Jaipur's roads?",
+      "a": "Ask your surgeon first. Jolts and sudden braking load the spine, so it usually comes back later than walking."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us the type and date of your operation, and keep the notes ready."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

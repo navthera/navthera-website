@@ -105,6 +105,10 @@ Slip disc physiotherapy in Jaipur: what your MRI report really means, exercises 
 
 Physiotherapy after hip replacement in Jaipur: walking, stairs and safe sitting, within the movement limits your surgeon has set, at Navthera.
 
+## Physiotherapy After Spine Surgery in Jaipur
+
+Physiotherapy after spine surgery in Jaipur: walking, sitting time and lifting, built up within your surgeon's limits, and signs you must not ignore.
+
 Sports Rehabilitation
 
 ## Sports Injury Physiotherapy in Jaipur

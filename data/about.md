@@ -29,6 +29,36 @@ Head of Neuro Rehab
 
 A BPT and MPT graduate with over ten years of clinical experience in neurological physiotherapy and rehabilitation. Her specialised training includes neurodevelopmental treatment (NDT), sensory integration, myofascial and trigger point release, wheelchair training, and pre- and post-natal physiotherapy.
 
+Find Your Physiotherapist
+
+## Which physiotherapist treats your problem?
+
+Start with what hurts or what has become difficult. When you book, tell us the problem and ask who will see you, because it depends on the day and your assessment.
+
+### Shoulder, spine and joint pain: Dr. Radhika Sharma (PT)
+
+An orthopaedic and sports physiotherapist for shoulder, neck, back and knee problems, and for getting moving again after joint surgery.
+
+Shoulder pain · Neck pain · Back pain and spine · Knee pain · After knee replacement
+
+### Sports injuries: Dr. Keshav Choudhary (PT)
+
+A sports physiotherapist with a PhD in Sports Rehabilitation, for sprains, ligament injuries and a safe return to running, cricket or the gym.
+
+Sports injury · After ACL surgery · Sports rehabilitation
+
+### Stroke, paralysis and nerve problems: Dr. Priyanka Sharma (PT)
+
+A neuro physiotherapist and Head of Neuro Rehab, for walking, balance and arm use after a stroke, paralysis or a spinal cord injury.
+
+Stroke · Paralysis · Spinal cord injury · Neuro rehabilitation
+
+### Speech and swallowing: Dr. Mahendra Sewda
+
+Audiologist and speech-swallow pathologist, for speech after a stroke, swallowing trouble, voice problems and children who talk late.
+
+Speech therapy in Jaipur · Stroke recovery guide
+
 Leadership
 
 ## Our Director

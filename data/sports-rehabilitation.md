@@ -3,7 +3,7 @@ Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepas
 
 Department
 
-# Sports Injury Rehabilitation in Jaipur
+# Sports Physiotherapy and Injury Rehab in Jaipur
 
 Advanced sports recovery combining cryotherapy, laser, shockwave, and sport-specific performance training.
 
@@ -68,6 +68,28 @@ Performance & Return-to-Sport
 - Movement imbalances
 
 - Re-injury prevention
+
+## When can I play again after a sports injury?
+
+You can play again when the injured part passes the tests your sport asks of it, not simply when the pain stops. The date depends on the injury, how it was treated and, after an operation, what your surgeon allows.
+
+Before full play we look for these, one step at a time:
+
+- Little or no swelling the day after training
+
+- Full or agreed movement of the joint
+
+- Strength close to the other side
+
+- Running, turning, jumping or throwing without giving way
+
+- Clearance from your doctor or surgeon where one is treating you
+
+A knee that locks or gives way, or a joint that swells fast, needs a doctor the same day. If you cannot put weight on the leg or use the arm after a fall or twist, go to a hospital emergency department. Read about physiotherapy after ACL surgery, meniscus tear physiotherapy and sports injury physiotherapy, including ankle sprains.
+
+## Who treats sports injuries at Navthera?
+
+Dr. Keshav Choudhary (PT), Director of Physiotherapy, works in sports physiotherapy, holds a PhD and has over seven years of experience. Dr. Radhika Sharma (PT), Director of Physiotherapy, has over seven years in orthopaedic and sports physiotherapy. You can read more about them on our team page.
 
 What We Offer
 

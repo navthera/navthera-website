@@ -337,4 +337,6 @@ Book Free Assessment Call Us
 
 - Physiotherapy After Caesarean (C-Section) in Jaipur
 
+- Physiotherapy After Cast or K-Wire Removal in Jaipur
+
 - Physiotherapy After Meniscus Surgery in Jaipur

@@ -183,7 +183,7 @@ In children with cerebral palsy or developmental delay, rehabilitation works alo
 
 ## Conditions we treat in this department
 
-Stroke Physiotherapy in JaipurSpinal Cord Injury Physiotherapy in JaipurParalysis Physiotherapy in JaipurBell's Palsy Physiotherapy in JaipurCerebral Palsy Physiotherapy in JaipurParkinson's Disease Physiotherapy in JaipurBrain Injury Physiotherapy in JaipurGuillain-Barre Syndrome Physiotherapy in JaipurMotor Neuron Disease Physiotherapy in JaipurMultiple Sclerosis Physiotherapy in JaipurMuscular Dystrophy Physiotherapy in JaipurNerve Injury Physiotherapy in JaipurNeuropathy Physiotherapy in JaipurTransverse Myelitis Physiotherapy in Jaipur
+Stroke Physiotherapy in JaipurSpinal Cord Injury Physiotherapy in JaipurParalysis Physiotherapy in JaipurBell's Palsy Physiotherapy in JaipurCerebral Palsy Physiotherapy in JaipurParkinson's Disease Physiotherapy in JaipurAtaxia Physiotherapy in JaipurBrain Injury Physiotherapy in JaipurGuillain-Barre Syndrome Physiotherapy in JaipurMotor Neuron Disease Physiotherapy in JaipurMultiple Sclerosis Physiotherapy in JaipurMuscular Dystrophy Physiotherapy in JaipurNerve Injury Physiotherapy in JaipurNeuropathy Physiotherapy in JaipurTransverse Myelitis Physiotherapy in Jaipur
 
 ## Related guides and departments
 

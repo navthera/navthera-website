@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/ataxia-physiotherapy-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Ataxia physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is ataxia physiotherapy?",
+    "answer": "Ataxia physiotherapy is balance, coordination and walking practice for people whose movements are unsteady or poorly timed. Ataxia is a sign with many causes, often involving the cerebellum at the back of the brain, so a doctor should find the cause first. Improvement comes from repeating the right task, challenging enough to teach and safe enough not to frighten. Slowing down, steadying the elbow on a table and using a heavier cup are small changes that help some people. Sudden unsteadiness is not something to practise on: follow the urgent care box on this page."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for ataxia?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years in neurological physiotherapy, and ataxia is among the conditions the department lists. At Jaipur's most advanced physiotherapy and rehabilitation centre, virtual reality gives feedback that words cannot, and water practice may be offered where safe, because it slows a fall. Sessions begin at the level where you can succeed several times."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, sudden trouble swallowing, chest pain, trouble breathing, or choking that stops breathing, coughing or crying. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108.\nGo to a hospital emergency department now for other new weakness or clumsiness in an arm or leg, trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, fever with a stiff neck, a very bad headache, confusion or unusual sleepiness.\nSee a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, or severe pain that started suddenly or is quickly getting worse, or unsteadiness that is slowly getting worse.",
+  "signs": [
+    "A doctor has examined you and named the cause, or is looking into it",
+    "Wide, swaying walking that your doctor already knows about",
+    "Shaking or overshooting when you reach, after medical review",
+    "Falls or near falls that have been reported to your doctor",
+    "Eating, writing or buttoning has become messy",
+    "You want the family to know how to support you"
+  ],
+  "treatments": [
+    "Trunk control",
+    "Balance tasks",
+    "Coordination drills",
+    "Virtual reality",
+    "Walking safety",
+    "Practice at home"
+  ],
+  "recovery": {
+    "question": "How does physiotherapy for ataxia progress?",
+    "stages": [
+      {
+        "name": "Steady base",
+        "what": "Trunk control and safe transfers."
+      },
+      {
+        "name": "Controlled movement",
+        "what": "Standing balance, stepping and hand accuracy."
+      },
+      {
+        "name": "Daily use",
+        "what": "Walking in busier places and tasks that matter to you."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can physiotherapy stop the shaking?",
+      "a": "It does not remove the cause. Practice can improve control and safety, and how much differs with the cause."
+    },
+    {
+      "q": "Should I use weights on my wrists?",
+      "a": "They steady some people briefly and tire others. Try them only with a therapist watching."
+    },
+    {
+      "q": "Is a walker better than a stick?",
+      "a": "A walker usually gives a wider base. The choice depends on your arms, home and balance."
+    },
+    {
+      "q": "What if speech or swallowing changed?",
+      "a": "If the change is new or sudden, follow the urgent care box on this page first. If your doctor already knows about it, our speech therapist can see you."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us the cause if known and how often you fall."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

@@ -75,6 +75,7 @@
 - [Slip Disc Physiotherapy in Jaipur](https://www.navthera.in/conditions/slip-disc-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/slip-disc-physiotherapy-in-jaipur.json
 - [Physiotherapy After Hip Replacement in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-hip-replacement-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-hip-replacement-in-jaipur.json
 - [Physiotherapy After Spine Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-spine-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-spine-surgery-in-jaipur.json
+- [Ataxia Physiotherapy in Jaipur](https://www.navthera.in/conditions/ataxia-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/ataxia-physiotherapy-in-jaipur.json
 - [Brain Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/brain-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/brain-injury-physiotherapy-in-jaipur.json
 - [COPD Physiotherapy in Jaipur](https://www.navthera.in/conditions/copd-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/copd-physiotherapy-in-jaipur.json
 - [Guillain-Barre Syndrome Physiotherapy in Jaipur](https://www.navthera.in/conditions/guillain-barre-syndrome-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/guillain-barre-syndrome-physiotherapy-in-jaipur.json
@@ -107,6 +108,7 @@
 - [Aquatherapy in Jaipur: what it can do for you](https://www.navthera.in/data/what-is-aquatherapy.md): https://www.navthera.in/blog/what-is-aquatherapy
 - [Cardiac & Pulmonary Rehab in Jaipur](https://www.navthera.in/data/cardio-respiratory-rehabilitation.md): https://www.navthera.in/cardio-respiratory-rehabilitation
 - [Conditions We Treat in Jaipur](https://www.navthera.in/data/conditions.md): https://www.navthera.in/conditions
+- [Ataxia Physiotherapy in Jaipur](https://www.navthera.in/data/ataxia-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/ataxia-physiotherapy-in-jaipur
 - [Back Pain Physiotherapy in Jaipur](https://www.navthera.in/data/back-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur
 - [Bell's Palsy Physiotherapy in Jaipur](https://www.navthera.in/data/bells-palsy-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/bells-palsy-physiotherapy-in-jaipur
 - [Brain Injury Physiotherapy in Jaipur](https://www.navthera.in/data/brain-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/brain-injury-physiotherapy-in-jaipur

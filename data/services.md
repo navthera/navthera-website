@@ -333,6 +333,8 @@ Book Free Assessment Call Us
 
 - Physiotherapy After Spine Surgery in Jaipur
 
+- Ataxia Physiotherapy in Jaipur
+
 - Brain Injury Physiotherapy in Jaipur
 
 - COPD Physiotherapy in Jaipur

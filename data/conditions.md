@@ -31,6 +31,10 @@ Cerebral palsy physiotherapy in Jaipur for children: play-based practice for sit
 
 Parkinson's disease physiotherapy in Jaipur for small steps, freezing at doorways, stiffness and falls, with cues the whole family can use at home.
 
+## Ataxia Physiotherapy in Jaipur
+
+Ataxia physiotherapy in Jaipur for unsteady walking and shaky hands: balance and coordination practice, fall safety and daily tasks at Navthera.
+
 ## Brain Injury Physiotherapy in Jaipur
 
 Brain injury physiotherapy in Jaipur after a road accident or fall: balance, walking, attention and tiredness, with training for the family at Navthera.

@@ -152,3 +152,9 @@ Diastasis recti physiotherapy in Jaipur for a tummy gap after pregnancy: how it 
 ## Physiotherapy After Caesarean (C-Section) in Jaipur
 
 Physiotherapy after C-section in Jaipur: scar comfort, getting out of bed, lifting your baby and building tummy strength, once your doctor clears you.
+
+Cardio-Respiratory Rehabilitation
+
+## COPD Physiotherapy in Jaipur
+
+COPD physiotherapy in Jaipur: breathing control, clearing phlegm, pacing and walking stamina, with winter air planning, alongside your doctor's care.

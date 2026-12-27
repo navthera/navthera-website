@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/copd-physiotherapy-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "COPD physiotherapy",
+  "department": "https://www.navthera.in/cardio-respiratory-rehabilitation",
+  "overview": {
+    "question": "What is COPD physiotherapy?",
+    "answer": "COPD physiotherapy is breathing training and graded exercise for chronic obstructive pulmonary disease, a long-term narrowing of the airways. It does not replace your inhalers or your chest doctor. It helps you use the breath you have with less panic and do more in a day. Smoking is a major cause, and so is long exposure to smoke from a chulha or dust and fumes at work. In Jaipur, cold winter mornings and dusty or smoggy days can make breathing harder. Breathlessness is frightening, yet exercise at the right level is one of the useful things a person with stable COPD can do. Keep your inhaler with you."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for COPD?",
+    "answer": "At Jaipur's most advanced physiotherapy and rehabilitation centre, the cardio-respiratory department on Gopalpura Bypass works on breathing retraining, chest clearance and gradual conditioning for people with COPD. The starting point is your own day: the stairs you climb, the bath you dread and the distance to the nearest shop. Sessions fit around your chest doctor's treatment, never in place of it."
+  },
+  "warning_signs": "Call 108 now for severe breathlessness or breathlessness that does not settle with rest and your prescribed inhaler, blue or grey lips, confusion, unusual drowsiness, fainting, chest pain, coughing up a lot of blood, a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight.\nGo to a hospital emergency department now for breathing that is clearly worse than your usual, any coughing of blood, new weakness in an arm or leg, trouble walking, or a swollen, painful calf.\nSee your doctor the same day for fever, phlegm that changes colour or increases, new ankle swelling, or new tingling or numbness.",
+  "signs": [
+    "Breathlessness on stairs, while bathing or when dressing, already assessed by a doctor",
+    "A regular cough with phlegm that is hard to bring up",
+    "You have given up walks or shopping because of your breath",
+    "Panic when breathing gets fast",
+    "Weak legs and tiredness after a chest infection has settled",
+    "A doctor has advised pulmonary rehabilitation"
+  ],
+  "treatments": [
+    "Breathing control",
+    "Clearing the chest",
+    "Walking and stamina",
+    "Strength work",
+    "Pacing the day",
+    "Home and winter plan"
+  ],
+  "recovery": {
+    "question": "What are the stages of COPD rehabilitation?",
+    "stages": [
+      {
+        "name": "Learn control",
+        "what": "Positions, pursed lip breathing and a safe starting walk."
+      },
+      {
+        "name": "Build stamina",
+        "what": "Longer walks and strength work, adjusted to how you recover."
+      },
+      {
+        "name": "Keep it going",
+        "what": "A routine for home, including a gentler version for bad days."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is it safe to exercise when exercise makes me breathless?",
+      "a": "Some breathlessness during exercise is expected in stable COPD. You should be able to recover with rest. If not, follow the urgent care box on this page."
+    },
+    {
+      "q": "Can physiotherapy repair my lungs?",
+      "a": "No. Damage from COPD does not reverse. Breathing technique and fitness can still make daily life easier."
+    },
+    {
+      "q": "Should I walk outside on winter mornings?",
+      "a": "Choose a warmer time of day, cover your nose and mouth, or walk indoors when the air is smoggy."
+    },
+    {
+      "q": "I use oxygen at home. Can I still attend?",
+      "a": "Often yes, with your doctor's advice on how much to use during exercise. Tell us before your first visit."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Bring your inhalers, reports and doctor's advice."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

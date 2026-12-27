@@ -85,6 +85,10 @@ Structured conditioning helps the body extract and use oxygen more effectively, 
 
 Walking, climbing stairs, household tasks - the goal is restoring the stamina needed for everyday activities with confidence and independence
 
+## Conditions we treat in this department
+
+COPD Physiotherapy in Jaipur
+
 ## Related guides and departments
 
 Guides written by our team, and other Navthera departments that often work alongside this one.

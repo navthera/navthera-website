@@ -335,6 +335,8 @@ Book Free Assessment Call Us
 
 - Brain Injury Physiotherapy in Jaipur
 
+- COPD Physiotherapy in Jaipur
+
 - Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur
 
 - Physiotherapy After Caesarean (C-Section) in Jaipur

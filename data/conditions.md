@@ -39,6 +39,10 @@ Brain injury physiotherapy in Jaipur after a road accident or fall: balance, wal
 
 Multiple sclerosis physiotherapy in Jaipur for walking, balance and stiffness, with sessions paced around tiredness and summer heat at Navthera.
 
+## Nerve Injury Physiotherapy in Jaipur
+
+Nerve injury physiotherapy in Jaipur for numbness, wrist drop and foot drop: protect the limb, keep joints free and retrain muscles as nerves recover.
+
 Geriatric Physiotherapy
 
 ## Falls and Balance Physiotherapy in Jaipur

@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/nerve-injury-physiotherapy-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Nerve injury physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is nerve injury physiotherapy?",
+    "answer": "Nerve injury physiotherapy is rehabilitation for a damaged nerve outside the brain and spinal cord, after a cut, a fracture, long pressure or an operation. It aims to protect the numb area, keep joints moving and rebuild muscle control while your doctor follows the nerve. A healing nerve grows slowly, often about a millimetre a day, and some injuries need a surgeon to repair them first. Progress may be silent for weeks. A hand or foot that has become weak today, without a known cause, is a different matter: follow the urgent care box on this page before anything else."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after a nerve injury?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, brings more than ten years of neurological physiotherapy. Navthera, Jaipur's most advanced physiotherapy and rehabilitation centre, has FES and EMG biofeedback for muscles that are too faint to train by eye. Comparing movement and feeling between visits helps, so that slow change is not missed and a stall can be taken back to your surgeon."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, sudden trouble swallowing, chest pain, trouble breathing, or choking that stops breathing, coughing or crying. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108.\nGo to a hospital emergency department now for other new weakness or clumsiness in an arm or leg, trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, fever with a stiff neck, a very bad headache, confusion or unusual sleepiness, a hand or foot that turns cold, pale or blue, or a new deep cut with loss of movement or feeling.\nSee a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, or severe pain that started suddenly or is quickly getting worse, or a wound, burn or blister on a numb area.",
+  "signs": [
+    "A doctor has confirmed a nerve injury and cleared you for therapy",
+    "Wrist drop or foot drop that your doctor has examined",
+    "Numb fingers or sole, already checked, where you might burn or cut yourself without noticing",
+    "Muscles that have thinned since the injury",
+    "Joints growing stiff because you cannot move them yourself",
+    "A nerve repair or release operation, with your surgeon's go-ahead"
+  ],
+  "treatments": [
+    "Protecting numb skin",
+    "Keeping joints free",
+    "Splint advice",
+    "Electrical stimulation",
+    "Retraining",
+    "Home routine"
+  ],
+  "recovery": {
+    "question": "What are the stages of recovery from a nerve injury?",
+    "stages": [
+      {
+        "name": "Protect",
+        "what": "Skin care, splint and passive movement."
+      },
+      {
+        "name": "First flickers",
+        "what": "Helping the muscle as it begins to answer, without tiring it out."
+      },
+      {
+        "name": "Real use",
+        "what": "Grip, walking and fine tasks, with strength added gradually."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long does a nerve take to recover?",
+      "a": "It can take many months, and depends on the type of injury and how far the nerve has to grow. Some recovery may stay incomplete."
+    },
+    {
+      "q": "Does pins and needles mean it is healing?",
+      "a": "Sometimes. Tingling can appear as a nerve recovers, but it is not proof. Show your doctor, and for anything new follow the urgent care box on this page."
+    },
+    {
+      "q": "Is a splint making my hand lazy?",
+      "a": "A splint used as advised protects the muscle and lets you use the hand. You still take it off for exercise."
+    },
+    {
+      "q": "Do I need surgery?",
+      "a": "Only your surgeon can say. Physiotherapy works alongside that decision and cannot replace a repair."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Bring your nerve test report if you have one."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

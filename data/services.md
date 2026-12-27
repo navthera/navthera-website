@@ -341,6 +341,8 @@ Book Free Assessment Call Us
 
 - Multiple Sclerosis Physiotherapy in Jaipur
 
+- Nerve Injury Physiotherapy in Jaipur
+
 - Physiotherapy After Caesarean (C-Section) in Jaipur
 
 - Physiotherapy After Cast or K-Wire Removal in Jaipur

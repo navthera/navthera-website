@@ -79,6 +79,7 @@
 - [COPD Physiotherapy in Jaipur](https://www.navthera.in/conditions/copd-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/copd-physiotherapy-in-jaipur.json
 - [Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur](https://www.navthera.in/conditions/heel-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/heel-pain-physiotherapy-in-jaipur.json
 - [Multiple Sclerosis Physiotherapy in Jaipur](https://www.navthera.in/conditions/multiple-sclerosis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/multiple-sclerosis-physiotherapy-in-jaipur.json
+- [Nerve Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/nerve-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/nerve-injury-physiotherapy-in-jaipur.json
 - [Physiotherapy After Caesarean (C-Section) in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-c-section-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-c-section-in-jaipur.json
 - [Physiotherapy After Cast or K-Wire Removal in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-cast-removal-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-cast-removal-in-jaipur.json
 - [Physiotherapy After Fracture Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-fracture-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-fracture-surgery-in-jaipur.json
@@ -115,6 +116,7 @@
 - [Men's Pelvic Health Physiotherapy in Jaipur](https://www.navthera.in/data/mens-pelvic-health-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur
 - [Multiple Sclerosis Physiotherapy in Jaipur](https://www.navthera.in/data/multiple-sclerosis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/multiple-sclerosis-physiotherapy-in-jaipur
 - [Neck Pain Physiotherapy in Jaipur](https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur
+- [Nerve Injury Physiotherapy in Jaipur](https://www.navthera.in/data/nerve-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/nerve-injury-physiotherapy-in-jaipur
 - [Paralysis Physiotherapy in Jaipur](https://www.navthera.in/data/paralysis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/paralysis-physiotherapy-in-jaipur
 - [Parkinson's Disease Physiotherapy in Jaipur](https://www.navthera.in/data/parkinsons-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/parkinsons-physiotherapy-in-jaipur
 - [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur

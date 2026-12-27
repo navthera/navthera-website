@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/multiple-sclerosis-physiotherapy-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Multiple sclerosis physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is multiple sclerosis physiotherapy?",
+    "answer": "Multiple sclerosis physiotherapy is exercise and practical training for people with MS, a condition in which the immune system damages the covering of nerves in the brain and spinal cord. It works on walking, balance, strength, stiffness and tiredness, alongside your neurologist's treatment. MS behaves differently in each person, and differently on different days. Heat, a fever or a poor night can make old symptoms louder for a while. That is why a session is built with pauses, a cool room in mind and a stop before exhaustion, not after it."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for multiple sclerosis?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years in neurological physiotherapy. For someone with MS, Jaipur's most advanced physiotherapy and rehabilitation centre offers robotic-assisted gait training and virtual reality balance tasks, and water sessions may be considered if heat and your doctor allow. The first aim is simple: more of your energy left for your own life."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, sudden trouble swallowing, chest pain, trouble breathing, or choking that stops breathing, coughing or crying. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108.\nGo to a hospital emergency department now for other new weakness or clumsiness in an arm or leg, trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, fever with a stiff neck, a very bad headache, confusion or unusual sleepiness, or a new symptom that may be a relapse, such as blurred or double sight.\nSee a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, or severe pain that started suddenly or is quickly getting worse, fever, burning when passing urine, or old symptoms that are worse than usual.",
+  "signs": [
+    "Your neurologist has diagnosed MS and you want to stay active",
+    "Legs that tire or drag late in the day, already discussed with your doctor",
+    "Balance that has made you hold on to furniture, which your neurologist knows about",
+    "Tight calves or thighs that make steps awkward",
+    "Tiredness that decides what you can do",
+    "A relapse has been treated and your doctor says you can start again"
+  ],
+  "treatments": [
+    "Energy pacing",
+    "Cooling habits",
+    "Balance and walking",
+    "Stretching",
+    "Muscle activation",
+    "Practice at home"
+  ],
+  "recovery": {
+    "question": "How does physiotherapy for multiple sclerosis progress?",
+    "stages": [
+      {
+        "name": "Find your level",
+        "what": "Learning what you can do without paying for it the next day."
+      },
+      {
+        "name": "Build steadily",
+        "what": "Strength, balance and walking added in small steps."
+      },
+      {
+        "name": "Adjust over time",
+        "what": "The routine changes after a relapse, a hot season or a new goal."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Will exercise make my MS worse?",
+      "a": "Exercise at a suitable level is generally considered safe in MS. Feeling warm and tired for a short while can happen. It should settle with rest."
+    },
+    {
+      "q": "Why do I feel weaker in summer?",
+      "a": "Heat can briefly slow signals along damaged nerves. Cooling down often brings you back to your usual level."
+    },
+    {
+      "q": "How do I tell a relapse from a bad day?",
+      "a": "A doctor decides that. For any new symptom, follow the urgent care box on this page."
+    },
+    {
+      "q": "Should I use a stick?",
+      "a": "If it lets you walk further and fall less, it is a help and not a defeat. The right height matters."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us your best time of day, so we can try to suit it."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

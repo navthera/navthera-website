@@ -47,6 +47,10 @@ Motor neuron disease physiotherapy in Jaipur for comfort, safe transfers, positi
 
 Multiple sclerosis physiotherapy in Jaipur for walking, balance and stiffness, with sessions paced around tiredness and summer heat at Navthera.
 
+## Muscular Dystrophy Physiotherapy in Jaipur
+
+Muscular dystrophy physiotherapy in Jaipur: daily stretching, safe activity without overwork and help for parents with posture, stairs and school.
+
 ## Nerve Injury Physiotherapy in Jaipur
 
 Nerve injury physiotherapy in Jaipur for numbness, wrist drop and foot drop: protect the limb, keep joints free and retrain muscles as nerves recover.

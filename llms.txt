@@ -81,6 +81,7 @@
 - [Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur](https://www.navthera.in/conditions/heel-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/heel-pain-physiotherapy-in-jaipur.json
 - [Motor Neuron Disease Physiotherapy in Jaipur](https://www.navthera.in/conditions/motor-neuron-disease-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/motor-neuron-disease-physiotherapy-in-jaipur.json
 - [Multiple Sclerosis Physiotherapy in Jaipur](https://www.navthera.in/conditions/multiple-sclerosis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/multiple-sclerosis-physiotherapy-in-jaipur.json
+- [Muscular Dystrophy Physiotherapy in Jaipur](https://www.navthera.in/conditions/muscular-dystrophy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/muscular-dystrophy-physiotherapy-in-jaipur.json
 - [Nerve Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/nerve-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/nerve-injury-physiotherapy-in-jaipur.json
 - [Neuropathy Physiotherapy in Jaipur](https://www.navthera.in/conditions/neuropathy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neuropathy-physiotherapy-in-jaipur.json
 - [Physiotherapy After Caesarean (C-Section) in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-c-section-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-c-section-in-jaipur.json
@@ -120,6 +121,7 @@
 - [Men's Pelvic Health Physiotherapy in Jaipur](https://www.navthera.in/data/mens-pelvic-health-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/mens-pelvic-health-physiotherapy-in-jaipur
 - [Motor Neuron Disease Physiotherapy in Jaipur](https://www.navthera.in/data/motor-neuron-disease-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/motor-neuron-disease-physiotherapy-in-jaipur
 - [Multiple Sclerosis Physiotherapy in Jaipur](https://www.navthera.in/data/multiple-sclerosis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/multiple-sclerosis-physiotherapy-in-jaipur
+- [Muscular Dystrophy Physiotherapy in Jaipur](https://www.navthera.in/data/muscular-dystrophy-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/muscular-dystrophy-physiotherapy-in-jaipur
 - [Neck Pain Physiotherapy in Jaipur](https://www.navthera.in/data/neck-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/neck-pain-physiotherapy-in-jaipur
 - [Nerve Injury Physiotherapy in Jaipur](https://www.navthera.in/data/nerve-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/nerve-injury-physiotherapy-in-jaipur
 - [Neuropathy Physiotherapy in Jaipur](https://www.navthera.in/data/neuropathy-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/neuropathy-physiotherapy-in-jaipur

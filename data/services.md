@@ -345,6 +345,8 @@ Book Free Assessment Call Us
 
 - Multiple Sclerosis Physiotherapy in Jaipur
 
+- Muscular Dystrophy Physiotherapy in Jaipur
+
 - Nerve Injury Physiotherapy in Jaipur
 
 - Neuropathy Physiotherapy in Jaipur

@@ -59,6 +59,10 @@ Nerve injury physiotherapy in Jaipur for numbness, wrist drop and foot drop: pro
 
 Neuropathy physiotherapy in Jaipur for diabetic and other nerve damage: balance, leg strength, safe walking and a daily foot check at Navthera.
 
+## Transverse Myelitis Physiotherapy in Jaipur
+
+Transverse myelitis physiotherapy in Jaipur: walking, balance, transfers and leg strength, with bladder care planned alongside your doctor.
+
 Geriatric Physiotherapy
 
 ## Falls and Balance Physiotherapy in Jaipur

@@ -351,6 +351,8 @@ Book Free Assessment Call Us
 
 - Neuropathy Physiotherapy in Jaipur
 
+- Transverse Myelitis Physiotherapy in Jaipur
+
 - Physiotherapy After Caesarean (C-Section) in Jaipur
 
 - Physiotherapy After Cast or K-Wire Removal in Jaipur

@@ -84,6 +84,7 @@
 - [Muscular Dystrophy Physiotherapy in Jaipur](https://www.navthera.in/conditions/muscular-dystrophy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/muscular-dystrophy-physiotherapy-in-jaipur.json
 - [Nerve Injury Physiotherapy in Jaipur](https://www.navthera.in/conditions/nerve-injury-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/nerve-injury-physiotherapy-in-jaipur.json
 - [Neuropathy Physiotherapy in Jaipur](https://www.navthera.in/conditions/neuropathy-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/neuropathy-physiotherapy-in-jaipur.json
+- [Transverse Myelitis Physiotherapy in Jaipur](https://www.navthera.in/conditions/transverse-myelitis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/transverse-myelitis-physiotherapy-in-jaipur.json
 - [Physiotherapy After Caesarean (C-Section) in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-c-section-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-c-section-in-jaipur.json
 - [Physiotherapy After Cast or K-Wire Removal in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-cast-removal-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-cast-removal-in-jaipur.json
 - [Physiotherapy After Fracture Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-fracture-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-fracture-surgery-in-jaipur.json
@@ -136,6 +137,7 @@
 - [Spinal Cord Injury Physiotherapy in Jaipur](https://www.navthera.in/data/spinal-cord-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur
 - [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur
 - [Stroke Physiotherapy in Jaipur](https://www.navthera.in/data/stroke-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur
+- [Transverse Myelitis Physiotherapy in Jaipur](https://www.navthera.in/data/transverse-myelitis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/transverse-myelitis-physiotherapy-in-jaipur
 - [Urinary Incontinence Physiotherapy in Jaipur](https://www.navthera.in/data/urinary-incontinence-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur
 - [Wrist and Hand Pain Physiotherapy in Jaipur](https://www.navthera.in/data/wrist-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/wrist-pain-physiotherapy-in-jaipur
 - [Book a Physiotherapy Appointment in Jaipur](https://www.navthera.in/data/contact.md): https://www.navthera.in/contact

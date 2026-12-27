@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/neuropathy-physiotherapy-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Neuropathy physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is neuropathy physiotherapy?",
+    "answer": "Neuropathy physiotherapy is balance, strength and walking training for people with damage to the nerves, most often in the feet and hands. Diabetes is a common cause. The therapy sits beside your doctor's care of sugar and other causes. When feeling fades, a stone in the shoe or a hot floor in June can injure you without a sound. Dim light makes balance harder because your eyes can no longer fill the gap. A look at both soles every evening, footwear indoors and a night light do more than people expect."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for neuropathy?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years of experience with neurological problems. At Jaipur's most advanced physiotherapy and rehabilitation centre, balance can be practised with virtual reality tasks, where you see your own shifts of weight turn into moves on a screen. Skin and footwear belong in the assessment before loading starts, because a sore you cannot feel changes the whole session."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, sudden trouble swallowing, chest pain, trouble breathing, or choking that stops breathing, coughing or crying. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108.\nGo to a hospital emergency department now for other new weakness or clumsiness in an arm or leg, trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, fever with a stiff neck, a very bad headache, confusion or unusual sleepiness, a foot that turns newly cold, pale, blue or black, or redness spreading from a wound.\nSee a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, or severe pain that started suddenly or is quickly getting worse, or any cut, blister, ulcer or swelling on a numb foot.",
+  "signs": [
+    "A doctor has told you that you have neuropathy",
+    "Unsteadiness in the dark or on uneven ground that your doctor knows about",
+    "Numb or burning feet, already examined",
+    "You have started holding walls or avoiding the street",
+    "Weak ankles or trouble rising from a low seat, checked by your doctor",
+    "A fear of falling in the bathroom"
+  ],
+  "treatments": [
+    "Daily foot check",
+    "Balance practice",
+    "Leg strength",
+    "Walking",
+    "Water exercise",
+    "Exercise at home"
+  ],
+  "recovery": {
+    "question": "How does neuropathy physiotherapy progress?",
+    "stages": [
+      {
+        "name": "Make it safe",
+        "what": "Footwear, lighting, foot checks and supported exercise."
+      },
+      {
+        "name": "Steady yourself",
+        "what": "Harder balance tasks and stronger legs."
+      },
+      {
+        "name": "Stay walking",
+        "what": "A routine that fits your day and is reviewed now and then."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can physiotherapy bring the feeling back?",
+      "a": "It is not likely to restore lost nerves. It can improve balance, strength and confidence, and help you avoid injury."
+    },
+    {
+      "q": "Is walking barefoot at home safe?",
+      "a": "No. With reduced feeling, wear soft closed footwear indoors and check inside it before putting it on."
+    },
+    {
+      "q": "Can I soak my feet in hot water?",
+      "a": "Better not. You may not feel a burn. Test water with your elbow and keep it lukewarm."
+    },
+    {
+      "q": "Is exercise safe with diabetes?",
+      "a": "Usually yes, with your doctor's advice on sugar, food and medicine timing. Keep a quick sugar source with you."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Mention diabetes, ulcers and any recent fall."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

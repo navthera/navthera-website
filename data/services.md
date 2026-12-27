@@ -343,6 +343,8 @@ Book Free Assessment Call Us
 
 - Nerve Injury Physiotherapy in Jaipur
 
+- Neuropathy Physiotherapy in Jaipur
+
 - Physiotherapy After Caesarean (C-Section) in Jaipur
 
 - Physiotherapy After Cast or K-Wire Removal in Jaipur

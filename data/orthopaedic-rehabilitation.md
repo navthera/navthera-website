@@ -3,7 +3,7 @@ Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepas
 
 Department
 
-# Orthopaedic Physiotherapy in Jaipur — Back, Knee, Spine & Post-Surgery
+# Orthopaedic Physiotherapy in Jaipur: Back, Knee, Spine & Post-Surgery
 
 Non-surgical pain relief and healing using laser, shockwave, cryotherapy, and robotic decompression systems.
 
@@ -88,6 +88,18 @@ Functional & Lifestyle Issues
 - Workplace or posture-related pain
 
 - Obesity-related joint stress
+
+## What does an orthopaedic physiotherapist in Jaipur do?
+
+An orthopaedic physiotherapist treats musculoskeletal problems, meaning pain and stiffness in bones, joints, muscles and tendons. At Navthera that starts with finding which movement hurts and what you can no longer do, and then building an exercise plan around it.
+
+If you are looking for a spine physiotherapist, read about neck pain physiotherapy, back pain physiotherapy and sciatica physiotherapy. For the arm, see shoulder pain and wrist pain.
+
+## Can physiotherapy help arthritis?
+
+Yes, it can help you move with less trouble, though it does not reverse arthritis. Stronger muscles around a knee or hip share the load, and gentle regular movement eases morning stiffness. We start at a level your joint accepts and add to it slowly, with warm water exercise as an option for some people.
+
+A joint that is suddenly hot, red or swollen, or painful with a fever, needs a doctor the same day before any exercise. See knee pain and arthritis physiotherapy in Jaipur.
 
 What We Offer
 

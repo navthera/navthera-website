@@ -341,6 +341,8 @@ Book Free Assessment Call Us
 
 - Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur
 
+- Motor Neuron Disease Physiotherapy in Jaipur
+
 - Multiple Sclerosis Physiotherapy in Jaipur
 
 - Nerve Injury Physiotherapy in Jaipur

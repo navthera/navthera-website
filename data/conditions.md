@@ -39,6 +39,10 @@ Brain injury physiotherapy in Jaipur after a road accident or fall: balance, wal
 
 Guillain-Barre syndrome physiotherapy in Jaipur after hospital: rebuild sitting, standing and walking slowly, without overtiring weak muscles.
 
+## Motor Neuron Disease Physiotherapy in Jaipur
+
+Motor neuron disease physiotherapy in Jaipur for comfort, safe transfers, positioning and equipment advice, with honest goals for patient and family.
+
 ## Multiple Sclerosis Physiotherapy in Jaipur
 
 Multiple sclerosis physiotherapy in Jaipur for walking, balance and stiffness, with sessions paced around tiredness and summer heat at Navthera.

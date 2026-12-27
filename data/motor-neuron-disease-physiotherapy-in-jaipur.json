@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/motor-neuron-disease-physiotherapy-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Motor neuron disease physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is motor neuron disease physiotherapy?",
+    "answer": "Motor neuron disease physiotherapy is supportive care for MND, also called ALS in its most common form, where the nerves that drive muscles are gradually lost. It helps with movement, comfort, posture, breathing positions and safe handling. It does not slow or reverse the disease. Goals are about today and the next few weeks. Hard exercise to exhaustion is avoided. A cushion under an arm, the right chair height or a walking aid fitted early can spare a great deal of strain. Breathing support, feeding and medicines are decided by your neurologist and doctors."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for motor neuron disease?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has worked in neurological physiotherapy for over ten years. MND calls for plain talk about what therapy can and cannot do. Jaipur's most advanced physiotherapy and rehabilitation centre has a patient lift and speech therapy, and visits can focus on one problem at a time, such as neck support or a safer way to reach the toilet."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, sudden trouble swallowing, chest pain, trouble breathing, including new breathlessness on lying flat, or choking that stops breathing, coughing or crying. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108.\nGo to a hospital emergency department now for other new weakness or clumsiness in an arm or leg, trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, fever with a stiff neck, a very bad headache, confusion or unusual sleepiness, or a painful, swollen or warm calf or arm.\nSee a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, or severe pain that started suddenly or is quickly getting worse, fever or a chesty cough, coughing at meals that has crept up over weeks, or a sore that is forming on the skin.",
+  "signs": [
+    "A neurologist has diagnosed MND",
+    "Walking or standing needs more care than before, and your neurologist has been told",
+    "Shoulders or neck ache because weak muscles no longer hold them",
+    "Joints are stiffening",
+    "The family needs a safe way to help with bed, chair and toilet",
+    "You want advice on aids before they become urgent"
+  ],
+  "treatments": [
+    "Comfort and stretching",
+    "Positioning",
+    "Energy saving",
+    "Equipment advice",
+    "Family handling",
+    "Gentle home routine"
+  ],
+  "recovery": {
+    "question": "How does care change as motor neuron disease progresses?",
+    "stages": [
+      {
+        "name": "Keeping active",
+        "what": "Light exercise, posture and first aids."
+      },
+      {
+        "name": "Adding support",
+        "what": "Aids, transfer help and seating."
+      },
+      {
+        "name": "Comfort first",
+        "what": "Positioning, skin care and family handling."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can exercise slow motor neuron disease?",
+      "a": "No. Gentle exercise may help comfort and flexibility, but it does not slow the disease."
+    },
+    {
+      "q": "Is it possible to do too much?",
+      "a": "Yes. If muscles ache for long or the person is wiped out the next day, do less."
+    },
+    {
+      "q": "What if speech or swallowing changed?",
+      "a": "If the change is new or sudden, follow the urgent care box on this page first. If the treating doctor already knows about it, our speech therapist can see the person."
+    },
+    {
+      "q": "When should we think about a wheelchair?",
+      "a": "Before walking becomes dangerous. Having it early lets the person save energy for things they enjoy."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us if the person can sit, stand and travel."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

@@ -117,6 +117,10 @@ Heel pain and plantar fasciitis physiotherapy in Jaipur for sharp first steps in
 
 Physiotherapy after cast removal in Jaipur, also after K-wire removal: stiff joints, swelling, weak muscles and safe home exercises at Navthera.
 
+## Physiotherapy After Fracture Surgery in Jaipur
+
+Physiotherapy after fracture surgery in Jaipur: joint movement, walking with support and strength, with loading only when your surgeon allows it.
+
 Sports Rehabilitation
 
 ## Sports Injury Physiotherapy in Jaipur

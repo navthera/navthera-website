@@ -78,6 +78,7 @@
 - [Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur](https://www.navthera.in/conditions/heel-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/heel-pain-physiotherapy-in-jaipur.json
 - [Physiotherapy After Caesarean (C-Section) in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-c-section-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-c-section-in-jaipur.json
 - [Physiotherapy After Cast or K-Wire Removal in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-cast-removal-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-cast-removal-in-jaipur.json
+- [Physiotherapy After Fracture Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-fracture-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-fracture-surgery-in-jaipur.json
 - [Physiotherapy After Meniscus Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-meniscus-surgery-in-jaipur.json
 
 ## Page text (Markdown)
@@ -129,6 +130,7 @@
 - [Physiotherapy After ACL Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-acl-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-acl-surgery-in-jaipur
 - [Physiotherapy After C-Section in Jaipur](https://www.navthera.in/data/physiotherapy-after-c-section-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-c-section-in-jaipur
 - [Physiotherapy After Cast or K-Wire Removal in Jaipur](https://www.navthera.in/data/physiotherapy-after-cast-removal-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-cast-removal-in-jaipur
+- [Physiotherapy After Fracture Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-fracture-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-fracture-surgery-in-jaipur
 - [Physiotherapy After Hip Replacement in Jaipur](https://www.navthera.in/data/physiotherapy-after-hip-replacement-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-hip-replacement-in-jaipur
 - [Physiotherapy After Joint Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-joint-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur

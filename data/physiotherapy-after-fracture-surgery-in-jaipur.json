@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/recovery/physiotherapy-after-fracture-surgery-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Physiotherapy after fracture surgery",
+  "department": "https://www.navthera.in/orthopaedic-rehabilitation",
+  "overview": {
+    "question": "What is physiotherapy after fracture surgery?",
+    "answer": "Physiotherapy after fracture surgery is guided exercise for a bone that has been fixed with a plate, screws, a rod or wires. Its aim is to keep joints and muscles working while the bone heals, then to rebuild walking, lifting and daily use. Metal holds the pieces in place, but it does not mean the bone has healed. How much you may put through the limb depends on the break, the fixation and your X-rays, and only your surgeon can change that limit. In between, there is still plenty to do: nearby joints, breathing and circulation, the other leg and arms, and safe ways to reach the bathroom."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after fracture surgery?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, has more than seven years of work in orthopaedic and sports physiotherapy. At Jaipur's most advanced physiotherapy and rehabilitation centre, Rajasthan's first purpose-built aquatherapy pool is there for the stage when your wound and surgeon allow it. Until then, the work is on land: your walking aid, your transfers and the joints that must not stiffen."
+  },
+  "warning_signs": "Call 108 now for chest pain, sudden breathlessness, coughing blood or fainting, a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight.\nGo to a hospital emergency department now for new pain, swelling, warmth or redness in the calf, thigh or arm, a cold, pale or numb hand or foot, new weakness, a fall on the operated limb, or a new change in its shape.\nCall your surgeon the same day for fever, a wound that leaks, opens or grows redder, pain that keeps rising, or new tingling or numbness.",
+  "signs": [
+    "You have had a fracture operation and have been cleared to start therapy",
+    "You are not sure how to use a walker or crutches correctly",
+    "The knee, elbow or ankle near the break has grown stiff",
+    "Muscles have wasted while you were resting",
+    "Getting in and out of bed or the bathroom needs two people",
+    "The bone has healed on X-ray but you still limp or cannot lift"
+  ],
+  "treatments": [
+    "Walking aid training",
+    "Joint movement",
+    "Early muscle work",
+    "Loading and strength",
+    "Water exercise",
+    "Home plan"
+  ],
+  "recovery": {
+    "question": "What are the stages of recovery after fracture surgery?",
+    "stages": [
+      {
+        "name": "While loading is limited",
+        "what": "Circulation, joint movement, safe transfers and care of the other limbs."
+      },
+      {
+        "name": "As weight is allowed",
+        "what": "Gradual loading, balance and a smoother walk or grip."
+      },
+      {
+        "name": "Back to your routine",
+        "what": "Stairs without help, carrying, travel and work."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "When should physiotherapy start after fracture surgery?",
+      "a": "Often within days, for movement and safe walking with an aid. Loading the bone waits for the surgeon's word."
+    },
+    {
+      "q": "What does non weight bearing mean?",
+      "a": "The operated leg or arm must take none of your weight. We practise how to stand, turn and sit without breaking that rule."
+    },
+    {
+      "q": "Will the plate or rod be affected by exercise?",
+      "a": "Exercise chosen within your surgeon's limits is meant to be safe for the fixation. Do not add weights or tests of your own."
+    },
+    {
+      "q": "Can the pool be used early?",
+      "a": "Only when the wound is fully healed and your surgeon agrees."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Share the operation date, the bone, and what your surgeon has said about weight."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

@@ -339,4 +339,6 @@ Book Free Assessment Call Us
 
 - Physiotherapy After Cast or K-Wire Removal in Jaipur
 
+- Physiotherapy After Fracture Surgery in Jaipur
+
 - Physiotherapy After Meniscus Surgery in Jaipur

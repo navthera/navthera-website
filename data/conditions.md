@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/conditions (copied 2026-12-24)
+Source: https://www.navthera.in/conditions (copied 2026-12-27)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 # Conditions We Treat in Jaipur
@@ -128,3 +128,7 @@ Women's Health Physiotherapy
 ## Diastasis Recti Physiotherapy in Jaipur
 
 Diastasis recti physiotherapy in Jaipur for a tummy gap after pregnancy: how it is checked, safe early exercise and when to see a doctor.
+
+## Physiotherapy After Caesarean (C-Section) in Jaipur
+
+Physiotherapy after C-section in Jaipur: scar comfort, getting out of bed, lifting your baby and building tummy strength, once your doctor clears you.

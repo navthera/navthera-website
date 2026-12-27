@@ -77,6 +77,7 @@
 - [Physiotherapy After Spine Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-spine-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-spine-surgery-in-jaipur.json
 - [Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur](https://www.navthera.in/conditions/heel-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/heel-pain-physiotherapy-in-jaipur.json
 - [Physiotherapy After Caesarean (C-Section) in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-c-section-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-c-section-in-jaipur.json
+- [Physiotherapy After Meniscus Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-meniscus-surgery-in-jaipur.json
 
 ## Page text (Markdown)
 
@@ -129,6 +130,7 @@
 - [Physiotherapy After Hip Replacement in Jaipur](https://www.navthera.in/data/physiotherapy-after-hip-replacement-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-hip-replacement-in-jaipur
 - [Physiotherapy After Joint Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-joint-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-joint-surgery-in-jaipur
 - [Physiotherapy After Knee Replacement in Jaipur](https://www.navthera.in/data/physiotherapy-after-knee-replacement-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-knee-replacement-in-jaipur
+- [Physiotherapy After Meniscus Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-meniscus-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur
 - [Physiotherapy After Spine Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-spine-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-spine-surgery-in-jaipur
 - [Physiotherapy & Rehabilitation Services in Jaipur](https://www.navthera.in/data/services.md): https://www.navthera.in/services
 - [Speech Therapist in Jaipur](https://www.navthera.in/data/speech-therapy.md): https://www.navthera.in/speech-therapy

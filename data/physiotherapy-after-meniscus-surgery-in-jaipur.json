@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Physiotherapy after meniscus surgery",
+  "department": "https://www.navthera.in/sports-rehabilitation",
+  "overview": {
+    "question": "What is physiotherapy after meniscus surgery?",
+    "answer": "Physiotherapy after meniscus surgery is a staged plan to get the knee bending, straightening and carrying you again. The plan depends on whether the torn cartilage was stitched, called a repair, or whether the damaged piece was trimmed away, called a partial meniscectomy. After a repair the stitches need time to hold, so weight, deep bending and twisting are usually limited for a while, often with a brace. After trimming, walking tends to return sooner, but the thigh still weakens quickly and a knee pushed too hard can swell. Your operation note says which you had. Bring it to the first visit."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after meniscus surgery?",
+    "answer": "Dr. Keshav Choudhary (PT), Director of Physiotherapy, works in sports physiotherapy, holds a PhD and has over seven years of experience. At Jaipur's most advanced physiotherapy and rehabilitation centre you can move from early muscle work to Rajasthan's first purpose-built aquatherapy pool once your wound allows it. Before running or twisting returns, strength and single leg control are compared with your other side."
+  },
+  "warning_signs": "Call 108 now for chest pain, sudden breathlessness, coughing blood or fainting after surgery, or a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, or sudden loss of balance or sight.\nGo to a hospital emergency department now for new pain, swelling, warmth or redness in the calf or thigh, a cold or numb foot, new weakness in the leg, or a fall or twist after which you cannot stand on it.\nCall your surgeon the same day for fever, a wound that leaks, opens or grows redder, a knee that locks or swells quickly, pain that keeps rising, or new tingling or numbness in the leg.",
+  "signs": [
+    "You have been cleared by your surgeon to begin therapy",
+    "The knee will not yet straighten or bend as far as you were told it should",
+    "Your thigh looks thinner than the other side",
+    "You still limp after the crutches have gone",
+    "Stairs and getting up from a chair feel unsafe",
+    "You want a safe route back to running, cricket or gym work"
+  ],
+  "treatments": [
+    "Swelling control",
+    "Range within limits",
+    "Thigh and hip strength",
+    "Walking retraining",
+    "Pool exercise",
+    "Home plan"
+  ],
+  "recovery": {
+    "question": "What are the stages of recovery after meniscus surgery?",
+    "stages": [
+      {
+        "name": "Protect",
+        "what": "Wound care, straight knee, gentle muscle work and the walking limit you were given."
+      },
+      {
+        "name": "Rebuild",
+        "what": "Fuller bending as allowed, stairs, balance and steady strength."
+      },
+      {
+        "name": "Return",
+        "what": "Running and turning after strength tests. A repair takes longer than a trim."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between meniscus repair and removal for rehab?",
+      "a": "A repair is stitched and must be protected while it heals, so it moves slower. After a partial removal there are fewer limits and walking usually returns sooner."
+    },
+    {
+      "q": "When can I sit cross-legged or use an Indian toilet?",
+      "a": "Deep bending presses hard on the meniscus. Wait for your surgeon's clearance, which is usually later after a repair."
+    },
+    {
+      "q": "Is clicking after surgery normal?",
+      "a": "Painless clicks are common while the knee is weak and swollen. If the knee hurts, locks or swells with it, follow the urgent care box on this page."
+    },
+    {
+      "q": "How soon can I play again?",
+      "a": "It depends on the operation and your strength. Trimming may allow it in weeks, a repair often takes several months."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us the date of surgery and whether it was a repair."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

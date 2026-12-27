@@ -158,3 +158,7 @@ Cardio-Respiratory Rehabilitation
 ## COPD Physiotherapy in Jaipur
 
 COPD physiotherapy in Jaipur: breathing control, clearing phlegm, pacing and walking stamina, with winter air planning, alongside your doctor's care.
+
+## Physiotherapy After Heart Bypass Surgery in Jaipur
+
+Physiotherapy after heart bypass surgery in Jaipur: chest wound care, safe arm movement, a walking plan and warning signs, with your surgeon's advice.

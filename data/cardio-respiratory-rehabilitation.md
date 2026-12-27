@@ -87,7 +87,7 @@ Walking, climbing stairs, household tasks - the goal is restoring the stamina ne
 
 ## Conditions we treat in this department
 
-COPD Physiotherapy in Jaipur
+COPD Physiotherapy in JaipurPhysiotherapy After Heart Bypass Surgery in Jaipur
 
 ## Related guides and departments
 

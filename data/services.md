@@ -345,4 +345,6 @@ Book Free Assessment Call Us
 
 - Physiotherapy After Fracture Surgery in Jaipur
 
+- Physiotherapy After Heart Bypass Surgery in Jaipur
+
 - Physiotherapy After Meniscus Surgery in Jaipur

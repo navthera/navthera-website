@@ -31,6 +31,10 @@ Cerebral palsy physiotherapy in Jaipur for children: play-based practice for sit
 
 Parkinson's disease physiotherapy in Jaipur for small steps, freezing at doorways, stiffness and falls, with cues the whole family can use at home.
 
+## Brain Injury Physiotherapy in Jaipur
+
+Brain injury physiotherapy in Jaipur after a road accident or fall: balance, walking, attention and tiredness, with training for the family at Navthera.
+
 Geriatric Physiotherapy
 
 ## Falls and Balance Physiotherapy in Jaipur

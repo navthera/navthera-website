@@ -109,6 +109,10 @@ Physiotherapy after hip replacement in Jaipur: walking, stairs and safe sitting,
 
 Physiotherapy after spine surgery in Jaipur: walking, sitting time and lifting, built up within your surgeon's limits, and signs you must not ignore.
 
+## Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur
+
+Heel pain and plantar fasciitis physiotherapy in Jaipur for sharp first steps in the morning, long standing jobs and footwear advice at Navthera.
+
 Sports Rehabilitation
 
 ## Sports Injury Physiotherapy in Jaipur

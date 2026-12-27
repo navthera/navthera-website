@@ -35,6 +35,10 @@ Parkinson's disease physiotherapy in Jaipur for small steps, freezing at doorway
 
 Brain injury physiotherapy in Jaipur after a road accident or fall: balance, walking, attention and tiredness, with training for the family at Navthera.
 
+## Guillain-Barre Syndrome Physiotherapy in Jaipur
+
+Guillain-Barre syndrome physiotherapy in Jaipur after hospital: rebuild sitting, standing and walking slowly, without overtiring weak muscles.
+
 ## Multiple Sclerosis Physiotherapy in Jaipur
 
 Multiple sclerosis physiotherapy in Jaipur for walking, balance and stiffness, with sessions paced around tiredness and summer heat at Navthera.

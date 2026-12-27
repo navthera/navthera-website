@@ -337,6 +337,8 @@ Book Free Assessment Call Us
 
 - COPD Physiotherapy in Jaipur
 
+- Guillain-Barre Syndrome Physiotherapy in Jaipur
+
 - Heel Pain and Plantar Fasciitis Physiotherapy in Jaipur
 
 - Multiple Sclerosis Physiotherapy in Jaipur

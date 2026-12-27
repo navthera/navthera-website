@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/guillain-barre-syndrome-physiotherapy-in-jaipur",
+  "checked": "2026-12-27",
+  "name": "Guillain-Barre syndrome physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is Guillain-Barre syndrome physiotherapy?",
+    "answer": "Guillain-Barre syndrome physiotherapy is graded rehabilitation after GBS, an illness in which the immune system attacks the nerves and weakness can spread quickly. The acute illness is treated in hospital. Therapy helps you regain movement once your doctors say you are stable. Recovery often runs over months. Muscles whose nerves are still healing tire early, and pushing through can leave you weaker the next day. Pain, tingling and heavy fatigue are common along the way. We count what you can repeat comfortably and add to it in small amounts."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera after Guillain-Barre syndrome?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years in neurological physiotherapy. Recovering from GBS needs support that can be turned down little by little, and Jaipur's most advanced physiotherapy and rehabilitation centre has a robotic-assisted gait trainer, an active passive trainer, a patient lift and Rajasthan's first purpose-built aquatherapy pool for that. Which of these you use depends on your assessment that week."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, sudden trouble swallowing, chest pain, trouble breathing, a weak cough, weakness that is spreading or coming back, or choking that stops breathing, coughing or crying. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108.\nGo to a hospital emergency department now for other new weakness or clumsiness in an arm or leg, trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, fever with a stiff neck, a very bad headache, confusion or unusual sleepiness.\nSee a doctor the same day for new tingling or numbness that came on slowly in one arm or leg, or severe pain that started suddenly or is quickly getting worse, or a painful, red or broken patch of skin from lying or sitting.",
+  "signs": [
+    "Your neurologist says you are stable and can begin rehabilitation",
+    "Sitting or standing is still hard since the illness, as your doctor knows",
+    "You walk with support and want to walk with less",
+    "Hands remain clumsy for buttons, spoon or phone",
+    "You are exhausted by ordinary tasks",
+    "Stiff joints after weeks in bed"
+  ],
+  "treatments": [
+    "Positioning and joint care",
+    "Gradual strengthening",
+    "Upright practice",
+    "Walking",
+    "Water work",
+    "Daily routine"
+  ],
+  "recovery": {
+    "question": "What are the stages of recovery from Guillain-Barre syndrome?",
+    "stages": [
+      {
+        "name": "Gentle start",
+        "what": "Joint care, breathing and short spells upright."
+      },
+      {
+        "name": "Rebuilding",
+        "what": "Transfers, standing and first walking."
+      },
+      {
+        "name": "Wider life",
+        "what": "Stairs, hand skills, stamina and a measured return to work."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long does recovery from GBS take?",
+      "a": "It differs widely. Many people improve over several months, and some have tiredness or weakness for longer."
+    },
+    {
+      "q": "Why am I worse the day after exercise?",
+      "a": "It can mean the last session was too much. Rest, then do a smaller amount and tell us. For new or spreading weakness, follow the urgent care box on this page."
+    },
+    {
+      "q": "Should I push to walk without the walker?",
+      "a": "Not until your pattern is safe and you can manage without tiring. A fall costs more than a few extra weeks of support."
+    },
+    {
+      "q": "Is numbness normal during recovery?",
+      "a": "Some altered feeling can linger. If it is new or increasing, follow the urgent care box on this page."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Keep the hospital discharge summary ready."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

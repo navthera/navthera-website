@@ -71,6 +71,10 @@ Transverse myelitis physiotherapy in Jaipur: walking, balance, transfers and leg
 
 Developmental delay physiotherapy in Jaipur for late sitting, crawling or walking: when to ask a doctor and how to build skills through play.
 
+## Dyspraxia Physiotherapy in Jaipur
+
+Dyspraxia physiotherapy in Jaipur for children who struggle with buttons, handwriting and games: coordination practice broken into small steps.
+
 Geriatric Physiotherapy
 
 ## Falls and Balance Physiotherapy in Jaipur

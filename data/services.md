@@ -367,6 +367,8 @@ Book Free Assessment Call Us
 
 - Developmental Delay Physiotherapy in Jaipur
 
+- Dyspraxia Physiotherapy in Jaipur
+
 - Postnatal Weakness Physiotherapy in Jaipur
 
 - Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur

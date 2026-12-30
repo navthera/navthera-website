@@ -149,7 +149,7 @@ See a doctor the same day for fever, or stitches or a scar that are red, open or
 
 ## Conditions we treat in this department
 
-Diastasis Recti Physiotherapy in JaipurPhysiotherapy After Caesarean (C-Section) in JaipurPregnancy Back and Pelvic Pain Physiotherapy in Jaipur
+Diastasis Recti Physiotherapy in JaipurPhysiotherapy After Caesarean (C-Section) in JaipurPostnatal Weakness Physiotherapy in JaipurPregnancy Back and Pelvic Pain Physiotherapy in Jaipur
 
 ## Related guides and departments
 

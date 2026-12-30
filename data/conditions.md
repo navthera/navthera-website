@@ -185,6 +185,10 @@ Diastasis recti physiotherapy in Jaipur for a tummy gap after pregnancy: how it 
 
 Physiotherapy after C-section in Jaipur: scar comfort, getting out of bed, lifting your baby and building tummy strength, once your doctor clears you.
 
+## Postnatal Weakness Physiotherapy in Jaipur
+
+Postnatal weakness physiotherapy in Jaipur: tummy, back and pelvic floor strength and stamina after delivery, once your doctor clears you.
+
 ## Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur
 
 Pregnancy back and pelvic pain physiotherapy in Jaipur: easier ways to turn in bed, sit and climb stairs, once your gynaecologist agrees.

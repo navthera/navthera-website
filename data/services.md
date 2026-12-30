@@ -371,6 +371,8 @@ Book Free Assessment Call Us
 
 - Dyspraxia Physiotherapy in Jaipur
 
+- Hip Pain Physiotherapy in Jaipur
+
 - Postnatal Weakness Physiotherapy in Jaipur
 
 - Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur

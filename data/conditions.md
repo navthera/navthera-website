@@ -173,6 +173,10 @@ Ankylosing spondylitis physiotherapy in Jaipur for morning stiffness, upright po
 
 Hip pain physiotherapy in Jaipur for limping, pain lying on your side and trouble sitting on the floor: find the source and build hip strength.
 
+## Rheumatoid Arthritis Physiotherapy in Jaipur
+
+Rheumatoid arthritis physiotherapy in Jaipur for stiff hands and sore joints: gentle exercise for flare days and good days, with joint protection.
+
 ## Spondylosis Physiotherapy in Jaipur
 
 Spondylosis physiotherapy in Jaipur for a stiff, aching neck or lower back: what the word on your X-ray means and exercise to stay mobile.

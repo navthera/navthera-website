@@ -67,6 +67,10 @@ Neuropathy physiotherapy in Jaipur for diabetic and other nerve damage: balance,
 
 Transverse myelitis physiotherapy in Jaipur: walking, balance, transfers and leg strength, with bladder care planned alongside your doctor.
 
+## Developmental Delay Physiotherapy in Jaipur
+
+Developmental delay physiotherapy in Jaipur for late sitting, crawling or walking: when to ask a doctor and how to build skills through play.
+
 Geriatric Physiotherapy
 
 ## Falls and Balance Physiotherapy in Jaipur

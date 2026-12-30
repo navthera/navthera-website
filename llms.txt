@@ -91,6 +91,7 @@
 - [Physiotherapy After Fracture Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-fracture-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-fracture-surgery-in-jaipur.json
 - [Physiotherapy After Heart Bypass Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-heart-bypass-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-heart-bypass-in-jaipur.json
 - [Physiotherapy After Meniscus Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-meniscus-surgery-in-jaipur.json
+- [Developmental Delay Physiotherapy in Jaipur](https://www.navthera.in/conditions/developmental-delay-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/developmental-delay-physiotherapy-in-jaipur.json
 - [Postnatal Weakness Physiotherapy in Jaipur](https://www.navthera.in/conditions/postnatal-weakness-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/postnatal-weakness-physiotherapy-in-jaipur.json
 - [Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/pregnancy-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pregnancy-pain-physiotherapy-in-jaipur.json
 - [Vertigo and BPPV Physiotherapy in Jaipur](https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/vertigo-physiotherapy-in-jaipur.json
@@ -117,6 +118,7 @@
 - [Brain Injury Physiotherapy in Jaipur](https://www.navthera.in/data/brain-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/brain-injury-physiotherapy-in-jaipur
 - [Cerebral Palsy Physiotherapy in Jaipur](https://www.navthera.in/data/cerebral-palsy-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/cerebral-palsy-physiotherapy-in-jaipur
 - [COPD Physiotherapy in Jaipur](https://www.navthera.in/data/copd-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/copd-physiotherapy-in-jaipur
+- [Developmental Delay Physiotherapy in Jaipur](https://www.navthera.in/data/developmental-delay-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/developmental-delay-physiotherapy-in-jaipur
 - [Diastasis Recti Physiotherapy in Jaipur](https://www.navthera.in/data/diastasis-recti-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/diastasis-recti-physiotherapy-in-jaipur
 - [Falls and Balance Physiotherapy in Jaipur](https://www.navthera.in/data/falls-and-balance-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/falls-and-balance-physiotherapy-in-jaipur
 - [Frozen Shoulder Physiotherapy in Jaipur](https://www.navthera.in/data/frozen-shoulder-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/frozen-shoulder-physiotherapy-in-jaipur

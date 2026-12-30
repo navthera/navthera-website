@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/developmental-delay-physiotherapy-in-jaipur",
+  "checked": "2026-12-30",
+  "name": "Developmental delay physiotherapy",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is developmental delay physiotherapy?",
+    "answer": "Developmental delay physiotherapy is play-based help for a child who is slower than expected to hold the head, roll, sit, crawl, stand or walk. It works on the next step the child is ready for, alongside the children's doctor who looks for the cause. Children grow at different speeds, so one late milestone does not always mean trouble. It is still worth asking early. As a rough guide, talk to the doctor if a baby has no head control by about four months, does not sit by about nine months or does not walk by about eighteen months. Babies born early are usually judged from their due date."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for developmental delay?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years in neurological physiotherapy, and developmental delay is one of the children's concerns her department lists. Jaipur's most advanced physiotherapy and rehabilitation centre also offers speech therapy, so a child who is late in both moving and talking can be looked at under one roof. Bring a favourite toy: a child moves best towards something loved."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, a sudden severe headache, chest pain or trouble breathing, or choking that stops breathing, coughing or crying, blue lips, a fit, or a child who cannot be woken. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108.\nGo to a hospital emergency department now for new weakness or clumsiness in an arm or leg, new trouble walking, new pain, tingling, numbness or weakness in both legs, a cold or numb foot, new loss of bladder or bowel control, numbness around the groin, a skill that is suddenly lost, fever with a stiff neck, a very bad headache, confusion, unusual sleepiness, dislike of bright light or a rash that does not fade.\nSee a doctor the same day for severe pain that started suddenly or is quickly getting worse, new tingling or numbness that came on slowly in one arm or leg, a skill that has slowly slipped away, a hot, red, swollen joint, pain that keeps your child from playing, or fever with joint or back pain.",
+  "signs": [
+    "Sitting, crawling or walking is late, and you have raised it with your child's doctor",
+    "The body feels very floppy or very stiff, already examined by the doctor",
+    "One hand or side is used much less than the other, which the doctor knows about",
+    "Frequent falls after walking has started, checked by the doctor",
+    "A doctor or school has suggested physiotherapy",
+    "You want to know which games help at home"
+  ],
+  "treatments": [
+    "Floor play",
+    "Sitting and standing",
+    "First steps",
+    "Handling at home",
+    "Speech and feeding",
+    "Play at home"
+  ],
+  "recovery": {
+    "question": "How does therapy for developmental delay progress?",
+    "stages": [
+      {
+        "name": "Find the starting point",
+        "what": "What your child can do now and the next small step."
+      },
+      {
+        "name": "Practise through play",
+        "what": "Short, happy repetitions most days."
+      },
+      {
+        "name": "Widen the world",
+        "what": "Stairs, outdoor play and joining other children."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we just wait and watch?",
+      "a": "Waiting can be fine for a small gap, but let a doctor make that call. An early look does no harm."
+    },
+    {
+      "q": "My child cries during exercises. What then?",
+      "a": "Stop, comfort and try again as a game. Learning goes better when the child feels safe."
+    },
+    {
+      "q": "Will a baby walker help with walking?",
+      "a": "Most children's doctors advise against baby walkers, because of falls and because they can encourage poor stepping."
+    },
+    {
+      "q": "What if my child stops using words or skills?",
+      "a": "Do not wait for a session. Follow the urgent care box on this page."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Share your child's age and what worries you most."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

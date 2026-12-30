@@ -165,6 +165,10 @@ Physiotherapy after cast removal in Jaipur, also after K-wire removal: stiff joi
 
 Physiotherapy after fracture surgery in Jaipur: joint movement, walking with support and strength, with loading only when your surgeon allows it.
 
+## Ankylosing Spondylitis Physiotherapy in Jaipur
+
+Ankylosing spondylitis physiotherapy in Jaipur for morning stiffness, upright posture, chest expansion and safe exercise with your rheumatologist.
+
 ## Spondylosis Physiotherapy in Jaipur
 
 Spondylosis physiotherapy in Jaipur for a stiff, aching neck or lower back: what the word on your X-ray means and exercise to stay mobile.

@@ -169,6 +169,10 @@ Physiotherapy after fracture surgery in Jaipur: joint movement, walking with sup
 
 Ankylosing spondylitis physiotherapy in Jaipur for morning stiffness, upright posture, chest expansion and safe exercise with your rheumatologist.
 
+## Avascular Necrosis Physiotherapy in Jaipur
+
+Avascular necrosis physiotherapy in Jaipur to protect the hip, keep muscles strong and prepare for or recover from surgery your surgeon advises.
+
 ## Hip Pain Physiotherapy in Jaipur
 
 Hip pain physiotherapy in Jaipur for limping, pain lying on your side and trouble sitting on the floor: find the source and build hip strength.

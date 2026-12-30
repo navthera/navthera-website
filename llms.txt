@@ -92,6 +92,7 @@
 - [Physiotherapy After Heart Bypass Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-heart-bypass-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-heart-bypass-in-jaipur.json
 - [Physiotherapy After Meniscus Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-meniscus-surgery-in-jaipur.json
 - [Ankylosing Spondylitis Physiotherapy in Jaipur](https://www.navthera.in/conditions/ankylosing-spondylitis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/ankylosing-spondylitis-physiotherapy-in-jaipur.json
+- [Avascular Necrosis Physiotherapy in Jaipur](https://www.navthera.in/conditions/avascular-necrosis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/avascular-necrosis-physiotherapy-in-jaipur.json
 - [Developmental Delay Physiotherapy in Jaipur](https://www.navthera.in/conditions/developmental-delay-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/developmental-delay-physiotherapy-in-jaipur.json
 - [Dyspraxia Physiotherapy in Jaipur](https://www.navthera.in/conditions/dyspraxia-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/dyspraxia-physiotherapy-in-jaipur.json
 - [Hip Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/hip-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/hip-pain-physiotherapy-in-jaipur.json
@@ -119,6 +120,7 @@
 - [Conditions We Treat in Jaipur](https://www.navthera.in/data/conditions.md): https://www.navthera.in/conditions
 - [Ankylosing Spondylitis Physiotherapy in Jaipur](https://www.navthera.in/data/ankylosing-spondylitis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/ankylosing-spondylitis-physiotherapy-in-jaipur
 - [Ataxia Physiotherapy in Jaipur](https://www.navthera.in/data/ataxia-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/ataxia-physiotherapy-in-jaipur
+- [Avascular Necrosis Physiotherapy in Jaipur](https://www.navthera.in/data/avascular-necrosis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/avascular-necrosis-physiotherapy-in-jaipur
 - [Back Pain Physiotherapy in Jaipur](https://www.navthera.in/data/back-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/back-pain-physiotherapy-in-jaipur
 - [Bell's Palsy Physiotherapy in Jaipur](https://www.navthera.in/data/bells-palsy-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/bells-palsy-physiotherapy-in-jaipur
 - [Brain Injury Physiotherapy in Jaipur](https://www.navthera.in/data/brain-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/brain-injury-physiotherapy-in-jaipur

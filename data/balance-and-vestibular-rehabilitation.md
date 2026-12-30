@@ -75,6 +75,10 @@ For elderly and neurological patients, fall prevention is life-changing. Balance
 
 Aquatherapy at our Jaipur facility allows earlier balance training - discover aquatherapy benefits for vestibular patients building capability before land-based exercise
 
+## Conditions we treat in this department
+
+Vertigo and BPPV Physiotherapy in Jaipur
+
 ## Related guides and departments
 
 Guides written by our team, and other Navthera departments that often work alongside this one.

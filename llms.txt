@@ -93,6 +93,7 @@
 - [Physiotherapy After Meniscus Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-meniscus-surgery-in-jaipur.json
 - [Postnatal Weakness Physiotherapy in Jaipur](https://www.navthera.in/conditions/postnatal-weakness-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/postnatal-weakness-physiotherapy-in-jaipur.json
 - [Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/pregnancy-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pregnancy-pain-physiotherapy-in-jaipur.json
+- [Vertigo and BPPV Physiotherapy in Jaipur](https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/vertigo-physiotherapy-in-jaipur.json
 
 ## Page text (Markdown)
 
@@ -145,6 +146,7 @@
 - [Stroke Physiotherapy in Jaipur](https://www.navthera.in/data/stroke-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur
 - [Transverse Myelitis Physiotherapy in Jaipur](https://www.navthera.in/data/transverse-myelitis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/transverse-myelitis-physiotherapy-in-jaipur
 - [Urinary Incontinence Physiotherapy in Jaipur](https://www.navthera.in/data/urinary-incontinence-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/urinary-incontinence-physiotherapy-in-jaipur
+- [Vertigo and BPPV Physiotherapy in Jaipur](https://www.navthera.in/data/vertigo-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur
 - [Wrist and Hand Pain Physiotherapy in Jaipur](https://www.navthera.in/data/wrist-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/wrist-pain-physiotherapy-in-jaipur
 - [Book a Physiotherapy Appointment in Jaipur](https://www.navthera.in/data/contact.md): https://www.navthera.in/contact
 - [Geriatric Physiotherapy in Jaipur](https://www.navthera.in/data/geriatric-physiotherapy.md): https://www.navthera.in/geriatric-physiotherapy

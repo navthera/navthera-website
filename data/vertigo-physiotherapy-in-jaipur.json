@@ -1,0 +1,76 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur",
+  "checked": "2026-12-30",
+  "name": "Vertigo and BPPV physiotherapy",
+  "department": "https://www.navthera.in/balance-and-vestibular-rehabilitation",
+  "overview": {
+    "question": "What are vertigo and BPPV?",
+    "answer": "Vertigo is the false feeling that you or the room is moving. BPPV, short for benign paroxysmal positional vertigo, is a common cause: tiny crystals in the inner ear move into the wrong place and set off brief spinning when the head changes position. A repositioning manoeuvre guides those crystals back, and it is chosen after a positional test shows which ear and canal are involved. Not all dizziness is BPPV. Blood pressure, sugar, ear disease, medicines and stroke can all cause it, so a new or unusual spell needs a doctor first."
+  },
+  "why_navthera": {
+    "question": "Why choose Navthera for vertigo and BPPV?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years in neurological physiotherapy. Jaipur's most advanced physiotherapy and rehabilitation centre treats positional vertigo with repositioning manoeuvres and offers virtual reality for balance work. If your story does not sound like an inner ear problem, the right next step is a doctor, not more exercises."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, a sudden severe headache, chest pain or trouble breathing, or choking that stops breathing, coughing or crying, or sudden dizziness with double vision, trouble speaking or swallowing, or being unable to stand or walk. After a serious fall or road accident with neck or back pain, keep still, don't let anyone move you and call 108. Call 108 too if you fall and cannot stand, or the leg suddenly looks shorter or turned: keep still and do not let anyone move you.\nGo to a hospital emergency department now for other new weakness or clumsiness in arms or legs, trouble walking, new pain, tingling, numbness or weakness in both legs, a cold or numb foot, loss of bladder or bowel control, numbness around the groin, fever with a stiff neck, a very bad headache, confusion, unusual sleepiness, dislike of bright light or a rash that does not fade, or dizziness that is new and does not stop.\nSee a doctor the same day for severe pain that started suddenly or is quickly getting worse, new tingling or numbness that came on slowly in one arm or leg, a hot, red, swollen joint, or fever with joint or back pain, new hearing loss, ringing or ear discharge, or a first attack of spinning.",
+  "signs": [
+    "A doctor has looked at your dizziness and ruled out urgent causes",
+    "Brief spinning when rolling over or looking up, after medical review",
+    "Unsteadiness that stayed after a vertigo attack, as your doctor knows",
+    "You avoid turning your head",
+    "Dizziness in busy places, already assessed",
+    "Your ENT doctor or physician has referred you"
+  ],
+  "treatments": [
+    "Repositioning manoeuvre",
+    "Gaze exercises",
+    "Habituation",
+    "Balance training",
+    "Virtual reality",
+    "Home routine"
+  ],
+  "recovery": {
+    "question": "What are the stages of care for vertigo and BPPV?",
+    "stages": [
+      {
+        "name": "Find the cause",
+        "what": "History, tests and referral if needed."
+      },
+      {
+        "name": "Treat",
+        "what": "Manoeuvres or graded exercise."
+      },
+      {
+        "name": "Regain confidence",
+        "what": "Normal head movement, walking and travel."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How many sessions does BPPV need?",
+      "a": "Many people improve within a few sessions. Some need more, and it can come back."
+    },
+    {
+      "q": "Can I do the manoeuvre myself from a video?",
+      "a": "Better not before testing. The wrong side or canal will not help, and neck problems need care."
+    },
+    {
+      "q": "Should I stop driving or riding?",
+      "a": "Do not drive or ride a two-wheeler while you get spells of spinning. Ask your doctor when it is safe."
+    },
+    {
+      "q": "Is it my neck or blood pressure?",
+      "a": "It can be either or neither. That is why the history and tests come first."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Ask someone to come with you if a test may set off spinning."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

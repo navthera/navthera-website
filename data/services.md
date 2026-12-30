@@ -368,3 +368,5 @@ Book Free Assessment Call Us
 - Postnatal Weakness Physiotherapy in Jaipur
 
 - Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur
+
+- Vertigo and BPPV Physiotherapy in Jaipur

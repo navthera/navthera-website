@@ -202,3 +202,9 @@ COPD physiotherapy in Jaipur: breathing control, clearing phlegm, pacing and wal
 ## Physiotherapy After Heart Bypass Surgery in Jaipur
 
 Physiotherapy after heart bypass surgery in Jaipur: chest wound care, safe arm movement, a walking plan and warning signs, with your surgeon's advice.
+
+Balance and Vestibular Rehabilitation
+
+## Vertigo and BPPV Physiotherapy in Jaipur
+
+Vertigo and BPPV physiotherapy in Jaipur: testing for the cause of spinning, repositioning manoeuvres and balance training at Navthera.

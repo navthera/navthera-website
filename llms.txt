@@ -91,6 +91,7 @@
 - [Physiotherapy After Fracture Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-fracture-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-fracture-surgery-in-jaipur.json
 - [Physiotherapy After Heart Bypass Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-heart-bypass-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-heart-bypass-in-jaipur.json
 - [Physiotherapy After Meniscus Surgery in Jaipur](https://www.navthera.in/recovery/physiotherapy-after-meniscus-surgery-in-jaipur) · data: https://www.navthera.in/data/physiotherapy-after-meniscus-surgery-in-jaipur.json
+- [Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/pregnancy-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pregnancy-pain-physiotherapy-in-jaipur.json
 
 ## Page text (Markdown)
 
@@ -133,6 +134,7 @@
 - [Pelvic Organ Prolapse Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-organ-prolapse-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-organ-prolapse-physiotherapy-in-jaipur
 - [Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pelvic-pain-physiotherapy-in-jaipur
 - [Posture Physiotherapy in Jaipur](https://www.navthera.in/data/posture-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/posture-physiotherapy-in-jaipur
+- [Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/data/pregnancy-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/pregnancy-pain-physiotherapy-in-jaipur
 - [Sciatica Physiotherapy in Jaipur](https://www.navthera.in/data/sciatica-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sciatica-physiotherapy-in-jaipur
 - [Shoulder Pain Physiotherapy in Jaipur](https://www.navthera.in/data/shoulder-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/shoulder-pain-physiotherapy-in-jaipur
 - [Slip Disc Physiotherapy in Jaipur](https://www.navthera.in/data/slip-disc-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/slip-disc-physiotherapy-in-jaipur

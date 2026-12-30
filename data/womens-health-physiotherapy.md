@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/womens-health-physiotherapy (copied 2026-12-27)
+Source: https://www.navthera.in/womens-health-physiotherapy (copied 2026-12-30)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 Department
@@ -149,7 +149,7 @@ See a doctor the same day for fever, or stitches or a scar that are red, open or
 
 ## Conditions we treat in this department
 
-Diastasis Recti Physiotherapy in JaipurPhysiotherapy After Caesarean (C-Section) in Jaipur
+Diastasis Recti Physiotherapy in JaipurPhysiotherapy After Caesarean (C-Section) in JaipurPregnancy Back and Pelvic Pain Physiotherapy in Jaipur
 
 ## Related guides and departments
 

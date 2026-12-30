@@ -1,4 +1,4 @@
-Source: https://www.navthera.in/services (copied 2026-12-27)
+Source: https://www.navthera.in/services (copied 2026-12-30)
 Navthera Advanced Physio and Rehab Centre, 68 Shri Gopal Nagar, Gopalpura Byepass, Jaipur 302019, +91 97845 32400
 
 # Our 10 Rehabilitation Departments in Jaipur
@@ -364,3 +364,5 @@ Book Free Assessment Call Us
 - Physiotherapy After Heart Bypass Surgery in Jaipur
 
 - Physiotherapy After Meniscus Surgery in Jaipur
+
+- Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur

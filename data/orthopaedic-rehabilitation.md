@@ -157,7 +157,7 @@ Time in a cast or sling leaves a joint stiff and the muscle around it wasted, an
 
 ## Conditions we treat in this department
 
-Physiotherapy After Joint Surgery in JaipurKnee Pain and Arthritis Physiotherapy in JaipurBack Pain Physiotherapy in JaipurPosture Problems Physiotherapy in JaipurSciatica Physiotherapy in JaipurShoulder Pain Physiotherapy in JaipurWrist and Hand Pain Physiotherapy in JaipurPhysiotherapy After Knee Replacement in JaipurFrozen Shoulder Physiotherapy in JaipurNeck Pain and Cervical Physiotherapy in JaipurSlip Disc Physiotherapy in JaipurPhysiotherapy After Hip Replacement in JaipurPhysiotherapy After Spine Surgery in JaipurHeel Pain and Plantar Fasciitis Physiotherapy in JaipurPhysiotherapy After Cast or K-Wire Removal in JaipurPhysiotherapy After Fracture Surgery in Jaipur
+Physiotherapy After Joint Surgery in JaipurKnee Pain and Arthritis Physiotherapy in JaipurBack Pain Physiotherapy in JaipurPosture Problems Physiotherapy in JaipurSciatica Physiotherapy in JaipurShoulder Pain Physiotherapy in JaipurWrist and Hand Pain Physiotherapy in JaipurPhysiotherapy After Knee Replacement in JaipurFrozen Shoulder Physiotherapy in JaipurNeck Pain and Cervical Physiotherapy in JaipurSlip Disc Physiotherapy in JaipurPhysiotherapy After Hip Replacement in JaipurPhysiotherapy After Spine Surgery in JaipurHeel Pain and Plantar Fasciitis Physiotherapy in JaipurPhysiotherapy After Cast or K-Wire Removal in JaipurPhysiotherapy After Fracture Surgery in JaipurSpondylosis Physiotherapy in Jaipur
 
 ## Related guides and departments
 

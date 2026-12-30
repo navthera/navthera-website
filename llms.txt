@@ -95,6 +95,7 @@
 - [Dyspraxia Physiotherapy in Jaipur](https://www.navthera.in/conditions/dyspraxia-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/dyspraxia-physiotherapy-in-jaipur.json
 - [Postnatal Weakness Physiotherapy in Jaipur](https://www.navthera.in/conditions/postnatal-weakness-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/postnatal-weakness-physiotherapy-in-jaipur.json
 - [Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur](https://www.navthera.in/conditions/pregnancy-pain-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/pregnancy-pain-physiotherapy-in-jaipur.json
+- [Spondylosis Physiotherapy in Jaipur](https://www.navthera.in/conditions/spondylosis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/spondylosis-physiotherapy-in-jaipur.json
 - [Vertigo and BPPV Physiotherapy in Jaipur](https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/vertigo-physiotherapy-in-jaipur.json
 
 ## Page text (Markdown)
@@ -146,6 +147,7 @@
 - [Shoulder Pain Physiotherapy in Jaipur](https://www.navthera.in/data/shoulder-pain-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/shoulder-pain-physiotherapy-in-jaipur
 - [Slip Disc Physiotherapy in Jaipur](https://www.navthera.in/data/slip-disc-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/slip-disc-physiotherapy-in-jaipur
 - [Spinal Cord Injury Physiotherapy in Jaipur](https://www.navthera.in/data/spinal-cord-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/spinal-cord-injury-physiotherapy-in-jaipur
+- [Spondylosis Physiotherapy in Jaipur](https://www.navthera.in/data/spondylosis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/spondylosis-physiotherapy-in-jaipur
 - [Sports Injury Physiotherapy in Jaipur](https://www.navthera.in/data/sports-injury-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/sports-injury-physiotherapy-in-jaipur
 - [Stroke Physiotherapy in Jaipur](https://www.navthera.in/data/stroke-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/stroke-physiotherapy-in-jaipur
 - [Transverse Myelitis Physiotherapy in Jaipur](https://www.navthera.in/data/transverse-myelitis-physiotherapy-in-jaipur.md): https://www.navthera.in/conditions/transverse-myelitis-physiotherapy-in-jaipur

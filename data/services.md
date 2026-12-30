@@ -373,4 +373,6 @@ Book Free Assessment Call Us
 
 - Pregnancy Back and Pelvic Pain Physiotherapy in Jaipur
 
+- Spondylosis Physiotherapy in Jaipur
+
 - Vertigo and BPPV Physiotherapy in Jaipur

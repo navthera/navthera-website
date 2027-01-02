@@ -388,3 +388,5 @@ Book Free Assessment Call Us
 ## Treatments, physiotherapists and areas
 
 - Physiotherapy Clinic near Durgapura, Jaipur
+
+- Physiotherapy Clinic near Vaishali Nagar, Jaipur

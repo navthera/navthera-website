@@ -1,0 +1,74 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/areas/physiotherapy-clinic-near-vaishali-nagar",
+  "checked": "2027-01-02",
+  "name": "Physiotherapy clinic near Vaishali Nagar",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "How do you choose a physiotherapy clinic near Vaishali Nagar?",
+    "answer": "Before choosing a physiotherapy clinic near Vaishali Nagar, work out what the whole week looks like: who drives, how long the patient can sit in traffic and at what hour they are least tired. Ask whether fewer visits with more home practice could suit you. Tell us this at the assessment. The plan should fit the household, and it should include work the patient can practise at home between visits so that the days without travel are not wasted."
+  },
+  "why_navthera": {
+    "question": "Who leads neuro rehabilitation at Navthera?",
+    "answer": "For neurological conditions, Dr. Priyanka Sharma (PT) leads the work as Head of Neuro Rehab with over ten years of experience. Jaipur's most advanced physiotherapy and rehabilitation centre offers robotic-assisted gait training, virtual reality, functional electrical stimulation and EMG biofeedback. What is used depends on the assessment, and each goal is reviewed with the family."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, chest pain or trouble breathing. After a serious fall or road accident with neck or back pain, keep still and call 108.\nGo to a hospital emergency department for new weakness or trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, or a cold or numb foot.\nSee a doctor the same day for severe pain that started suddenly or is getting worse quickly, new tingling or numbness that came on slowly in one arm or leg, a hot, red, swollen joint, or fever with joint or back pain.",
+  "signs": [
+    "Weakness or stiffness after a stroke",
+    "Walking or balance that has changed after a brain or spine problem",
+    "A hand that is hard to use for eating or dressing",
+    "Fatigue and weakness after a long hospital stay",
+    "A nerve condition your doctor has diagnosed"
+  ],
+  "treatments": [
+    "Task practice",
+    "Gait training",
+    "Electrical stimulation",
+    "Screen based practice",
+    "Home programme"
+  ],
+  "recovery": {
+    "question": "How are visits planned around travel?",
+    "stages": [
+      {
+        "name": "Assessment",
+        "what": "What the patient can do today and what matters most."
+      },
+      {
+        "name": "Regular sessions",
+        "what": "Practice planned around travel and tiredness."
+      },
+      {
+        "name": "Review",
+        "what": "Goals checked and the schedule adjusted."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How far is Navthera from Vaishali Nagar?",
+      "a": "About 4.9 km in a straight line. Road time varies with the hour, so try the route before fixing a daily slot."
+    },
+    {
+      "q": "How many visits a week are needed?",
+      "a": "That is decided after the assessment, based on the condition, tiredness and what your family can manage."
+    },
+    {
+      "q": "Can rehabilitation start soon after hospital discharge?",
+      "a": "Often it can, once the treating doctor says it is safe. Bring the discharge summary."
+    },
+    {
+      "q": "What are the timings?",
+      "a": "Monday to Saturday 8 am to 8 pm, Sunday 9 am to 2 pm."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us the diagnosis and how the patient travels."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

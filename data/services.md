@@ -390,3 +390,5 @@ Book Free Assessment Call Us
 - Physiotherapy Clinic near Durgapura, Jaipur
 
 - Physiotherapy Clinic near Vaishali Nagar, Jaipur
+
+- Underwater Treadmill in Jaipur

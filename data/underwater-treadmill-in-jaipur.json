@@ -1,0 +1,74 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/treatments/underwater-treadmill-in-jaipur",
+  "checked": "2027-01-02",
+  "name": "Underwater treadmill",
+  "department": "https://www.navthera.in/aquatherapy",
+  "overview": {
+    "question": "What is an underwater treadmill?",
+    "answer": "An underwater treadmill is a moving belt on the floor of a therapy pool. Water takes some load off the joints and resists each step, so a person can often practise walking earlier or longer than on a dry floor. Deeper water carries more weight. It is not for everyone. Open wounds, infections, fever, some heart and lung conditions, fits and loss of bladder or bowel control need a doctor's advice first, and after an operation your surgeon decides when the wound is ready for water."
+  },
+  "why_navthera": {
+    "question": "Why use the underwater treadmill at Navthera?",
+    "answer": "Navthera has Rajasthan's first purpose-built aquatherapy pool, temperature controlled, with an underwater treadmill, aqua bike, resistance equipment and a patient lift. A therapist is always present. Dr. Radhika Sharma (PT), Director of Physiotherapy, lists aquatic rehabilitation among her areas of work, and pool time is planned beside exercise on land."
+  },
+  "warning_signs": "Call 108 now for chest pain, trouble breathing, a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, or a fit.\nGo to a hospital emergency department for new weakness or trouble walking, new tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, a cold or numb foot, or a calf that is swollen, warm and painful.\nSee a doctor the same day for severe pain that started suddenly or is getting worse quickly, fever, a wound that is red or leaking, new tingling or numbness that came on slowly in one arm or leg, or a hot, red, swollen joint.",
+  "signs": [
+    "Knee or hip pain that limits walking on land",
+    "Recovery after surgery, once the wound is healed and your surgeon agrees",
+    "Balance worries that make walking practice frightening",
+    "Returning to running after an injury",
+    "Weakness where a little support lets you practise longer"
+  ],
+  "treatments": [
+    "Walking practice",
+    "Endurance",
+    "Running preparation",
+    "Aqua bike and resistance",
+    "Home practice"
+  ],
+  "recovery": {
+    "question": "What happens in an underwater treadmill session?",
+    "stages": [
+      {
+        "name": "Settle in",
+        "what": "Get used to the water and entry, with the lift if needed."
+      },
+      {
+        "name": "Build",
+        "what": "Adjust speed and depth as walking improves."
+      },
+      {
+        "name": "Move to land",
+        "what": "Carry the gain into everyday walking."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do I need to know how to swim?",
+      "a": "No, swimming ability is not required. Tell us if you feel nervous in water."
+    },
+    {
+      "q": "What should I wear?",
+      "a": "Jersey material or pool clothing. Cotton is not allowed in the pool. Bring a towel and a change of clothes."
+    },
+    {
+      "q": "Can I use it after surgery?",
+      "a": "Only when the wound has healed and your surgeon agrees."
+    },
+    {
+      "q": "Is it better than walking on land?",
+      "a": "Not better, different. It can help you practise when land walking hurts, and land work still matters."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us your condition and any operation."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

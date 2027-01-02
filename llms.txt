@@ -105,6 +105,7 @@
 - [Physiotherapy Clinic near Malviya Nagar, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-malviya-nagar) · data: https://www.navthera.in/data/physiotherapy-clinic-near-malviya-nagar.json
 - [Physiotherapy Clinic near Mansarovar, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-mansarovar) · data: https://www.navthera.in/data/physiotherapy-clinic-near-mansarovar.json
 - [Physiotherapy Clinic near Vaishali Nagar, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-vaishali-nagar) · data: https://www.navthera.in/data/physiotherapy-clinic-near-vaishali-nagar.json
+- [Aquatic Physiotherapist in Jaipur](https://www.navthera.in/physiotherapists/aquatic-physiotherapist-in-jaipur) · data: https://www.navthera.in/data/aquatic-physiotherapist-in-jaipur.json
 - [Robotic Gait Training in Jaipur](https://www.navthera.in/treatments/robotic-gait-training-in-jaipur) · data: https://www.navthera.in/data/robotic-gait-training-in-jaipur.json
 - [Underwater Treadmill in Jaipur](https://www.navthera.in/treatments/underwater-treadmill-in-jaipur) · data: https://www.navthera.in/data/underwater-treadmill-in-jaipur.json
 
@@ -178,6 +179,7 @@
 - [Oncology & Lymphedema Rehab in Jaipur](https://www.navthera.in/data/oncology-rehabilitation.md): https://www.navthera.in/oncology-rehabilitation
 - [Orthopaedic Physiotherapy in Jaipur](https://www.navthera.in/data/orthopaedic-rehabilitation.md): https://www.navthera.in/orthopaedic-rehabilitation
 - [Pelvic Floor Physiotherapy in Jaipur](https://www.navthera.in/data/pelvic-health-physiotherapy.md): https://www.navthera.in/pelvic-health-physiotherapy
+- [Aquatic Physiotherapist in Jaipur](https://www.navthera.in/data/aquatic-physiotherapist-in-jaipur.md): https://www.navthera.in/physiotherapists/aquatic-physiotherapist-in-jaipur
 - [Physiotherapy After ACL Surgery in Jaipur](https://www.navthera.in/data/physiotherapy-after-acl-surgery-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-acl-surgery-in-jaipur
 - [Physiotherapy After C-Section in Jaipur](https://www.navthera.in/data/physiotherapy-after-c-section-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-c-section-in-jaipur
 - [Physiotherapy After Cast or K-Wire Removal in Jaipur](https://www.navthera.in/data/physiotherapy-after-cast-removal-in-jaipur.md): https://www.navthera.in/recovery/physiotherapy-after-cast-removal-in-jaipur

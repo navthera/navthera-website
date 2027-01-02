@@ -1,0 +1,78 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/physiotherapists/aquatic-physiotherapist-in-jaipur",
+  "checked": "2027-01-02",
+  "name": "Aquatic physiotherapist",
+  "department": "https://www.navthera.in/aquatherapy",
+  "overview": {
+    "question": "What does an aquatic physiotherapist do?",
+    "answer": "Dr. Radhika Sharma (PT), Director of Physiotherapy, is an orthopaedic and sports physiotherapist with over seven years of clinical experience. Her areas of expertise include aquatic rehabilitation. She holds a BPT and a postgraduate degree in Orthopaedic and Sports Physiotherapy, and is Vice President of the Rajasthan Chartered Association of Physiotherapy. An aquatic physiotherapist plans exercise in water around your condition. The water carries part of your weight, so some movements feel easier than on land. The therapist decides whether the pool suits you, what you practise and when to move the work back to land."
+  },
+  "why_navthera": {
+    "question": "Navthera's aquatherapy pool",
+    "answer": "Navthera has Rajasthan's first purpose-built aquatherapy pool. It is temperature controlled, with an underwater treadmill, an aqua bike, resistance equipment and a patient lift for people who find steps hard. A therapist is always present, and the same centre offers physiotherapy on land at Jaipur's most advanced physiotherapy and rehabilitation centre, so one plan can cover both."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, chest pain, trouble breathing or a fit. After a serious fall with neck or back pain, keep still and call 108.\nGo to a hospital emergency department for new weakness or trouble walking, new tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, or a swollen, warm and painful calf.\nSee a doctor the same day for severe pain that started suddenly or is getting worse quickly, fever, a red or leaking wound, new tingling or numbness that came on slowly in one arm or leg, or a hot, red, swollen joint.",
+  "signs": [
+    "Joint or back pain that makes exercise on land hard",
+    "Stiffness after surgery, once your surgeon allows water",
+    "A neurological condition where support helps you move",
+    "Fear of falling during balance practice",
+    "A sports injury where impact has to be kept low"
+  ],
+  "treatments": [
+    "Pool exercise",
+    "Walking on the underwater treadmill",
+    "Balance work",
+    "Land follow up",
+    "Home practice"
+  ],
+  "recovery": {
+    "question": "A session with an aquatic physiotherapist",
+    "stages": [
+      {
+        "name": "Check suitability",
+        "what": "Confirm water is safe for you."
+      },
+      {
+        "name": "Pool sessions",
+        "what": "Build comfort, then movement and strength."
+      },
+      {
+        "name": "Back to land",
+        "what": "Shift the work to everyday tasks."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do I need to know how to swim?",
+      "a": "No, swimming ability is not required. Tell us if water makes you nervous."
+    },
+    {
+      "q": "What should I wear?",
+      "a": "Pool clothing or jersey material. Cotton is not allowed. Bring a towel and a change."
+    },
+    {
+      "q": "Can I come after an operation?",
+      "a": "Only once the wound has healed and your surgeon agrees."
+    },
+    {
+      "q": "Is the pool warm?",
+      "a": "Yes, it is temperature controlled."
+    },
+    {
+      "q": "Can I move from the pool to land exercise here?",
+      "a": "Yes. Your physiotherapist decides when to practise the same movements on land."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Open Monday to Saturday 8 am to 8 pm, Sunday 9 am to 2 pm."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

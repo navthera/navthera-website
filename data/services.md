@@ -389,6 +389,8 @@ Book Free Assessment Call Us
 
 - Physiotherapy Clinic near Durgapura, Jaipur
 
+- Physiotherapy Clinic near Mansarovar, Jaipur
+
 - Physiotherapy Clinic near Vaishali Nagar, Jaipur
 
 - Robotic Gait Training in Jaipur

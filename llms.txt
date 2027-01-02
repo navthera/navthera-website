@@ -102,6 +102,7 @@
 - [Spondylosis Physiotherapy in Jaipur](https://www.navthera.in/conditions/spondylosis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/spondylosis-physiotherapy-in-jaipur.json
 - [Vertigo and BPPV Physiotherapy in Jaipur](https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/vertigo-physiotherapy-in-jaipur.json
 - [Physiotherapy Clinic near Durgapura, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-durgapura) · data: https://www.navthera.in/data/physiotherapy-clinic-near-durgapura.json
+- [Physiotherapy Clinic near Malviya Nagar, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-malviya-nagar) · data: https://www.navthera.in/data/physiotherapy-clinic-near-malviya-nagar.json
 - [Physiotherapy Clinic near Mansarovar, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-mansarovar) · data: https://www.navthera.in/data/physiotherapy-clinic-near-mansarovar.json
 - [Physiotherapy Clinic near Vaishali Nagar, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-vaishali-nagar) · data: https://www.navthera.in/data/physiotherapy-clinic-near-vaishali-nagar.json
 - [Robotic Gait Training in Jaipur](https://www.navthera.in/treatments/robotic-gait-training-in-jaipur) · data: https://www.navthera.in/data/robotic-gait-training-in-jaipur.json
@@ -114,6 +115,7 @@
 - [AquaFit — Underwater Treadmill & Aqua Workouts in Jaipur](https://www.navthera.in/data/aquafit.md): https://www.navthera.in/aquafit
 - [Aquatherapy & Hydrotherapy Pool in Jaipur](https://www.navthera.in/data/aquatherapy.md): https://www.navthera.in/aquatherapy
 - [Physiotherapy Clinic near Durgapura, Jaipur](https://www.navthera.in/data/physiotherapy-clinic-near-durgapura.md): https://www.navthera.in/areas/physiotherapy-clinic-near-durgapura
+- [Physiotherapy Clinic near Malviya Nagar, Jaipur](https://www.navthera.in/data/physiotherapy-clinic-near-malviya-nagar.md): https://www.navthera.in/areas/physiotherapy-clinic-near-malviya-nagar
 - [Physiotherapy Clinic near Mansarovar, Jaipur](https://www.navthera.in/data/physiotherapy-clinic-near-mansarovar.md): https://www.navthera.in/areas/physiotherapy-clinic-near-mansarovar
 - [Physiotherapy Clinic near Vaishali Nagar, Jaipur](https://www.navthera.in/data/physiotherapy-clinic-near-vaishali-nagar.md): https://www.navthera.in/areas/physiotherapy-clinic-near-vaishali-nagar
 - [Vertigo & Balance Physiotherapy in Jaipur](https://www.navthera.in/data/balance-and-vestibular-rehabilitation.md): https://www.navthera.in/balance-and-vestibular-rehabilitation

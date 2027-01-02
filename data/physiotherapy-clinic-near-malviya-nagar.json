@@ -1,0 +1,74 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/areas/physiotherapy-clinic-near-malviya-nagar",
+  "checked": "2027-01-02",
+  "name": "Physiotherapy clinic near Malviya Nagar",
+  "department": "https://www.navthera.in/sports-rehabilitation",
+  "overview": {
+    "question": "Where can you find sports physiotherapy near Malviya Nagar?",
+    "answer": "If you want a physiotherapy clinic near Malviya Nagar for a sports or gym injury, the useful question is what you want to get back to and by when. A bowler, a runner and someone lifting after office need different tests before they are told they are ready. Bring the shoes you train in and a short note of your week: how often you play, what you lift and when the pain starts. That tells a physiotherapist more than the word strain does."
+  },
+  "why_navthera": {
+    "question": "Why come to Navthera for a sports injury from Malviya Nagar?",
+    "answer": "At Jaipur's most advanced physiotherapy and rehabilitation centre, Dr. Keshav Choudhary (PT), Director of Physiotherapy with a PhD in sports rehabilitation, builds the return to play around strength and movement tests. Visitors from Malviya Nagar also have access to shockwave, Class IV laser and an underwater treadmill where the assessment supports their use."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, chest pain or trouble breathing. After a serious fall or road accident with neck or back pain, keep still and call 108.\nGo to a hospital emergency department for new weakness or trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, a cold or numb foot, or a bone or joint that looks out of shape or will not take your weight after an injury.\nSee a doctor the same day for severe pain that started suddenly or is getting worse quickly, new tingling or numbness that came on slowly in one arm or leg, a hot, red, swollen joint, or fever with joint or back pain.",
+  "signs": [
+    "Pain or swelling after a twist, pull or fall",
+    "A joint that feels loose or gives way",
+    "Pain that returns every time you play",
+    "Lost strength or speed after time off",
+    "A ligament or meniscus operation, once your surgeon clears therapy"
+  ],
+  "treatments": [
+    "Early care",
+    "Strength work",
+    "Sport drills",
+    "Pool training",
+    "Home programme"
+  ],
+  "recovery": {
+    "question": "How does treatment move you back to play?",
+    "stages": [
+      {
+        "name": "Settle",
+        "what": "Bring pain and swelling down."
+      },
+      {
+        "name": "Rebuild",
+        "what": "Full movement and strength on both sides."
+      },
+      {
+        "name": "Return",
+        "what": "Drills, then practice, then matches once tests are passed."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How far is Navthera from Malviya Nagar?",
+      "a": "About 4.2 km in a straight line. Check the road route on the map before you leave."
+    },
+    {
+      "q": "Can I come after office hours?",
+      "a": "We are open Monday to Saturday until 8 pm. Ask for an evening slot when you book."
+    },
+    {
+      "q": "Should I stop training until I am seen?",
+      "a": "Stop what brings on sharp pain or swelling. If you cannot put weight on the leg, follow the urgent care box on this page."
+    },
+    {
+      "q": "Do you work with players who are not professionals?",
+      "a": "Yes, weekend players and gym members are welcome."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us your sport and how the injury happened."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

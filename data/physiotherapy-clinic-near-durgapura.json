@@ -1,0 +1,74 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/areas/physiotherapy-clinic-near-durgapura",
+  "checked": "2027-01-02",
+  "name": "Physiotherapy clinic near Durgapura",
+  "department": "https://www.navthera.in/geriatric-physiotherapy",
+  "overview": {
+    "question": "Getting from Durgapura to the clinic with an older parent",
+    "answer": "Families looking for a physiotherapy clinic near Durgapura often ask the same thing first: can Papa manage the journey and the building? Call before you come and tell us how he walks, whether he uses a stick or walker, and whether he can sit in a car. If stairs, a wheelchair or parking matter for your visit, ask on WhatsApp before you set out."
+  },
+  "why_navthera": {
+    "question": "Who leads balance and neuro physiotherapy at Navthera?",
+    "answer": "Dr. Priyanka Sharma (PT), Head of Neuro Rehab, has over ten years of experience with balance, walking and nerve conditions at Jaipur's most advanced physiotherapy and rehabilitation centre. For older visitors from Durgapura, geriatric, neuro and orthopaedic physiotherapy are under one roof, so you can ask about a fall, a stiff knee and an old stroke at one centre."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, chest pain or trouble breathing. After a serious fall or road accident with neck or back pain, keep still and call 108.\nGo to a hospital emergency department for new weakness or trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, or a cold or numb foot.\nSee a doctor the same day for severe pain that started suddenly or is getting worse quickly, new tingling or numbness that came on slowly in one arm or leg, a hot, red, swollen joint, or fever with joint or back pain.",
+  "signs": [
+    "A fall or near fall in the past year",
+    "Holding walls or furniture while walking",
+    "Trouble getting up from a low chair or the toilet",
+    "Weakness after a hospital stay",
+    "Knee or hip pain that has cut short the morning walk"
+  ],
+  "treatments": [
+    "Balance practice",
+    "Strength work",
+    "Walking training",
+    "Family guidance",
+    "Home programme"
+  ],
+  "recovery": {
+    "question": "What happens at a first visit from Durgapura?",
+    "stages": [
+      {
+        "name": "Before you come",
+        "what": "List falls, medicines and what has changed."
+      },
+      {
+        "name": "First visit",
+        "what": "Gentle checks of walking, strength and balance, with a family member present if possible."
+      },
+      {
+        "name": "Following visits",
+        "what": "A pace agreed with you, with rests as needed."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How far is Navthera from Durgapura?",
+      "a": "About 2.9 km in a straight line. The road route depends on where in Durgapura you start."
+    },
+    {
+      "q": "Can a family member stay during the visit?",
+      "a": "Ask when you book and we will tell you how the session is arranged."
+    },
+    {
+      "q": "Is there step-free access?",
+      "a": "Please ask on the phone before you travel, and describe how the patient moves."
+    },
+    {
+      "q": "What are the opening hours?",
+      "a": "Monday to Saturday 8 am to 8 pm, Sunday 9 am to 2 pm."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Tell us the patient's age and main difficulty."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

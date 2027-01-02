@@ -101,6 +101,7 @@
 - [Rheumatoid Arthritis Physiotherapy in Jaipur](https://www.navthera.in/conditions/rheumatoid-arthritis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/rheumatoid-arthritis-physiotherapy-in-jaipur.json
 - [Spondylosis Physiotherapy in Jaipur](https://www.navthera.in/conditions/spondylosis-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/spondylosis-physiotherapy-in-jaipur.json
 - [Vertigo and BPPV Physiotherapy in Jaipur](https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/vertigo-physiotherapy-in-jaipur.json
+- [Physiotherapy Clinic near Durgapura, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-durgapura) · data: https://www.navthera.in/data/physiotherapy-clinic-near-durgapura.json
 
 ## Page text (Markdown)
 
@@ -108,6 +109,7 @@
 - [About Navthera — Physiotherapists & Rehab Team in Jaipur](https://www.navthera.in/data/about.md): https://www.navthera.in/about
 - [AquaFit — Underwater Treadmill & Aqua Workouts in Jaipur](https://www.navthera.in/data/aquafit.md): https://www.navthera.in/aquafit
 - [Aquatherapy & Hydrotherapy Pool in Jaipur](https://www.navthera.in/data/aquatherapy.md): https://www.navthera.in/aquatherapy
+- [Physiotherapy Clinic near Durgapura, Jaipur](https://www.navthera.in/data/physiotherapy-clinic-near-durgapura.md): https://www.navthera.in/areas/physiotherapy-clinic-near-durgapura
 - [Vertigo & Balance Physiotherapy in Jaipur](https://www.navthera.in/data/balance-and-vestibular-rehabilitation.md): https://www.navthera.in/balance-and-vestibular-rehabilitation
 - [Physiotherapy & Rehab Advice from Jaipur](https://www.navthera.in/data/blog.md): https://www.navthera.in/blog
 - [Back pain, slip disc and sciatica physiotherapy in Jaipur](https://www.navthera.in/data/back-pain-slip-disc-sciatica.md): https://www.navthera.in/blog/back-pain-slip-disc-sciatica

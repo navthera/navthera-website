@@ -1,0 +1,74 @@
+{
+  "publisher": "Navthera Advanced Physio and Rehab Centre",
+  "page": "https://www.navthera.in/treatments/robotic-gait-training-in-jaipur",
+  "checked": "2027-01-02",
+  "name": "Robotic gait training",
+  "department": "https://www.navthera.in/neuro-rehabilitation",
+  "overview": {
+    "question": "What is robotic gait training?",
+    "answer": "Robotic gait training is walking practice in which a machine helps support and guide the legs through repeated steps. It is one tool inside rehabilitation, used beside standing, balance and walking practice on the floor. It does not replace them, and it is not right for everyone. Before you are put on it, a physiotherapist looks at your blood pressure history, joints, skin, bones, tone and how long you can stay upright. A recent fracture, a wound under the straps or a condition your doctor has not cleared can all mean waiting."
+  },
+  "why_navthera": {
+    "question": "Who leads robotic gait training at Navthera?",
+    "answer": "At Jaipur's most advanced physiotherapy and rehabilitation centre, neuro rehabilitation is led by Dr. Priyanka Sharma (PT), who has over ten years of experience. Your plan can use the robotic-assisted gait trainer alongside floor walking, electrical stimulation or virtual reality, where the assessment supports it. Your goals are reviewed with you as you go."
+  },
+  "warning_signs": "Call 108 now for a drooping face, slurred speech, sudden weakness or numbness of an arm, leg or one side, sudden loss of balance or sight, chest pain or trouble breathing. After a serious fall or road accident with neck or back pain, keep still and call 108.\nGo to a hospital emergency department for new weakness or trouble walking, new pain, tingling, numbness or weakness in both legs, loss of bladder or bowel control, numbness around the groin, or a cold or numb foot.\nSee a doctor the same day for severe pain that started suddenly or is getting worse quickly, new tingling or numbness that came on slowly in one arm or leg, a hot, red, swollen joint, or fever with joint or back pain.",
+  "signs": [
+    "Walking difficulty after a stroke",
+    "Weak legs after a spinal cord injury, once your doctor clears standing",
+    "A nerve or brain condition that has changed how you walk",
+    "Needing two people to help you take steps",
+    "Tiring after only a few steps"
+  ],
+  "treatments": [
+    "Supported stepping",
+    "Floor walking",
+    "Standing and balance",
+    "Electrical stimulation",
+    "Home practice"
+  ],
+  "recovery": {
+    "question": "How does robotic gait training progress?",
+    "stages": [
+      {
+        "name": "Check",
+        "what": "We confirm it is safe and set a starting level of support."
+      },
+      {
+        "name": "Practise",
+        "what": "Support is reduced as your own effort grows."
+      },
+      {
+        "name": "Carry over",
+        "what": "The work moves to floor walking, rooms and steps."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Who can use a robotic gait trainer?",
+      "a": "Some people with stroke, spinal, brain or nerve conditions, after a physiotherapist has checked it is safe. Height, weight, joints and blood pressure also matter."
+    },
+    {
+      "q": "Will it make me walk again?",
+      "a": "No one can promise that. It gives more practice, and how much returns depends on the condition and the person."
+    },
+    {
+      "q": "Does it hurt?",
+      "a": "It should not be painful. Tell the therapist at once if a strap presses, you feel dizzy or anything hurts."
+    },
+    {
+      "q": "How many sessions are needed?",
+      "a": "It is decided after assessment and reviewed as you progress."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Fees depend on your assessment; ask on WhatsApp at +91 97845 32400."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Call or WhatsApp +91 97845 32400, or use the contact page. Say what the diagnosis is and whether the patient can stand with help."
+    }
+  ],
+  "contact": "+91 97845 32400"
+}

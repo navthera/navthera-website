@@ -103,6 +103,7 @@
 - [Vertigo and BPPV Physiotherapy in Jaipur](https://www.navthera.in/conditions/vertigo-physiotherapy-in-jaipur) · data: https://www.navthera.in/data/vertigo-physiotherapy-in-jaipur.json
 - [Physiotherapy Clinic near Durgapura, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-durgapura) · data: https://www.navthera.in/data/physiotherapy-clinic-near-durgapura.json
 - [Physiotherapy Clinic near Vaishali Nagar, Jaipur](https://www.navthera.in/areas/physiotherapy-clinic-near-vaishali-nagar) · data: https://www.navthera.in/data/physiotherapy-clinic-near-vaishali-nagar.json
+- [Robotic Gait Training in Jaipur](https://www.navthera.in/treatments/robotic-gait-training-in-jaipur) · data: https://www.navthera.in/data/robotic-gait-training-in-jaipur.json
 - [Underwater Treadmill in Jaipur](https://www.navthera.in/treatments/underwater-treadmill-in-jaipur) · data: https://www.navthera.in/data/underwater-treadmill-in-jaipur.json
 
 ## Page text (Markdown)
@@ -186,5 +187,6 @@
 - [Physiotherapy & Rehabilitation Services in Jaipur](https://www.navthera.in/data/services.md): https://www.navthera.in/services
 - [Speech Therapist in Jaipur](https://www.navthera.in/data/speech-therapy.md): https://www.navthera.in/speech-therapy
 - [Sports Physiotherapy & Injury Rehab in Jaipur](https://www.navthera.in/data/sports-rehabilitation.md): https://www.navthera.in/sports-rehabilitation
+- [Robotic Gait Training in Jaipur](https://www.navthera.in/data/robotic-gait-training-in-jaipur.md): https://www.navthera.in/treatments/robotic-gait-training-in-jaipur
 - [Underwater Treadmill in Jaipur](https://www.navthera.in/data/underwater-treadmill-in-jaipur.md): https://www.navthera.in/treatments/underwater-treadmill-in-jaipur
 - [Women's Health & Postnatal Physiotherapy in Jaipur](https://www.navthera.in/data/womens-health-physiotherapy.md): https://www.navthera.in/womens-health-physiotherapy

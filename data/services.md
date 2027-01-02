@@ -391,4 +391,6 @@ Book Free Assessment Call Us
 
 - Physiotherapy Clinic near Vaishali Nagar, Jaipur
 
+- Robotic Gait Training in Jaipur
+
 - Underwater Treadmill in Jaipur
